@@ -1,0 +1,72 @@
+﻿<!doctype html><meta charset="utf-8"><title>Hydrogel | Native annotation</title>
+<style>body{margin:0;background:#101d25;color:#eff8fb;font:15px/1.45 system-ui}main{display:grid;grid-template-columns:300px 1fr;height:100vh}aside{padding:18px;overflow:auto}h2{margin:0}button,input,select{padding:7px;margin:4px 1px;border-radius:5px;border:none;max-width:245px}button{cursor:pointer;background:#ceeae9}button.sel{outline:2px solid white;outline-offset:2px}small{color:#b4cbd0}#pane{overflow:auto;background:#03070a}canvas{touch-action:none;cursor:crosshair;image-rendering:pixelated}p{margin:10px 0}#status{color:#75ebd9}</style>
+<main><aside><h2>Native review</h2><small>Local only • zero-based coordinates</small>
+<select id="pick"></select><div id="loc"></div>
+<p id="prompt"></p><div id="palette"></div>
+<p>Brush diameter <input id="brush" type="number" min="1" max="120" value="10" style="width:60px"> px<br>Interior ID <input id="idn" type="number" min="0" max="65535" value="0" style="width:70px"><br><small>0 = no instance decision. Give each confirmed body its own positive ID. Leave ambiguous necks uncertain.</small></p>
+Zoom <select id="zoom"><option value=".6">60%</option><option value="1">100%</option><option value="2">200%</option><option value="4">400%</option></select>
+<button id="undo">Undo stroke</button><button id="hide">Toggle marks</button>
+<p><label>Display gain <input type="range" min="0.5" max="4" value="1" step=".1" id="gain"></label></p>
+<input id="reviewer" placeholder="Reviewer initials"><textarea id="notes" rows="3" cols="28" placeholder="Evidence, open channels, questions"></textarea>
+<p><button id="save">Download draft JSON</button></p><label>Resume draft<input type="file" id="load" accept=".json"></label><p id="status"></p>
+<small>Download each field before switching or closing. Sparse strokes support training only. For geometry, trace entire confirmed interiors and mark adjacent walls. Unknown exterior stays unreviewed. Never infer identity from display intensity alone.</small></aside><div id="pane"><canvas id="cv" width="1024" height="1024"></canvas></div></main>
+<script>
+const items=__ITEMS__,images=__IMAGES__, $=x=>document.getElementById(x),cv=$('cv'),ctx=cv.getContext('2d'),size=1024**2
+const names=['Erase / unreviewed','Interior','Material','Exterior','Uncertain'],colors=[[232,232,232],[60,214,254],[255,166,63],[181,144,255],[249,106,144]]
+let cls=new Uint8Array(size),ids=new Uint16Array(size),current=-1,pen=4,visible=true,dirty=false,historyList=[],last=null,bg=null
+items.forEach((v,i)=>$('pick').add(new Option(v.name,i)))
+function select(k){pen=k;[...$('palette').children].forEach((b,i)=>b.className=i===k?'sel':'')}
+names.forEach((n,i)=>{let b=document.createElement('button');b.textContent=i+' '+n;b.style.background='rgb('+colors[i]+')';b.onclick=()=>select(i);$('palette').append(b)})
+select(4)
+function render(){
+ if(!bg)return
+ let data=ctx.createImageData(1024,1024),g=+$('gain').value
+ for(let i=0;i<size;i++){let p=i*4,t=Math.min(255,bg.data[p]*g),k=visible?cls[i]:0
+ for(let j=0;j<3;j++)data.data[p+j]=k?.35*t+.65*colors[k][j]:t
+ data.data[p+3]=255}
+ ctx.putImageData(data,0,0)
+}
+function change(i){
+ if(dirty&&!confirm('Discard unsaved work?')){$('pick').value=current;return false}
+ current=i;$('pick').value=i;dirty=false;last=null;historyList=[];cls.fill(0);ids.fill(0);bg=null;visible=true
+ let v=items[i],img=new Image();img.onload=()=>{if(current!==i)return;ctx.drawImage(img,0,0);bg=ctx.getImageData(0,0,1024,1024);render()}
+ img.src='data:image/png;base64,'+images[i]
+ $('loc').textContent='Z '+v.z+' • '+v.dx.toFixed(3)+' µm/px • origin '+v.x+', '+v.y
+ $('prompt').textContent=v.key==='C1_Bright'?'Do bright centers represent lumen or material? Compare the paired DsRed field.':v.key==='C1_DsRed'?'Is the luminous rim material? Check weak bridges against Brightfield.':v.key==='C3_AF555'?'Do the long arcs enclose pores outside this field? Mark uncertain when truncated.':'Trace the visible rim. Does a dark area outside it belong to the specimen?'
+ $('notes').value='';$('status').textContent='Blank • unreviewed';return true
+}
+function draw(e){
+ const r=cv.getBoundingClientRect(),x=(e.clientX-r.left)*1024/r.width,y=(e.clientY-r.top)*1024/r.height,rad=Math.max(1,Math.min(120,+$('brush').value))/2
+ let [u,v]=last||[x,y],n=Math.max(1,Math.ceil(Math.hypot(x-u,y-v)))
+ for(let j=1;j<=n;j++){
+ let a=Math.floor(u+(x-u)*j/n),b=Math.floor(v+(y-v)*j/n)
+ for(let yy=Math.max(0,Math.ceil(b-rad));yy<=Math.min(1023,b+rad);yy++)for(let xx=Math.max(0,Math.ceil(a-rad));xx<=Math.min(1023,a+rad);xx++){
+ if((xx-a)**2+(yy-b)**2>rad**2)continue
+ let t=yy*1024+xx;cls[t]=pen;ids[t]=pen===1?Math.max(0,Math.min(65535,+$('idn').value)):0}}
+ last=[x,y];dirty=true;$('status').textContent='Unsaved strokes';render()
+}
+cv.onpointerdown=e=>{if(!bg||!visible||e.button!==0)return;cv.setPointerCapture(e.pointerId);historyList.push([cls.slice(),ids.slice()]);if(historyList.length>12)historyList.shift();draw(e)}
+cv.onpointermove=e=>{if(last)draw(e)}
+cv.onlostpointercapture=cv.onpointerup=cv.onpointercancel=()=>last=null
+$('undo').onclick=()=>{if(historyList.length){[cls,ids]=historyList.pop();dirty=true;render()}}
+$('hide').onclick=()=>{visible=!visible;render()}
+$('gain').oninput=render;$('notes').oninput=()=>dirty=true
+$('zoom').onchange=()=>cv.style.width=1024*+$('zoom').value+'px'
+$('pick').onchange=()=>change(+$('pick').value)
+$('save').onclick=()=>{
+ if(!$('reviewer').value.trim()||!cls.some(Boolean))return alert('Add reviewer initials and marks first.')
+ let runs=[];for(let i=0;i<size;){let j=i+1;while(j<size&&cls[j]===cls[i]&&ids[j]===ids[i])j++;if(cls[i])runs.push([i,j-i,cls[i],ids[i]]);i=j}
+ let doc={...items[current],schema:1,reviewer:$('reviewer').value.trim(),notes:$('notes').value,status:'draft',runs}
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(doc)],{type:'application/json'}));a.download=doc.name+'_draft.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);dirty=false;$('status').textContent='Download requested. Check Downloads.'
+}
+$('load').onchange=async e=>{try{
+ let d=JSON.parse(await e.target.files[0].text()),i=items.findIndex(v=>d.name===v.name&&d.sha===v.sha)
+ if(i<0||d.schema!==1)throw Error('Different source')
+ let end=0;for(let [s,n,k,b] of d.runs){if(![s,n,k,b].every(Number.isInteger)||s<end||n<=0||s+n>size||k<1||k>4||b<0||b>65535||(k!==1&&b))throw Error('Invalid run');end=s+n}
+ if(!change(i))return
+ for(let [s,n,k,b] of d.runs){cls.fill(k,s,s+n);ids.fill(b,s,s+n)}
+ $('reviewer').value=d.reviewer;$('notes').value=d.notes;$('status').textContent='Loaded draft';render()
+}catch(err){alert(String(err))}finally{e.target.value=''}}
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}}
+$('zoom').onchange();change(0)
+</script>

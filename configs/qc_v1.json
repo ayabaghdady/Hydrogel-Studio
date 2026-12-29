@@ -1,0 +1,57 @@
+﻿{
+  "design": "Development only. Fixed before scoring. Coordinates chosen by nonoverlap and image fractions, no biological labels.",
+  "width": 640,
+  "xy": [
+    [
+      0,
+      0
+    ],
+    [
+      0.5,
+      0.5
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "z": [
+    0.23,
+    0.57,
+    0.83
+  ],
+  "split": [
+    "cal",
+    "test1",
+    "test2"
+  ],
+  "threshold_factors": [
+    0.95,
+    1,
+    1.05
+  ],
+  "filters": [
+    "raw",
+    "bilateral",
+    "median",
+    "gaussian",
+    "bilateral_CLAHE"
+  ],
+  "seeds": [
+    42,
+    43
+  ],
+  "rates": [
+    0.01,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "formula": "first sampled error > 10 percent, per metric and seed ordered by decreasing input PSNR",
+  "noise_side": 256,
+  "volume_side": 192,
+  "slab": 7,
+  "physical_tolerance_um": 1
+}

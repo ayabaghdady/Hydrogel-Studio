@@ -1,0 +1,31 @@
+﻿{
+  "stage": "Pre-annotation development only",
+  "seed": 42,
+  "classes": {
+    "0": "unreviewed",
+    "1": "pore interior",
+    "2": "hydrogel material",
+    "3": "exterior",
+    "4": "uncertain"
+  },
+  "excluded": [
+    0,
+    4
+  ],
+  "groups": {
+    "C1_Bright": "photo03",
+    "C1_DsRed": "photo03",
+    "C2_AF555": "gel03_echan3",
+    "C2bis_AF555": "gel03_echan3",
+    "C3_AF555": "gel03_echan3"
+  },
+  "independence": "All currently quarantined as possibly related. No validation or test assignment.",
+  "background_widths": 4,
+  "weak_ratio": 0.4,
+  "neck_sigma": [
+    0.5,
+    1,
+    2
+  ],
+  "review_width": 640
+}

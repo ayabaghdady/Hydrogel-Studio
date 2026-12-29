@@ -1,0 +1,45 @@
+page,width,height,font,space
+Overview,1280,720,Segoe UI,589
+Overview,1366,768,Segoe UI,637
+Overview,1440,900,Segoe UI,769
+Overview,1920,1080,Segoe UI,949
+Dataset explorer,1280,720,Segoe UI,523
+Dataset explorer,1366,768,Segoe UI,571
+Dataset explorer,1440,900,Segoe UI,703
+Dataset explorer,1920,1080,Segoe UI,883
+Preprocessing,1280,720,Segoe UI,482
+Preprocessing,1366,768,Segoe UI,530
+Preprocessing,1440,900,Segoe UI,662
+Preprocessing,1920,1080,Segoe UI,842
+Pore detection,1280,720,Segoe UI,507
+Pore detection,1366,768,Segoe UI,555
+Pore detection,1440,900,Segoe UI,687
+Pore detection,1920,1080,Segoe UI,867
+Compare methods,1280,720,Segoe UI,422
+Compare methods,1366,768,Segoe UI,470
+Compare methods,1440,900,Segoe UI,602
+Compare methods,1920,1080,Segoe UI,782
+Morphometry,1280,720,Segoe UI,548
+Morphometry,1366,768,Segoe UI,596
+Morphometry,1440,900,Segoe UI,728
+Morphometry,1920,1080,Segoe UI,908
+Noise laboratory,1280,720,Segoe UI,463
+Noise laboratory,1366,768,Segoe UI,511
+Noise laboratory,1440,900,Segoe UI,643
+Noise laboratory,1920,1080,Segoe UI,823
+AI models,1280,720,Segoe UI,482
+AI models,1366,768,Segoe UI,530
+AI models,1440,900,Segoe UI,662
+AI models,1920,1080,Segoe UI,842
+3D explorer,1280,720,Segoe UI,443
+3D explorer,1366,768,Segoe UI,491
+3D explorer,1440,900,Segoe UI,623
+3D explorer,1920,1080,Segoe UI,803
+Validation,1280,720,Segoe UI,589
+Validation,1366,768,Segoe UI,637
+Validation,1440,900,Segoe UI,769
+Validation,1920,1080,Segoe UI,949
+Export center,1280,720,Segoe UI,589
+Export center,1366,768,Segoe UI,637
+Export center,1440,900,Segoe UI,769
+Export center,1920,1080,Segoe UI,949

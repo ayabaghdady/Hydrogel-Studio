@@ -1,0 +1,12 @@
+{
+  "processed": 725,
+  "failed_io": 0,
+  "accepted": 0,
+  "provisional": 725,
+  "failed_gate_checks": {
+    "C1_Bright": 8,
+    "C2_AF555": 1,
+    "C3_AF555": 22
+  },
+  "gate": "LOCKED"
+}

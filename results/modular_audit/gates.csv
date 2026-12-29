@@ -1,0 +1,12 @@
+key,z,calibration,geometry,no_single,nonempty,occupancy,fragmentation,retention,stability,noise5_10,prior_gate,passed,crop_tests,retained_fraction,failures
+C1_Bright,0,True,True,True,True,True,True,True,True,True,True,True,5,0.9582688886468431,
+C1_DsRed,0,True,True,True,True,True,True,True,True,True,True,True,5,1.0,
+C2_AF555,52,True,True,True,True,True,False,True,True,True,False,False,0,1.0,
+C2_AF555,112,True,True,True,True,True,True,True,True,True,True,True,5,1.0,
+C2_AF555,163,True,True,True,True,True,True,True,False,True,False,False,5,1.0,translate
+C2bis_AF555,26,True,True,True,True,True,True,True,False,True,False,False,5,1.0,translate
+C2bis_AF555,82,True,True,True,True,True,True,True,True,True,True,True,0,1.0,
+C2bis_AF555,119,True,True,True,True,True,True,True,True,True,True,True,0,1.0,
+C3_AF555,140,True,True,True,True,True,False,True,True,True,False,False,0,1.0,
+C3_AF555,217,True,True,True,True,True,True,True,True,False,True,False,0,1.0,noise5 noise10
+C3_AF555,299,True,True,True,True,True,True,True,True,False,True,False,0,1.0,noise5

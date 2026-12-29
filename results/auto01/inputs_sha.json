@@ -1,0 +1,6 @@
+{
+  "data/annotations/C1_Bright_0_review_1797613012276.json": "e1068947e4ca4a2fdd02f8e2c8026ac678dbfd8a79f4fe6e0c8a7b0e0dcfebcf",
+  "data/annotations/C1_DsRed_0_review_1797610261820.json": "cafc9a296ad5707444c9da35c4512ae041e9eea36c3150ddcaebdad8c977ee45",
+  "results/machine_learning/active01/forest.npy": "32437d0d4c9fde2e6d539b7d502e18fe95ea3c3267fa9e6a06e60bc68f4e3036",
+  "results/machine_learning/manifest.csv": "46a8bae46ecae8d7fd3dcc1e44384a06b52f045a9b8bcfcde76e4b6fe9bb355a"
+}

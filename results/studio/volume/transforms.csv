@@ -1,0 +1,16 @@
+key,transform,ref,count,precision,recall,f1,iou,split,merge,err_count,err_occupancy,occupancy
+C2_AF555,rotate90,0,0,,,,,0,0,,,0.0
+C2_AF555,shift4,0,0,,,,,0,0,,,0.0
+C2_AF555,scale75,0,0,,,,,0,0,,,0.0
+C2_AF555,contrast,0,0,,,,,0,0,,,0.0
+C2_AF555,illumination,0,0,,,,,0,0,,,0.0
+C2bis_AF555,rotate90,0,0,,,,,0,0,,,0.0
+C2bis_AF555,shift4,0,0,,,,,0,0,,,0.0
+C2bis_AF555,scale75,0,0,,,,,0,0,,,0.0
+C2bis_AF555,contrast,0,0,,,,,0,0,,,0.0
+C2bis_AF555,illumination,0,0,,,,,0,0,,,0.0
+C3_AF555,rotate90,1,1,1.0,1.0,1.0,1.0,0,0,0.0,0.0,5.1062091503267975e-05
+C3_AF555,shift4,1,1,1.0,1.0,1.0,1.0,0,0,0.0,0.0,5.328218243819267e-05
+C3_AF555,scale75,1,0,,0.0,0.0,0.0,0,0,1.0,1.0,0.0
+C3_AF555,contrast,1,1,1.0,1.0,1.0,1.0,0,0,0.0,0.0,5.1062091503267975e-05
+C3_AF555,illumination,1,1,0.0,0.0,0.0,0.0,0,0,0.0,0.125,4.4679330065359474e-05

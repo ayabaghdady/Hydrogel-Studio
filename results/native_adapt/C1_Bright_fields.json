@@ -1,0 +1,10 @@
+{
+  "C1_Bright_1_Canny.npz": "38aa6a71b82aee230ed32d902bc3d39f83e10d6601f27135fdf1dc256d432ff4",
+  "C1_Bright_1_Otsu.npz": "ef46bc59aa39e82afea8be8fdb2f9e3b68f6fc303a78777f912ca26e5e19755a",
+  "C1_Bright_1_Sobel.npz": "b8cea92a8b4966f900d4d623216a0882181ef447834655e75bf583be561e909a",
+  "C1_Bright_1_Watershed.npz": "ef46bc59aa39e82afea8be8fdb2f9e3b68f6fc303a78777f912ca26e5e19755a",
+  "C1_Bright_2_Canny.npz": "d84caa5e047c6dc3ebfab9539fda89a0ab819818e4be85c40a007ee1bef6504a",
+  "C1_Bright_2_Otsu.npz": "48ed72c7a4c07b8b0cc413743014cc0e3761a5e63e026e094afa992503acde9c",
+  "C1_Bright_2_Sobel.npz": "1b4253ed026afb472a51d72118eb47f123387d8a7c7855ab8fd72ebb2400926f",
+  "C1_Bright_2_Watershed.npz": "48ed72c7a4c07b8b0cc413743014cc0e3761a5e63e026e094afa992503acde9c"
+}

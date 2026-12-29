@@ -1,0 +1,9 @@
+tag,role,kind,key,z,area,iou,dice,bp,br,bf,matched,instance_f1,dn,da,ref_n,n,passed
+C2bis_AF555_119_dev,dev,low,C2bis_AF555,119,0.0,,,,,,0,,,,0,0,False
+C2bis_AF555_119_dev,dev,high,C2bis_AF555,119,0.0,0.0,0.0,0.0,0.0,0.0,0,0.0,,,0,3,False
+C2bis_AF555_119_dev,dev,median1,C2bis_AF555,119,0.0,,,,,,0,,,,0,0,False
+C2bis_AF555_119_dev,dev,contrast,C2bis_AF555,119,0.0,,,,,,0,,,,0,0,False
+C2bis_AF555_119_dev,dev,light,C2bis_AF555,119,0.0,0.0,0.0,0.0,0.0,0.0,0,0.0,,,0,1,False
+C2bis_AF555_119_dev,dev,rot90,C2bis_AF555,119,0.0,,,,,,0,,,,0,0,False
+C2bis_AF555_119_dev,dev,translate,C2bis_AF555,119,0.0,,,,,,0,,,,0,0,False
+C2bis_AF555_119_dev,dev,scale,C2bis_AF555,119,0.0,,,,,,0,,,,0,0,False

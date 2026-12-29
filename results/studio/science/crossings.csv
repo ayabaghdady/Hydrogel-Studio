@@ -1,0 +1,1171 @@
+native,key,method,mode,metric,status,defined,rate,input_db,filtered_db,error,returns_below
+False,C1_Bright,Logistic,auto,err_count,above at baseline,7,0.0,inf,inf,0.45454545454545453,False
+False,C1_Bright,Logistic,auto,err_density,above at baseline,7,0.0,inf,inf,0.4545454545454546,False
+False,C1_Bright,Logistic,auto,err_occupancy,above at baseline,7,0.0,inf,inf,0.33550859127102917,False
+False,C1_Bright,Logistic,auto,err_total_area,above at baseline,7,0.0,inf,inf,0.33550859127102906,False
+False,C1_Bright,Logistic,auto,err_mean_a,above at baseline,7,0.0,inf,inf,0.12819661161957652,True
+False,C1_Bright,Logistic,auto,err_mean_b,above at baseline,7,0.0,inf,inf,0.14121920177434183,True
+False,C1_Bright,Logistic,auto,err_mean_area,above at baseline,7,0.0,inf,inf,0.2182342493364465,True
+False,C1_Bright,Logistic,auto,err_mean_ellipse,above at baseline,7,0.0,inf,inf,0.22171836020209232,True
+False,C1_Bright,Logistic,auto,err_mean_aspect,no observed exceedance,7,,,,,
+False,C1_Bright,Logistic,auto,err_mean_circularity,no observed exceedance,7,,,,,
+False,C1_Bright,Logistic,auto,err_mean_perimeter,above at baseline,7,0.0,inf,inf,0.13652302588818493,True
+False,C1_Bright,Logistic,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,0.29303875701900234,False
+False,C1_Bright,Logistic,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.25900012893542984,False
+False,C1_Bright,Logistic,median,err_count,above at baseline,7,0.0,inf,49.58318391281959,0.36363636363636365,False
+False,C1_Bright,Logistic,median,err_density,above at baseline,7,0.0,inf,49.58318391281959,0.36363636363636365,False
+False,C1_Bright,Logistic,median,err_occupancy,above at baseline,7,0.0,inf,49.58318391281959,0.29862898880440636,False
+False,C1_Bright,Logistic,median,err_total_area,above at baseline,7,0.0,inf,49.58318391281959,0.29862898880440636,False
+False,C1_Bright,Logistic,median,err_mean_a,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.17968921175005503,False
+False,C1_Bright,Logistic,median,err_mean_b,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.2745292965274877,False
+False,C1_Bright,Logistic,median,err_mean_area,above at baseline,7,0.0,inf,49.58318391281959,0.10215444616450409,True
+False,C1_Bright,Logistic,median,err_mean_ellipse,above at baseline,7,0.0,inf,49.58318391281959,0.10682597388652802,True
+False,C1_Bright,Logistic,median,err_mean_aspect,first observed exceedance,7,20.0,12.541798652994798,32.87260123800315,0.13662430589304167,True
+False,C1_Bright,Logistic,median,err_mean_circularity,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.17187199826615068,False
+False,C1_Bright,Logistic,median,err_mean_perimeter,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.3644945471374858,False
+False,C1_Bright,Logistic,median,err_mean_radial_rms,above at baseline,7,0.0,inf,49.58318391281959,0.48855695261878695,False
+False,C1_Bright,Logistic,median,err_mean_eccentricity,above at baseline,7,0.0,inf,49.58318391281959,0.3399490789945053,True
+False,C1_Bright,Logistic,raw,err_count,above at baseline,7,0.0,inf,inf,0.45454545454545453,True
+False,C1_Bright,Logistic,raw,err_density,above at baseline,7,0.0,inf,inf,0.4545454545454546,True
+False,C1_Bright,Logistic,raw,err_occupancy,above at baseline,7,0.0,inf,inf,0.33550859127102917,True
+False,C1_Bright,Logistic,raw,err_total_area,above at baseline,7,0.0,inf,inf,0.33550859127102906,True
+False,C1_Bright,Logistic,raw,err_mean_a,above at baseline,6,0.0,inf,inf,0.12819661161957652,True
+False,C1_Bright,Logistic,raw,err_mean_b,above at baseline,6,0.0,inf,inf,0.14121920177434183,True
+False,C1_Bright,Logistic,raw,err_mean_area,above at baseline,6,0.0,inf,inf,0.2182342493364465,True
+False,C1_Bright,Logistic,raw,err_mean_ellipse,above at baseline,6,0.0,inf,inf,0.22171836020209232,True
+False,C1_Bright,Logistic,raw,err_mean_aspect,first observed exceedance,6,5.0,18.52989171761314,18.52989171761314,0.1366575350931457,True
+False,C1_Bright,Logistic,raw,err_mean_circularity,no observed exceedance,6,,,,,
+False,C1_Bright,Logistic,raw,err_mean_perimeter,above at baseline,6,0.0,inf,inf,0.13652302588818493,True
+False,C1_Bright,Logistic,raw,err_mean_radial_rms,above at baseline,6,0.0,inf,inf,0.29303875701900234,False
+False,C1_Bright,Logistic,raw,err_mean_eccentricity,above at baseline,6,0.0,inf,inf,0.25900012893542984,False
+False,C1_Bright,Modular,auto,err_count,above at baseline,7,0.0,inf,inf,0.2727272727272727,False
+False,C1_Bright,Modular,auto,err_density,above at baseline,7,0.0,inf,inf,0.2727272727272728,False
+False,C1_Bright,Modular,auto,err_occupancy,above at baseline,7,0.0,inf,inf,0.22409148057235231,False
+False,C1_Bright,Modular,auto,err_total_area,above at baseline,7,0.0,inf,inf,0.22409148057235223,False
+False,C1_Bright,Modular,auto,err_mean_a,no observed exceedance,7,,,,,
+False,C1_Bright,Modular,auto,err_mean_b,no observed exceedance,7,,,,,
+False,C1_Bright,Modular,auto,err_mean_area,no observed exceedance,7,,,,,
+False,C1_Bright,Modular,auto,err_mean_ellipse,no observed exceedance,7,,,,,
+False,C1_Bright,Modular,auto,err_mean_aspect,no observed exceedance,7,,,,,
+False,C1_Bright,Modular,auto,err_mean_circularity,no observed exceedance,7,,,,,
+False,C1_Bright,Modular,auto,err_mean_perimeter,no observed exceedance,7,,,,,
+False,C1_Bright,Modular,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,0.8462965978813877,False
+False,C1_Bright,Modular,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.47246398804458106,False
+False,C1_Bright,Modular,median,err_count,above at baseline,7,0.0,inf,49.58318391281959,0.2727272727272727,True
+False,C1_Bright,Modular,median,err_density,above at baseline,7,0.0,inf,49.58318391281959,0.2727272727272728,True
+False,C1_Bright,Modular,median,err_occupancy,above at baseline,7,0.0,inf,49.58318391281959,0.22445069747949475,False
+False,C1_Bright,Modular,median,err_total_area,above at baseline,7,0.0,inf,49.58318391281959,0.22445069747949464,False
+False,C1_Bright,Modular,median,err_mean_a,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.3125514648636134,False
+False,C1_Bright,Modular,median,err_mean_b,no observed exceedance,7,,,,,
+False,C1_Bright,Modular,median,err_mean_area,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.2557504639885049,False
+False,C1_Bright,Modular,median,err_mean_ellipse,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.3614851644761812,False
+False,C1_Bright,Modular,median,err_mean_aspect,first observed exceedance,7,20.0,12.541798652994798,32.87260123800315,0.1891462246927053,True
+False,C1_Bright,Modular,median,err_mean_circularity,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.296541894036001,False
+False,C1_Bright,Modular,median,err_mean_perimeter,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.6869617120693889,False
+False,C1_Bright,Modular,median,err_mean_radial_rms,above at baseline,7,0.0,inf,49.58318391281959,0.8482808313586846,False
+False,C1_Bright,Modular,median,err_mean_eccentricity,above at baseline,7,0.0,inf,49.58318391281959,0.4774020556668285,False
+False,C1_Bright,Modular,raw,err_count,above at baseline,7,0.0,inf,inf,0.2727272727272727,True
+False,C1_Bright,Modular,raw,err_density,above at baseline,7,0.0,inf,inf,0.2727272727272728,True
+False,C1_Bright,Modular,raw,err_occupancy,above at baseline,7,0.0,inf,inf,0.22409148057235231,True
+False,C1_Bright,Modular,raw,err_total_area,above at baseline,7,0.0,inf,inf,0.22409148057235223,True
+False,C1_Bright,Modular,raw,err_mean_a,first observed exceedance,7,10.0,15.511830743139827,15.511830743139827,0.10617966872369652,True
+False,C1_Bright,Modular,raw,err_mean_b,first observed exceedance,7,30.0,10.760556233772354,10.760556233772354,0.12770733432693893,True
+False,C1_Bright,Modular,raw,err_mean_area,first observed exceedance,7,30.0,10.760556233772354,10.760556233772354,0.39674176960891905,True
+False,C1_Bright,Modular,raw,err_mean_ellipse,first observed exceedance,7,30.0,10.760556233772354,10.760556233772354,0.42129780238469533,True
+False,C1_Bright,Modular,raw,err_mean_aspect,first observed exceedance,7,5.0,18.52989171761314,18.52989171761314,0.19007461268980072,True
+False,C1_Bright,Modular,raw,err_mean_circularity,first observed exceedance,7,30.0,10.760556233772354,10.760556233772354,0.21239954955786078,False
+False,C1_Bright,Modular,raw,err_mean_perimeter,first observed exceedance,7,30.0,10.760556233772354,10.760556233772354,0.8693550814913176,False
+False,C1_Bright,Modular,raw,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,0.8462965978813877,False
+False,C1_Bright,Modular,raw,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.47246398804458106,False
+False,C1_Bright,Supported,auto,err_count,above at baseline,7,0.0,inf,inf,0.2727272727272727,False
+False,C1_Bright,Supported,auto,err_density,above at baseline,7,0.0,inf,inf,0.2727272727272728,False
+False,C1_Bright,Supported,auto,err_occupancy,above at baseline,7,0.0,inf,inf,0.22409148057235231,False
+False,C1_Bright,Supported,auto,err_total_area,above at baseline,7,0.0,inf,inf,0.22409148057235223,False
+False,C1_Bright,Supported,auto,err_mean_a,no observed exceedance,7,,,,,
+False,C1_Bright,Supported,auto,err_mean_b,no observed exceedance,7,,,,,
+False,C1_Bright,Supported,auto,err_mean_area,no observed exceedance,7,,,,,
+False,C1_Bright,Supported,auto,err_mean_ellipse,no observed exceedance,7,,,,,
+False,C1_Bright,Supported,auto,err_mean_aspect,no observed exceedance,7,,,,,
+False,C1_Bright,Supported,auto,err_mean_circularity,no observed exceedance,7,,,,,
+False,C1_Bright,Supported,auto,err_mean_perimeter,no observed exceedance,7,,,,,
+False,C1_Bright,Supported,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,0.8462965978813877,False
+False,C1_Bright,Supported,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.47246398804458106,False
+False,C1_Bright,Supported,median,err_count,above at baseline,7,0.0,inf,49.58318391281959,0.2727272727272727,True
+False,C1_Bright,Supported,median,err_density,above at baseline,7,0.0,inf,49.58318391281959,0.2727272727272728,True
+False,C1_Bright,Supported,median,err_occupancy,above at baseline,7,0.0,inf,49.58318391281959,0.22445069747949475,False
+False,C1_Bright,Supported,median,err_total_area,above at baseline,7,0.0,inf,49.58318391281959,0.22445069747949464,False
+False,C1_Bright,Supported,median,err_mean_a,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.30437699382038297,False
+False,C1_Bright,Supported,median,err_mean_b,no observed exceedance,7,,,,,
+False,C1_Bright,Supported,median,err_mean_area,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.20039813207208257,False
+False,C1_Bright,Supported,median,err_mean_ellipse,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.3162407339543694,False
+False,C1_Bright,Supported,median,err_mean_aspect,first observed exceedance,7,20.0,12.541798652994798,32.87260123800315,0.1891462246927053,True
+False,C1_Bright,Supported,median,err_mean_circularity,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.3789645915076728,False
+False,C1_Bright,Supported,median,err_mean_perimeter,first observed exceedance,7,50.0,8.554442281671705,15.632525434141154,0.8233854492934187,False
+False,C1_Bright,Supported,median,err_mean_radial_rms,above at baseline,7,0.0,inf,49.58318391281959,0.8482808313586846,False
+False,C1_Bright,Supported,median,err_mean_eccentricity,above at baseline,7,0.0,inf,49.58318391281959,0.4774020556668285,False
+False,C1_Bright,Supported,raw,err_count,above at baseline,7,0.0,inf,inf,0.2727272727272727,True
+False,C1_Bright,Supported,raw,err_density,above at baseline,7,0.0,inf,inf,0.2727272727272728,True
+False,C1_Bright,Supported,raw,err_occupancy,above at baseline,7,0.0,inf,inf,0.22409148057235231,True
+False,C1_Bright,Supported,raw,err_total_area,above at baseline,7,0.0,inf,inf,0.22409148057235223,True
+False,C1_Bright,Supported,raw,err_mean_a,first observed exceedance,7,10.0,15.511830743139827,15.511830743139827,0.10617966872369652,True
+False,C1_Bright,Supported,raw,err_mean_b,first observed exceedance,7,30.0,10.760556233772354,10.760556233772354,0.12770733432693893,True
+False,C1_Bright,Supported,raw,err_mean_area,first observed exceedance,7,30.0,10.760556233772354,10.760556233772354,0.3976930291963516,True
+False,C1_Bright,Supported,raw,err_mean_ellipse,first observed exceedance,7,30.0,10.760556233772354,10.760556233772354,0.42129780238469533,True
+False,C1_Bright,Supported,raw,err_mean_aspect,first observed exceedance,7,5.0,18.52989171761314,18.52989171761314,0.19007461268980072,True
+False,C1_Bright,Supported,raw,err_mean_circularity,first observed exceedance,7,30.0,10.760556233772354,10.760556233772354,0.21208993603972226,False
+False,C1_Bright,Supported,raw,err_mean_perimeter,first observed exceedance,7,30.0,10.760556233772354,10.760556233772354,0.8530822144046241,False
+False,C1_Bright,Supported,raw,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,0.8462965978813877,False
+False,C1_Bright,Supported,raw,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.47246398804458106,False
+False,C1_DsRed,Logistic,auto,err_count,above at baseline,7,0.0,inf,inf,0.45454545454545453,False
+False,C1_DsRed,Logistic,auto,err_density,above at baseline,7,0.0,inf,inf,0.4545454545454546,False
+False,C1_DsRed,Logistic,auto,err_occupancy,above at baseline,7,0.0,inf,inf,0.3234946206274996,False
+False,C1_DsRed,Logistic,auto,err_total_area,above at baseline,7,0.0,inf,inf,0.32349462062749956,False
+False,C1_DsRed,Logistic,auto,err_mean_a,no observed exceedance,7,,,,,
+False,C1_DsRed,Logistic,auto,err_mean_b,above at baseline,7,0.0,inf,inf,0.17001492167880664,False
+False,C1_DsRed,Logistic,auto,err_mean_area,above at baseline,7,0.0,inf,inf,0.24025986218291753,False
+False,C1_DsRed,Logistic,auto,err_mean_ellipse,above at baseline,7,0.0,inf,inf,0.24584588840266877,False
+False,C1_DsRed,Logistic,auto,err_mean_aspect,above at baseline,7,0.0,inf,inf,0.1282599520478503,False
+False,C1_DsRed,Logistic,auto,err_mean_circularity,no observed exceedance,7,,,,,
+False,C1_DsRed,Logistic,auto,err_mean_perimeter,above at baseline,7,0.0,inf,inf,0.1343292293472552,False
+False,C1_DsRed,Logistic,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,0.4364008020987879,False
+False,C1_DsRed,Logistic,auto,err_mean_eccentricity,no observed exceedance,7,,,,,
+False,C1_DsRed,Logistic,median,err_count,above at baseline,7,0.0,inf,44.24609518427484,0.45454545454545453,False
+False,C1_DsRed,Logistic,median,err_density,above at baseline,7,0.0,inf,44.24609518427484,0.4545454545454546,False
+False,C1_DsRed,Logistic,median,err_occupancy,above at baseline,7,0.0,inf,44.24609518427484,0.32546611840252354,False
+False,C1_DsRed,Logistic,median,err_total_area,above at baseline,7,0.0,inf,44.24609518427484,0.32546611840252354,False
+False,C1_DsRed,Logistic,median,err_mean_a,first observed exceedance,7,50.0,8.89481563636776,15.843739760910125,0.29644684118359554,False
+False,C1_DsRed,Logistic,median,err_mean_b,above at baseline,7,0.0,inf,44.24609518427484,0.16781570394793785,True
+False,C1_DsRed,Logistic,median,err_mean_area,above at baseline,7,0.0,inf,44.24609518427484,0.23664544959537362,True
+False,C1_DsRed,Logistic,median,err_mean_ellipse,above at baseline,7,0.0,inf,44.24609518427484,0.242599631014072,True
+False,C1_DsRed,Logistic,median,err_mean_aspect,above at baseline,7,0.0,inf,44.24609518427484,0.127764533590776,False
+False,C1_DsRed,Logistic,median,err_mean_circularity,first observed exceedance,7,50.0,8.89481563636776,15.843739760910125,0.2298485529981014,False
+False,C1_DsRed,Logistic,median,err_mean_perimeter,above at baseline,7,0.0,inf,44.24609518427484,0.13301375938078003,True
+False,C1_DsRed,Logistic,median,err_mean_radial_rms,above at baseline,7,0.0,inf,44.24609518427484,0.4332708992035461,False
+False,C1_DsRed,Logistic,median,err_mean_eccentricity,first observed exceedance,7,5.0,18.878153584121055,43.42864521869024,0.11755641385086671,False
+False,C1_DsRed,Logistic,raw,err_count,above at baseline,7,0.0,inf,inf,0.45454545454545453,False
+False,C1_DsRed,Logistic,raw,err_density,above at baseline,7,0.0,inf,inf,0.4545454545454546,False
+False,C1_DsRed,Logistic,raw,err_occupancy,above at baseline,7,0.0,inf,inf,0.3234946206274996,False
+False,C1_DsRed,Logistic,raw,err_total_area,above at baseline,7,0.0,inf,inf,0.32349462062749956,False
+False,C1_DsRed,Logistic,raw,err_mean_a,first observed exceedance,5,10.0,15.881632684483357,15.881632684483357,0.1725654365368901,True
+False,C1_DsRed,Logistic,raw,err_mean_b,above at baseline,5,0.0,inf,inf,0.17001492167880664,True
+False,C1_DsRed,Logistic,raw,err_mean_area,above at baseline,5,0.0,inf,inf,0.24025986218291753,True
+False,C1_DsRed,Logistic,raw,err_mean_ellipse,above at baseline,5,0.0,inf,inf,0.24584588840266877,True
+False,C1_DsRed,Logistic,raw,err_mean_aspect,above at baseline,5,0.0,inf,inf,0.1282599520478503,True
+False,C1_DsRed,Logistic,raw,err_mean_circularity,first observed exceedance,5,10.0,15.881632684483357,15.881632684483357,0.157432888117946,False
+False,C1_DsRed,Logistic,raw,err_mean_perimeter,above at baseline,5,0.0,inf,inf,0.1343292293472552,True
+False,C1_DsRed,Logistic,raw,err_mean_radial_rms,above at baseline,5,0.0,inf,inf,0.4364008020987879,False
+False,C1_DsRed,Logistic,raw,err_mean_eccentricity,first observed exceedance,5,1.0,25.878388391452066,25.878388391452066,0.24662650958561552,False
+False,C1_DsRed,Modular,auto,err_count,above at baseline,7,0.0,inf,inf,0.36363636363636365,False
+False,C1_DsRed,Modular,auto,err_density,above at baseline,7,0.0,inf,inf,0.36363636363636365,False
+False,C1_DsRed,Modular,auto,err_occupancy,above at baseline,7,0.0,inf,inf,0.24880301920802111,False
+False,C1_DsRed,Modular,auto,err_total_area,above at baseline,7,0.0,inf,inf,0.2488030192080212,False
+False,C1_DsRed,Modular,auto,err_mean_a,above at baseline,7,0.0,inf,inf,0.12198210556739887,False
+False,C1_DsRed,Modular,auto,err_mean_b,above at baseline,7,0.0,inf,inf,0.10488511944665069,False
+False,C1_DsRed,Modular,auto,err_mean_area,above at baseline,7,0.0,inf,inf,0.1804523983873955,False
+False,C1_DsRed,Modular,auto,err_mean_ellipse,above at baseline,7,0.0,inf,inf,0.18643611372125918,False
+False,C1_DsRed,Modular,auto,err_mean_aspect,no observed exceedance,7,,,,,
+False,C1_DsRed,Modular,auto,err_mean_circularity,first observed exceedance,7,1.0,25.878388391452066,62.66572859236281,0.14878823030772487,True
+False,C1_DsRed,Modular,auto,err_mean_perimeter,above at baseline,7,0.0,inf,inf,0.15473857231041238,False
+False,C1_DsRed,Modular,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,1.4083472847043212,False
+False,C1_DsRed,Modular,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.27024757034349045,False
+False,C1_DsRed,Modular,median,err_count,above at baseline,7,0.0,inf,44.24609518427484,0.18181818181818182,False
+False,C1_DsRed,Modular,median,err_density,above at baseline,7,0.0,inf,44.24609518427484,0.18181818181818182,False
+False,C1_DsRed,Modular,median,err_occupancy,above at baseline,7,0.0,inf,44.24609518427484,0.5673407311440319,False
+False,C1_DsRed,Modular,median,err_total_area,above at baseline,7,0.0,inf,44.24609518427484,0.5673407311440318,False
+False,C1_DsRed,Modular,median,err_mean_a,above at baseline,7,0.0,inf,44.24609518427484,0.43263314366701205,True
+False,C1_DsRed,Modular,median,err_mean_b,above at baseline,7,0.0,inf,44.24609518427484,0.3348054972442113,True
+False,C1_DsRed,Modular,median,err_mean_area,above at baseline,7,0.0,inf,44.24609518427484,0.9156386713982615,True
+False,C1_DsRed,Modular,median,err_mean_ellipse,above at baseline,7,0.0,inf,44.24609518427484,0.9805918768344114,True
+False,C1_DsRed,Modular,median,err_mean_aspect,first observed exceedance,7,20.0,12.873257449584496,32.60266001207626,0.12374948275048529,False
+False,C1_DsRed,Modular,median,err_mean_circularity,above at baseline,7,0.0,inf,44.24609518427484,0.14982392195954844,True
+False,C1_DsRed,Modular,median,err_mean_perimeter,above at baseline,7,0.0,inf,44.24609518427484,0.5760618766543667,True
+False,C1_DsRed,Modular,median,err_mean_radial_rms,above at baseline,7,0.0,inf,44.24609518427484,2.054111917028277,False
+False,C1_DsRed,Modular,median,err_mean_eccentricity,above at baseline,7,0.0,inf,44.24609518427484,0.41157677749107247,False
+False,C1_DsRed,Modular,raw,err_count,above at baseline,7,0.0,inf,inf,0.36363636363636365,True
+False,C1_DsRed,Modular,raw,err_density,above at baseline,7,0.0,inf,inf,0.36363636363636365,True
+False,C1_DsRed,Modular,raw,err_occupancy,above at baseline,7,0.0,inf,inf,0.24880301920802111,False
+False,C1_DsRed,Modular,raw,err_total_area,above at baseline,7,0.0,inf,inf,0.2488030192080212,False
+False,C1_DsRed,Modular,raw,err_mean_a,above at baseline,7,0.0,inf,inf,0.12198210556739887,True
+False,C1_DsRed,Modular,raw,err_mean_b,above at baseline,7,0.0,inf,inf,0.10488511944665069,True
+False,C1_DsRed,Modular,raw,err_mean_area,above at baseline,7,0.0,inf,inf,0.1804523983873955,True
+False,C1_DsRed,Modular,raw,err_mean_ellipse,above at baseline,7,0.0,inf,inf,0.18643611372125918,True
+False,C1_DsRed,Modular,raw,err_mean_aspect,first observed exceedance,7,1.0,25.878388391452066,25.878388391452066,0.12046442642139527,True
+False,C1_DsRed,Modular,raw,err_mean_circularity,first observed exceedance,7,5.0,18.878153584121055,18.878153584121055,0.18378542129932243,False
+False,C1_DsRed,Modular,raw,err_mean_perimeter,above at baseline,7,0.0,inf,inf,0.15473857231041238,True
+False,C1_DsRed,Modular,raw,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,1.4083472847043212,False
+False,C1_DsRed,Modular,raw,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.27024757034349045,False
+False,C1_DsRed,Supported,auto,err_count,above at baseline,7,0.0,inf,inf,0.36363636363636365,False
+False,C1_DsRed,Supported,auto,err_density,above at baseline,7,0.0,inf,inf,0.36363636363636365,False
+False,C1_DsRed,Supported,auto,err_occupancy,above at baseline,7,0.0,inf,inf,0.24880301920802111,False
+False,C1_DsRed,Supported,auto,err_total_area,above at baseline,7,0.0,inf,inf,0.2488030192080212,False
+False,C1_DsRed,Supported,auto,err_mean_a,above at baseline,7,0.0,inf,inf,0.12198210556739887,False
+False,C1_DsRed,Supported,auto,err_mean_b,above at baseline,7,0.0,inf,inf,0.10488511944665069,False
+False,C1_DsRed,Supported,auto,err_mean_area,above at baseline,7,0.0,inf,inf,0.1804523983873955,False
+False,C1_DsRed,Supported,auto,err_mean_ellipse,above at baseline,7,0.0,inf,inf,0.18643611372125918,False
+False,C1_DsRed,Supported,auto,err_mean_aspect,no observed exceedance,7,,,,,
+False,C1_DsRed,Supported,auto,err_mean_circularity,first observed exceedance,7,1.0,25.878388391452066,62.66572859236281,0.14878823030772487,True
+False,C1_DsRed,Supported,auto,err_mean_perimeter,above at baseline,7,0.0,inf,inf,0.15473857231041238,False
+False,C1_DsRed,Supported,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,1.4083472847043212,False
+False,C1_DsRed,Supported,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.27024757034349045,False
+False,C1_DsRed,Supported,median,err_count,above at baseline,7,0.0,inf,44.24609518427484,0.18181818181818182,False
+False,C1_DsRed,Supported,median,err_density,above at baseline,7,0.0,inf,44.24609518427484,0.18181818181818182,False
+False,C1_DsRed,Supported,median,err_occupancy,above at baseline,7,0.0,inf,44.24609518427484,0.5673407311440319,False
+False,C1_DsRed,Supported,median,err_total_area,above at baseline,7,0.0,inf,44.24609518427484,0.5673407311440318,False
+False,C1_DsRed,Supported,median,err_mean_a,above at baseline,7,0.0,inf,44.24609518427484,0.43263314366701205,True
+False,C1_DsRed,Supported,median,err_mean_b,above at baseline,7,0.0,inf,44.24609518427484,0.3348054972442113,True
+False,C1_DsRed,Supported,median,err_mean_area,above at baseline,7,0.0,inf,44.24609518427484,0.9156386713982615,True
+False,C1_DsRed,Supported,median,err_mean_ellipse,above at baseline,7,0.0,inf,44.24609518427484,0.9805918768344114,True
+False,C1_DsRed,Supported,median,err_mean_aspect,first observed exceedance,7,20.0,12.873257449584496,32.60266001207626,0.12374948275048529,False
+False,C1_DsRed,Supported,median,err_mean_circularity,above at baseline,7,0.0,inf,44.24609518427484,0.14982392195954844,True
+False,C1_DsRed,Supported,median,err_mean_perimeter,above at baseline,7,0.0,inf,44.24609518427484,0.5760618766543667,True
+False,C1_DsRed,Supported,median,err_mean_radial_rms,above at baseline,7,0.0,inf,44.24609518427484,2.054111917028277,False
+False,C1_DsRed,Supported,median,err_mean_eccentricity,above at baseline,7,0.0,inf,44.24609518427484,0.41157677749107247,False
+False,C1_DsRed,Supported,raw,err_count,above at baseline,7,0.0,inf,inf,0.36363636363636365,True
+False,C1_DsRed,Supported,raw,err_density,above at baseline,7,0.0,inf,inf,0.36363636363636365,True
+False,C1_DsRed,Supported,raw,err_occupancy,above at baseline,7,0.0,inf,inf,0.24880301920802111,False
+False,C1_DsRed,Supported,raw,err_total_area,above at baseline,7,0.0,inf,inf,0.2488030192080212,False
+False,C1_DsRed,Supported,raw,err_mean_a,above at baseline,7,0.0,inf,inf,0.12198210556739887,True
+False,C1_DsRed,Supported,raw,err_mean_b,above at baseline,7,0.0,inf,inf,0.10488511944665069,True
+False,C1_DsRed,Supported,raw,err_mean_area,above at baseline,7,0.0,inf,inf,0.1804523983873955,True
+False,C1_DsRed,Supported,raw,err_mean_ellipse,above at baseline,7,0.0,inf,inf,0.18643611372125918,True
+False,C1_DsRed,Supported,raw,err_mean_aspect,first observed exceedance,7,1.0,25.878388391452066,25.878388391452066,0.12046442642139527,True
+False,C1_DsRed,Supported,raw,err_mean_circularity,first observed exceedance,7,5.0,18.878153584121055,18.878153584121055,0.17509025083777208,False
+False,C1_DsRed,Supported,raw,err_mean_perimeter,above at baseline,7,0.0,inf,inf,0.15473857231041238,True
+False,C1_DsRed,Supported,raw,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,1.4083472847043212,False
+False,C1_DsRed,Supported,raw,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.27024757034349045,False
+False,C2_AF555,Logistic,auto,err_count,no observed exceedance,7,,,,,
+False,C2_AF555,Logistic,auto,err_density,no observed exceedance,7,,,,,
+False,C2_AF555,Logistic,auto,err_occupancy,first observed exceedance,7,50.0,6.707700748091955,27.747852872748876,0.26420637106398603,False
+False,C2_AF555,Logistic,auto,err_total_area,first observed exceedance,7,50.0,6.707700748091955,27.747852872748876,0.2642063710639861,False
+False,C2_AF555,Logistic,auto,err_mean_a,no observed exceedance,7,,,,,
+False,C2_AF555,Logistic,auto,err_mean_b,first observed exceedance,7,50.0,6.707700748091955,27.747852872748876,0.11507282061142798,False
+False,C2_AF555,Logistic,auto,err_mean_area,first observed exceedance,7,50.0,6.707700748091955,27.747852872748876,0.19062700817038478,False
+False,C2_AF555,Logistic,auto,err_mean_ellipse,first observed exceedance,7,50.0,6.707700748091955,27.747852872748876,0.18069364380072198,False
+False,C2_AF555,Logistic,auto,err_mean_aspect,no observed exceedance,7,,,,,
+False,C2_AF555,Logistic,auto,err_mean_circularity,first observed exceedance,7,50.0,6.707700748091955,27.747852872748876,0.12361003391492142,False
+False,C2_AF555,Logistic,auto,err_mean_perimeter,no observed exceedance,7,,,,,
+False,C2_AF555,Logistic,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,69.69421049366966,0.15566186211259514,False
+False,C2_AF555,Logistic,auto,err_mean_eccentricity,first observed exceedance,7,20.0,10.641783746104355,46.09930308383224,0.1310215693455762,False
+False,C2_AF555,Logistic,median,err_count,first observed exceedance,7,30.0,8.90291468526995,23.25561926891483,0.18181818181818182,False
+False,C2_AF555,Logistic,median,err_density,first observed exceedance,7,30.0,8.90291468526995,23.25561926891483,0.1818181818181818,False
+False,C2_AF555,Logistic,median,err_occupancy,first observed exceedance,7,30.0,8.90291468526995,23.25561926891483,0.5039015881758928,False
+False,C2_AF555,Logistic,median,err_total_area,first observed exceedance,7,30.0,8.90291468526995,23.25561926891483,0.5039015881758928,False
+False,C2_AF555,Logistic,median,err_mean_a,first observed exceedance,6,30.0,8.90291468526995,23.25561926891483,0.23664771755508318,False
+False,C2_AF555,Logistic,median,err_mean_b,first observed exceedance,6,30.0,8.90291468526995,23.25561926891483,0.21123668668299156,False
+False,C2_AF555,Logistic,median,err_mean_area,first observed exceedance,6,30.0,8.90291468526995,23.25561926891483,0.39365749665942457,False
+False,C2_AF555,Logistic,median,err_mean_ellipse,first observed exceedance,6,30.0,8.90291468526995,23.25561926891483,0.3882580632539299,False
+False,C2_AF555,Logistic,median,err_mean_aspect,first observed exceedance,6,30.0,8.90291468526995,23.25561926891483,0.11300099404180547,False
+False,C2_AF555,Logistic,median,err_mean_circularity,first observed exceedance,6,20.0,10.641783746104355,30.56419104968434,0.10084101238722941,False
+False,C2_AF555,Logistic,median,err_mean_perimeter,no observed exceedance,6,,,,,
+False,C2_AF555,Logistic,median,err_mean_radial_rms,above at baseline,6,0.0,inf,44.13340590181139,0.18985739355519257,False
+False,C2_AF555,Logistic,median,err_mean_eccentricity,above at baseline,6,0.0,inf,44.13340590181139,0.13456950642173088,False
+False,C2_AF555,Logistic,raw,err_count,first observed exceedance,7,1.0,23.657335741865584,23.657335741865584,0.36363636363636365,False
+False,C2_AF555,Logistic,raw,err_density,first observed exceedance,7,1.0,23.657335741865584,23.657335741865584,0.3636363636363636,False
+False,C2_AF555,Logistic,raw,err_occupancy,first observed exceedance,7,1.0,23.657335741865584,23.657335741865584,0.6802074726888827,False
+False,C2_AF555,Logistic,raw,err_total_area,first observed exceedance,7,1.0,23.657335741865584,23.657335741865584,0.6802074726888828,False
+False,C2_AF555,Logistic,raw,err_mean_a,first observed exceedance,4,1.0,23.657335741865584,23.657335741865584,0.2343622855807468,False
+False,C2_AF555,Logistic,raw,err_mean_b,first observed exceedance,4,1.0,23.657335741865584,23.657335741865584,0.3070728257573642,False
+False,C2_AF555,Logistic,raw,err_mean_area,first observed exceedance,4,1.0,23.657335741865584,23.657335741865584,0.4974688856539586,False
+False,C2_AF555,Logistic,raw,err_mean_ellipse,first observed exceedance,4,1.0,23.657335741865584,23.657335741865584,0.49386420009679777,False
+False,C2_AF555,Logistic,raw,err_mean_aspect,no observed exceedance,4,,,,,
+False,C2_AF555,Logistic,raw,err_mean_circularity,first observed exceedance,4,1.0,23.657335741865584,23.657335741865584,0.18841702903108368,False
+False,C2_AF555,Logistic,raw,err_mean_perimeter,first observed exceedance,4,1.0,23.657335741865584,23.657335741865584,0.16856872924864685,False
+False,C2_AF555,Logistic,raw,err_mean_radial_rms,above at baseline,4,0.0,inf,inf,0.15566186211259514,False
+False,C2_AF555,Logistic,raw,err_mean_eccentricity,first observed exceedance,4,1.0,23.657335741865584,23.657335741865584,0.6590532072179951,False
+False,C2_AF555,Modular,auto,err_count,above at baseline,7,0.0,inf,69.69421049366966,0.2727272727272727,False
+False,C2_AF555,Modular,auto,err_density,above at baseline,7,0.0,inf,69.69421049366966,0.2727272727272728,False
+False,C2_AF555,Modular,auto,err_occupancy,no observed exceedance,7,,,,,
+False,C2_AF555,Modular,auto,err_total_area,no observed exceedance,7,,,,,
+False,C2_AF555,Modular,auto,err_mean_a,above at baseline,7,0.0,inf,69.69421049366966,0.16574849536138236,False
+False,C2_AF555,Modular,auto,err_mean_b,above at baseline,7,0.0,inf,69.69421049366966,0.19850139836315756,False
+False,C2_AF555,Modular,auto,err_mean_area,above at baseline,7,0.0,inf,69.69421049366966,0.25951135067081094,False
+False,C2_AF555,Modular,auto,err_mean_ellipse,above at baseline,7,0.0,inf,69.69421049366966,0.2529843647410981,False
+False,C2_AF555,Modular,auto,err_mean_aspect,first observed exceedance,7,50.0,6.707700748091955,27.747852872748876,0.11002913972408897,False
+False,C2_AF555,Modular,auto,err_mean_circularity,above at baseline,7,0.0,inf,69.69421049366966,0.12136981916703894,False
+False,C2_AF555,Modular,auto,err_mean_perimeter,above at baseline,7,0.0,inf,69.69421049366966,0.13203297323706073,False
+False,C2_AF555,Modular,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,69.69421049366966,1.1803868000553754,False
+False,C2_AF555,Modular,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,69.69421049366966,0.37692581339358106,False
+False,C2_AF555,Modular,median,err_count,above at baseline,7,0.0,inf,44.13340590181139,0.2727272727272727,False
+False,C2_AF555,Modular,median,err_density,above at baseline,7,0.0,inf,44.13340590181139,0.2727272727272728,False
+False,C2_AF555,Modular,median,err_occupancy,first observed exceedance,7,50.0,6.707700748091955,13.855919831371597,1.0,False
+False,C2_AF555,Modular,median,err_total_area,first observed exceedance,7,50.0,6.707700748091955,13.855919831371597,1.0,False
+False,C2_AF555,Modular,median,err_mean_a,above at baseline,6,0.0,inf,44.13340590181139,0.1700702021419521,False
+False,C2_AF555,Modular,median,err_mean_b,above at baseline,6,0.0,inf,44.13340590181139,0.20183133114736615,False
+False,C2_AF555,Modular,median,err_mean_area,above at baseline,6,0.0,inf,44.13340590181139,0.2606293687951633,False
+False,C2_AF555,Modular,median,err_mean_ellipse,above at baseline,6,0.0,inf,44.13340590181139,0.25593348113187275,False
+False,C2_AF555,Modular,median,err_mean_aspect,first observed exceedance,6,20.0,10.641783746104355,30.56419104968434,0.10524134547455619,True
+False,C2_AF555,Modular,median,err_mean_circularity,first observed exceedance,6,10.0,13.633640599925197,40.043349958866024,0.12026617783768839,False
+False,C2_AF555,Modular,median,err_mean_perimeter,above at baseline,6,0.0,inf,44.13340590181139,0.14879509973576893,False
+False,C2_AF555,Modular,median,err_mean_radial_rms,above at baseline,6,0.0,inf,44.13340590181139,1.097530802007888,False
+False,C2_AF555,Modular,median,err_mean_eccentricity,above at baseline,6,0.0,inf,44.13340590181139,0.4026544194257828,False
+False,C2_AF555,Modular,raw,err_count,above at baseline,7,0.0,inf,inf,0.2727272727272727,False
+False,C2_AF555,Modular,raw,err_density,above at baseline,7,0.0,inf,inf,0.2727272727272728,False
+False,C2_AF555,Modular,raw,err_occupancy,first observed exceedance,7,20.0,10.641783746104355,10.641783746104355,0.7095382355641238,False
+False,C2_AF555,Modular,raw,err_total_area,first observed exceedance,7,20.0,10.641783746104355,10.641783746104355,0.7095382355641239,False
+False,C2_AF555,Modular,raw,err_mean_a,above at baseline,6,0.0,inf,inf,0.165398525539747,False
+False,C2_AF555,Modular,raw,err_mean_b,above at baseline,6,0.0,inf,inf,0.19872682073045328,False
+False,C2_AF555,Modular,raw,err_mean_area,above at baseline,6,0.0,inf,inf,0.25951135067081094,False
+False,C2_AF555,Modular,raw,err_mean_ellipse,above at baseline,6,0.0,inf,inf,0.2528892028525303,False
+False,C2_AF555,Modular,raw,err_mean_aspect,first observed exceedance,6,1.0,23.657335741865584,23.657335741865584,0.133974543926741,True
+False,C2_AF555,Modular,raw,err_mean_circularity,above at baseline,6,0.0,inf,inf,0.12224133241045469,False
+False,C2_AF555,Modular,raw,err_mean_perimeter,above at baseline,6,0.0,inf,inf,0.13177811174218151,True
+False,C2_AF555,Modular,raw,err_mean_radial_rms,above at baseline,6,0.0,inf,inf,1.19132807364784,False
+False,C2_AF555,Modular,raw,err_mean_eccentricity,above at baseline,6,0.0,inf,inf,0.390274788060468,False
+False,C2_AF555,Supported,auto,err_count,above at baseline,7,0.0,inf,69.69421049366966,0.2727272727272727,False
+False,C2_AF555,Supported,auto,err_density,above at baseline,7,0.0,inf,69.69421049366966,0.2727272727272728,False
+False,C2_AF555,Supported,auto,err_occupancy,no observed exceedance,7,,,,,
+False,C2_AF555,Supported,auto,err_total_area,no observed exceedance,7,,,,,
+False,C2_AF555,Supported,auto,err_mean_a,above at baseline,7,0.0,inf,69.69421049366966,0.16574849536138236,False
+False,C2_AF555,Supported,auto,err_mean_b,above at baseline,7,0.0,inf,69.69421049366966,0.1985013983631573,False
+False,C2_AF555,Supported,auto,err_mean_area,above at baseline,7,0.0,inf,69.69421049366966,0.2563376218016813,False
+False,C2_AF555,Supported,auto,err_mean_ellipse,above at baseline,7,0.0,inf,69.69421049366966,0.2529843647410981,False
+False,C2_AF555,Supported,auto,err_mean_aspect,first observed exceedance,7,50.0,6.707700748091955,27.747852872748876,0.11002913972408897,False
+False,C2_AF555,Supported,auto,err_mean_circularity,first observed exceedance,7,30.0,8.90291468526995,37.98459704780741,0.16422606957635993,False
+False,C2_AF555,Supported,auto,err_mean_perimeter,above at baseline,7,0.0,inf,69.69421049366966,0.17256216613269315,False
+False,C2_AF555,Supported,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,69.69421049366966,1.1803868000553752,False
+False,C2_AF555,Supported,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,69.69421049366966,0.37692581339358106,False
+False,C2_AF555,Supported,median,err_count,above at baseline,7,0.0,inf,44.13340590181139,0.2727272727272727,False
+False,C2_AF555,Supported,median,err_density,above at baseline,7,0.0,inf,44.13340590181139,0.2727272727272728,False
+False,C2_AF555,Supported,median,err_occupancy,first observed exceedance,7,50.0,6.707700748091955,13.855919831371597,1.0,False
+False,C2_AF555,Supported,median,err_total_area,first observed exceedance,7,50.0,6.707700748091955,13.855919831371597,1.0,False
+False,C2_AF555,Supported,median,err_mean_a,above at baseline,6,0.0,inf,44.13340590181139,0.17007767800968634,False
+False,C2_AF555,Supported,median,err_mean_b,above at baseline,6,0.0,inf,44.13340590181139,0.2018120286692862,False
+False,C2_AF555,Supported,median,err_mean_area,above at baseline,6,0.0,inf,44.13340590181139,0.258429397647244,False
+False,C2_AF555,Supported,median,err_mean_ellipse,above at baseline,6,0.0,inf,44.13340590181139,0.25592908154799116,False
+False,C2_AF555,Supported,median,err_mean_aspect,first observed exceedance,6,20.0,10.641783746104355,30.56419104968434,0.10525111869162594,True
+False,C2_AF555,Supported,median,err_mean_circularity,first observed exceedance,6,20.0,10.641783746104355,30.56419104968434,0.17264906283149686,False
+False,C2_AF555,Supported,median,err_mean_perimeter,above at baseline,6,0.0,inf,44.13340590181139,0.17871506690733557,False
+False,C2_AF555,Supported,median,err_mean_radial_rms,above at baseline,6,0.0,inf,44.13340590181139,1.0971741190246478,False
+False,C2_AF555,Supported,median,err_mean_eccentricity,above at baseline,6,0.0,inf,44.13340590181139,0.40007529518033785,False
+False,C2_AF555,Supported,raw,err_count,above at baseline,7,0.0,inf,inf,0.2727272727272727,False
+False,C2_AF555,Supported,raw,err_density,above at baseline,7,0.0,inf,inf,0.2727272727272728,False
+False,C2_AF555,Supported,raw,err_occupancy,first observed exceedance,7,20.0,10.641783746104355,10.641783746104355,0.7092628293399431,False
+False,C2_AF555,Supported,raw,err_total_area,first observed exceedance,7,20.0,10.641783746104355,10.641783746104355,0.7092628293399431,False
+False,C2_AF555,Supported,raw,err_mean_a,above at baseline,6,0.0,inf,inf,0.16574849536138236,False
+False,C2_AF555,Supported,raw,err_mean_b,above at baseline,6,0.0,inf,inf,0.1985013983631573,False
+False,C2_AF555,Supported,raw,err_mean_area,above at baseline,6,0.0,inf,inf,0.2563376218016813,False
+False,C2_AF555,Supported,raw,err_mean_ellipse,above at baseline,6,0.0,inf,inf,0.2529843647410981,False
+False,C2_AF555,Supported,raw,err_mean_aspect,first observed exceedance,6,1.0,23.657335741865584,23.657335741865584,0.1333296733374704,True
+False,C2_AF555,Supported,raw,err_mean_circularity,first observed exceedance,6,1.0,23.657335741865584,23.657335741865584,0.31413525838541767,False
+False,C2_AF555,Supported,raw,err_mean_perimeter,above at baseline,6,0.0,inf,inf,0.17256216613269315,True
+False,C2_AF555,Supported,raw,err_mean_radial_rms,above at baseline,6,0.0,inf,inf,1.1803868000553752,False
+False,C2_AF555,Supported,raw,err_mean_eccentricity,above at baseline,6,0.0,inf,inf,0.37692581339358106,False
+False,C2bis_AF555,Logistic,auto,err_count,no observed exceedance,7,,,,,
+False,C2bis_AF555,Logistic,auto,err_density,no observed exceedance,7,,,,,
+False,C2bis_AF555,Logistic,auto,err_occupancy,above at baseline,7,0.0,inf,71.77066503120895,0.11006165551620098,False
+False,C2bis_AF555,Logistic,auto,err_total_area,above at baseline,7,0.0,inf,71.77066503120895,0.11006165551620099,False
+False,C2bis_AF555,Logistic,auto,err_mean_a,no observed exceedance,7,,,,,
+False,C2bis_AF555,Logistic,auto,err_mean_b,no observed exceedance,7,,,,,
+False,C2bis_AF555,Logistic,auto,err_mean_area,above at baseline,7,0.0,inf,71.77066503120895,0.11006165551620097,False
+False,C2bis_AF555,Logistic,auto,err_mean_ellipse,above at baseline,7,0.0,inf,71.77066503120895,0.10860984351324504,False
+False,C2bis_AF555,Logistic,auto,err_mean_aspect,no observed exceedance,7,,,,,
+False,C2bis_AF555,Logistic,auto,err_mean_circularity,no observed exceedance,7,,,,,
+False,C2bis_AF555,Logistic,auto,err_mean_perimeter,no observed exceedance,7,,,,,
+False,C2bis_AF555,Logistic,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,71.77066503120895,0.17244441807224825,False
+False,C2bis_AF555,Logistic,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,71.77066503120895,0.2676077876745174,False
+False,C2bis_AF555,Logistic,median,err_count,first observed exceedance,7,30.0,8.663142077717552,22.43021141703702,0.36363636363636365,False
+False,C2bis_AF555,Logistic,median,err_density,first observed exceedance,7,30.0,8.663142077717552,22.43021141703702,0.3636363636363636,False
+False,C2bis_AF555,Logistic,median,err_occupancy,above at baseline,7,0.0,inf,44.67697939560481,0.1178013905286633,False
+False,C2bis_AF555,Logistic,median,err_total_area,above at baseline,7,0.0,inf,44.67697939560481,0.11780139052866338,False
+False,C2bis_AF555,Logistic,median,err_mean_a,first observed exceedance,7,50.0,6.462233829840055,13.445272828078384,0.35559987358579614,False
+False,C2bis_AF555,Logistic,median,err_mean_b,first observed exceedance,7,30.0,8.663142077717552,22.43021141703702,0.10849733876653155,False
+False,C2bis_AF555,Logistic,median,err_mean_area,above at baseline,7,0.0,inf,44.67697939560481,0.11780139052866333,True
+False,C2bis_AF555,Logistic,median,err_mean_ellipse,above at baseline,7,0.0,inf,44.67697939560481,0.1159067075096795,True
+False,C2bis_AF555,Logistic,median,err_mean_aspect,first observed exceedance,7,50.0,6.462233829840055,13.445272828078384,0.20044701082031727,False
+False,C2bis_AF555,Logistic,median,err_mean_circularity,first observed exceedance,7,50.0,6.462233829840055,13.445272828078384,0.6516261271401852,False
+False,C2bis_AF555,Logistic,median,err_mean_perimeter,first observed exceedance,7,30.0,8.663142077717552,22.43021141703702,0.11366782502708599,False
+False,C2bis_AF555,Logistic,median,err_mean_radial_rms,above at baseline,7,0.0,inf,44.67697939560481,0.25533155459225826,False
+False,C2bis_AF555,Logistic,median,err_mean_eccentricity,above at baseline,7,0.0,inf,44.67697939560481,0.3132527758736626,False
+False,C2bis_AF555,Logistic,raw,err_count,first observed exceedance,7,5.0,16.314028616774586,16.314028616774586,0.45454545454545453,False
+False,C2bis_AF555,Logistic,raw,err_density,first observed exceedance,7,5.0,16.314028616774586,16.314028616774586,0.45454545454545453,False
+False,C2bis_AF555,Logistic,raw,err_occupancy,above at baseline,7,0.0,inf,inf,0.1097992916174735,False
+False,C2bis_AF555,Logistic,raw,err_total_area,above at baseline,7,0.0,inf,inf,0.10979929161747343,False
+False,C2bis_AF555,Logistic,raw,err_mean_a,first observed exceedance,4,5.0,16.314028616774586,16.314028616774586,0.2562902259924499,False
+False,C2bis_AF555,Logistic,raw,err_mean_b,first observed exceedance,4,5.0,16.314028616774586,16.314028616774586,0.13909648940930192,False
+False,C2bis_AF555,Logistic,raw,err_mean_area,above at baseline,4,0.0,inf,inf,0.10979929161747357,True
+False,C2bis_AF555,Logistic,raw,err_mean_ellipse,above at baseline,4,0.0,inf,inf,0.10815316838273861,True
+False,C2bis_AF555,Logistic,raw,err_mean_aspect,first observed exceedance,4,5.0,16.314028616774586,16.314028616774586,0.18615234584157178,True
+False,C2bis_AF555,Logistic,raw,err_mean_circularity,first observed exceedance,4,5.0,16.314028616774586,16.314028616774586,0.1780915332064823,False
+False,C2bis_AF555,Logistic,raw,err_mean_perimeter,first observed exceedance,4,5.0,16.314028616774586,16.314028616774586,0.29602881477902504,False
+False,C2bis_AF555,Logistic,raw,err_mean_radial_rms,above at baseline,4,0.0,inf,inf,0.1810825413310055,False
+False,C2bis_AF555,Logistic,raw,err_mean_eccentricity,above at baseline,4,0.0,inf,inf,0.27161219589312025,False
+False,C2bis_AF555,Modular,auto,err_count,above at baseline,7,0.0,inf,71.77066503120895,0.18181818181818182,False
+False,C2bis_AF555,Modular,auto,err_density,above at baseline,7,0.0,inf,71.77066503120895,0.1818181818181819,False
+False,C2bis_AF555,Modular,auto,err_occupancy,above at baseline,7,0.0,inf,71.77066503120895,0.1791945428309064,False
+False,C2bis_AF555,Modular,auto,err_total_area,above at baseline,7,0.0,inf,71.77066503120895,0.17919454283090636,False
+False,C2bis_AF555,Modular,auto,err_mean_a,no observed exceedance,7,,,,,
+False,C2bis_AF555,Modular,auto,err_mean_b,no observed exceedance,7,,,,,
+False,C2bis_AF555,Modular,auto,err_mean_area,no observed exceedance,7,,,,,
+False,C2bis_AF555,Modular,auto,err_mean_ellipse,no observed exceedance,7,,,,,
+False,C2bis_AF555,Modular,auto,err_mean_aspect,no observed exceedance,7,,,,,
+False,C2bis_AF555,Modular,auto,err_mean_circularity,first observed exceedance,7,20.0,10.435856550498599,48.979139274334564,0.10199804864491138,True
+False,C2bis_AF555,Modular,auto,err_mean_perimeter,first observed exceedance,7,50.0,6.462233829840055,44.20012159524638,0.10000196193202052,False
+False,C2bis_AF555,Modular,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,71.77066503120895,1.3838934062604775,False
+False,C2bis_AF555,Modular,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,71.77066503120895,0.42901073851378846,False
+False,C2bis_AF555,Modular,median,err_count,above at baseline,7,0.0,inf,44.67697939560481,0.18181818181818182,True
+False,C2bis_AF555,Modular,median,err_density,above at baseline,7,0.0,inf,44.67697939560481,0.1818181818181819,True
+False,C2bis_AF555,Modular,median,err_occupancy,above at baseline,7,0.0,inf,44.67697939560481,0.1675193493375311,False
+False,C2bis_AF555,Modular,median,err_total_area,above at baseline,7,0.0,inf,44.67697939560481,0.16751934933753104,False
+False,C2bis_AF555,Modular,median,err_mean_a,first observed exceedance,7,1.0,23.465291314183503,44.633880079153144,0.14415647440251086,False
+False,C2bis_AF555,Modular,median,err_mean_b,first observed exceedance,7,50.0,6.462233829840055,13.445272828078384,0.2873201915180819,False
+False,C2bis_AF555,Modular,median,err_mean_area,first observed exceedance,7,30.0,8.663142077717552,22.43021141703702,0.1899350649350648,False
+False,C2bis_AF555,Modular,median,err_mean_ellipse,first observed exceedance,7,1.0,23.465291314183503,44.633880079153144,0.13846100264815273,False
+False,C2bis_AF555,Modular,median,err_mean_aspect,first observed exceedance,7,1.0,23.465291314183503,44.633880079153144,0.11271543152870382,True
+False,C2bis_AF555,Modular,median,err_mean_circularity,above at baseline,7,0.0,inf,44.67697939560481,0.1034633878101009,False
+False,C2bis_AF555,Modular,median,err_mean_perimeter,first observed exceedance,7,1.0,23.465291314183503,44.633880079153144,0.1594225074223348,False
+False,C2bis_AF555,Modular,median,err_mean_radial_rms,above at baseline,7,0.0,inf,44.67697939560481,1.4552161575323463,False
+False,C2bis_AF555,Modular,median,err_mean_eccentricity,above at baseline,7,0.0,inf,44.67697939560481,0.4685295405249086,False
+False,C2bis_AF555,Modular,raw,err_count,above at baseline,7,0.0,inf,inf,0.18181818181818182,True
+False,C2bis_AF555,Modular,raw,err_density,above at baseline,7,0.0,inf,inf,0.1818181818181819,True
+False,C2bis_AF555,Modular,raw,err_occupancy,above at baseline,7,0.0,inf,inf,0.17952249770431591,False
+False,C2bis_AF555,Modular,raw,err_total_area,above at baseline,7,0.0,inf,inf,0.1795224977043158,False
+False,C2bis_AF555,Modular,raw,err_mean_a,first observed exceedance,7,1.0,23.465291314183503,23.465291314183503,0.24372923944797625,True
+False,C2bis_AF555,Modular,raw,err_mean_b,first observed exceedance,7,5.0,16.314028616774586,16.314028616774586,0.285852088549568,False
+False,C2bis_AF555,Modular,raw,err_mean_area,first observed exceedance,7,1.0,23.465291314183503,23.465291314183503,0.14561196379378183,False
+False,C2bis_AF555,Modular,raw,err_mean_ellipse,first observed exceedance,7,1.0,23.465291314183503,23.465291314183503,0.23158733787038666,True
+False,C2bis_AF555,Modular,raw,err_mean_aspect,first observed exceedance,7,1.0,23.465291314183503,23.465291314183503,0.21703194924579966,False
+False,C2bis_AF555,Modular,raw,err_mean_circularity,first observed exceedance,7,1.0,23.465291314183503,23.465291314183503,0.22008701678586123,False
+False,C2bis_AF555,Modular,raw,err_mean_perimeter,first observed exceedance,7,1.0,23.465291314183503,23.465291314183503,0.35410025692445385,False
+False,C2bis_AF555,Modular,raw,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,1.3915933519465882,False
+False,C2bis_AF555,Modular,raw,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.43241030647456624,False
+False,C2bis_AF555,Supported,auto,err_count,above at baseline,7,0.0,inf,71.77066503120895,0.18181818181818182,False
+False,C2bis_AF555,Supported,auto,err_density,above at baseline,7,0.0,inf,71.77066503120895,0.1818181818181819,False
+False,C2bis_AF555,Supported,auto,err_occupancy,above at baseline,7,0.0,inf,71.77066503120895,0.1791945428309064,False
+False,C2bis_AF555,Supported,auto,err_total_area,above at baseline,7,0.0,inf,71.77066503120895,0.17919454283090636,False
+False,C2bis_AF555,Supported,auto,err_mean_a,no observed exceedance,7,,,,,
+False,C2bis_AF555,Supported,auto,err_mean_b,no observed exceedance,7,,,,,
+False,C2bis_AF555,Supported,auto,err_mean_area,no observed exceedance,7,,,,,
+False,C2bis_AF555,Supported,auto,err_mean_ellipse,no observed exceedance,7,,,,,
+False,C2bis_AF555,Supported,auto,err_mean_aspect,no observed exceedance,7,,,,,
+False,C2bis_AF555,Supported,auto,err_mean_circularity,first observed exceedance,7,20.0,10.435856550498599,48.979139274334564,0.10199804864491138,True
+False,C2bis_AF555,Supported,auto,err_mean_perimeter,first observed exceedance,7,50.0,6.462233829840055,44.20012159524638,0.10000196193202052,False
+False,C2bis_AF555,Supported,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,71.77066503120895,1.3838934062604775,False
+False,C2bis_AF555,Supported,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,71.77066503120895,0.42901073851378846,False
+False,C2bis_AF555,Supported,median,err_count,above at baseline,7,0.0,inf,44.67697939560481,0.18181818181818182,True
+False,C2bis_AF555,Supported,median,err_density,above at baseline,7,0.0,inf,44.67697939560481,0.1818181818181819,True
+False,C2bis_AF555,Supported,median,err_occupancy,above at baseline,7,0.0,inf,44.67697939560481,0.1675193493375311,False
+False,C2bis_AF555,Supported,median,err_total_area,above at baseline,7,0.0,inf,44.67697939560481,0.16751934933753104,False
+False,C2bis_AF555,Supported,median,err_mean_a,first observed exceedance,7,1.0,23.465291314183503,44.633880079153144,0.14415647440251086,False
+False,C2bis_AF555,Supported,median,err_mean_b,first observed exceedance,7,50.0,6.462233829840055,13.445272828078384,0.2873201915180819,False
+False,C2bis_AF555,Supported,median,err_mean_area,first observed exceedance,7,30.0,8.663142077717552,22.43021141703702,0.190055315055315,False
+False,C2bis_AF555,Supported,median,err_mean_ellipse,first observed exceedance,7,1.0,23.465291314183503,44.633880079153144,0.13846100264815273,False
+False,C2bis_AF555,Supported,median,err_mean_aspect,first observed exceedance,7,1.0,23.465291314183503,44.633880079153144,0.11271543152870382,True
+False,C2bis_AF555,Supported,median,err_mean_circularity,above at baseline,7,0.0,inf,44.67697939560481,0.1034633878101009,False
+False,C2bis_AF555,Supported,median,err_mean_perimeter,first observed exceedance,7,1.0,23.465291314183503,44.633880079153144,0.1594225074223348,False
+False,C2bis_AF555,Supported,median,err_mean_radial_rms,above at baseline,7,0.0,inf,44.67697939560481,1.4552161575323463,False
+False,C2bis_AF555,Supported,median,err_mean_eccentricity,above at baseline,7,0.0,inf,44.67697939560481,0.4685295405249086,False
+False,C2bis_AF555,Supported,raw,err_count,above at baseline,7,0.0,inf,inf,0.18181818181818182,True
+False,C2bis_AF555,Supported,raw,err_density,above at baseline,7,0.0,inf,inf,0.1818181818181819,True
+False,C2bis_AF555,Supported,raw,err_occupancy,above at baseline,7,0.0,inf,inf,0.17952249770431591,False
+False,C2bis_AF555,Supported,raw,err_total_area,above at baseline,7,0.0,inf,inf,0.1795224977043158,False
+False,C2bis_AF555,Supported,raw,err_mean_a,first observed exceedance,7,1.0,23.465291314183503,23.465291314183503,0.14247188780543935,True
+False,C2bis_AF555,Supported,raw,err_mean_b,first observed exceedance,7,5.0,16.314028616774586,16.314028616774586,0.2864001718281765,False
+False,C2bis_AF555,Supported,raw,err_mean_area,first observed exceedance,7,5.0,16.314028616774586,16.314028616774586,0.6404302767939131,False
+False,C2bis_AF555,Supported,raw,err_mean_ellipse,first observed exceedance,7,1.0,23.465291314183503,23.465291314183503,0.1306772624016553,True
+False,C2bis_AF555,Supported,raw,err_mean_aspect,first observed exceedance,7,1.0,23.465291314183503,23.465291314183503,0.11876457788173775,True
+False,C2bis_AF555,Supported,raw,err_mean_circularity,first observed exceedance,7,1.0,23.465291314183503,23.465291314183503,0.1414905472121505,False
+False,C2bis_AF555,Supported,raw,err_mean_perimeter,first observed exceedance,7,1.0,23.465291314183503,23.465291314183503,0.19029384793063547,False
+False,C2bis_AF555,Supported,raw,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,1.3915933519465882,False
+False,C2bis_AF555,Supported,raw,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.43241030647456624,False
+False,C3_AF555,Logistic,auto,err_count,no observed exceedance,7,,,,,
+False,C3_AF555,Logistic,auto,err_density,no observed exceedance,7,,,,,
+False,C3_AF555,Logistic,auto,err_occupancy,above at baseline,7,0.0,inf,80.4823075688762,0.3021965706600919,False
+False,C3_AF555,Logistic,auto,err_total_area,above at baseline,7,0.0,inf,80.4823075688762,0.3021965706600919,False
+False,C3_AF555,Logistic,auto,err_mean_a,no observed exceedance,7,,,,,
+False,C3_AF555,Logistic,auto,err_mean_b,above at baseline,7,0.0,inf,80.4823075688762,0.13871253416007387,False
+False,C3_AF555,Logistic,auto,err_mean_area,above at baseline,7,0.0,inf,80.4823075688762,0.23241622772610096,False
+False,C3_AF555,Logistic,auto,err_mean_ellipse,above at baseline,7,0.0,inf,80.4823075688762,0.23528812844204097,False
+False,C3_AF555,Logistic,auto,err_mean_aspect,no observed exceedance,7,,,,,
+False,C3_AF555,Logistic,auto,err_mean_circularity,no observed exceedance,7,,,,,
+False,C3_AF555,Logistic,auto,err_mean_perimeter,above at baseline,7,0.0,inf,80.4823075688762,0.10122296013164779,True
+False,C3_AF555,Logistic,auto,err_mean_radial_rms,first observed exceedance,7,50.0,6.358346664450006,33.56392674836567,0.12857584103877193,False
+False,C3_AF555,Logistic,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,80.4823075688762,0.30161901457003354,False
+False,C3_AF555,Logistic,median,err_count,first observed exceedance,7,5.0,16.40208690790749,44.04860648406623,0.18181818181818182,True
+False,C3_AF555,Logistic,median,err_density,first observed exceedance,7,5.0,16.40208690790749,44.04860648406623,0.1818181818181818,True
+False,C3_AF555,Logistic,median,err_occupancy,above at baseline,7,0.0,inf,46.97234540493507,0.3150285778325676,False
+False,C3_AF555,Logistic,median,err_total_area,above at baseline,7,0.0,inf,46.97234540493507,0.31502857783256744,False
+False,C3_AF555,Logistic,median,err_mean_a,first observed exceedance,6,5.0,16.40208690790749,44.04860648406623,0.12502754252231707,True
+False,C3_AF555,Logistic,median,err_mean_b,above at baseline,6,0.0,inf,46.97234540493507,0.1529261540417016,False
+False,C3_AF555,Logistic,median,err_mean_area,above at baseline,6,0.0,inf,46.97234540493507,0.24653143561582413,False
+False,C3_AF555,Logistic,median,err_mean_ellipse,above at baseline,6,0.0,inf,46.97234540493507,0.24906220406186275,False
+False,C3_AF555,Logistic,median,err_mean_aspect,no observed exceedance,6,,,,,
+False,C3_AF555,Logistic,median,err_mean_circularity,first observed exceedance,6,20.0,10.312346223737654,30.600387547377522,0.11224854830083004,False
+False,C3_AF555,Logistic,median,err_mean_perimeter,above at baseline,6,0.0,inf,46.97234540493507,0.10900562216790566,True
+False,C3_AF555,Logistic,median,err_mean_radial_rms,first observed exceedance,6,5.0,16.40208690790749,44.04860648406623,0.25344412316979953,True
+False,C3_AF555,Logistic,median,err_mean_eccentricity,above at baseline,6,0.0,inf,46.97234540493507,0.3618608773411458,False
+False,C3_AF555,Logistic,raw,err_count,first observed exceedance,7,1.0,23.588708426176424,23.588708426176424,0.6363636363636364,False
+False,C3_AF555,Logistic,raw,err_density,first observed exceedance,7,1.0,23.588708426176424,23.588708426176424,0.6363636363636365,False
+False,C3_AF555,Logistic,raw,err_occupancy,above at baseline,7,0.0,inf,inf,0.3021965706600919,False
+False,C3_AF555,Logistic,raw,err_total_area,above at baseline,7,0.0,inf,inf,0.3021965706600919,False
+False,C3_AF555,Logistic,raw,err_mean_a,first observed exceedance,4,1.0,23.588708426176424,23.588708426176424,0.21819893327581455,False
+False,C3_AF555,Logistic,raw,err_mean_b,above at baseline,4,0.0,inf,inf,0.13877199675663265,False
+False,C3_AF555,Logistic,raw,err_mean_area,above at baseline,4,0.0,inf,inf,0.23241622772610096,False
+False,C3_AF555,Logistic,raw,err_mean_ellipse,above at baseline,4,0.0,inf,inf,0.23530441926334197,False
+False,C3_AF555,Logistic,raw,err_mean_aspect,first observed exceedance,4,5.0,16.40208690790749,16.40208690790749,0.2363869786752131,False
+False,C3_AF555,Logistic,raw,err_mean_circularity,first observed exceedance,4,1.0,23.588708426176424,23.588708426176424,0.42715182784819106,True
+False,C3_AF555,Logistic,raw,err_mean_perimeter,above at baseline,4,0.0,inf,inf,0.10122296013164779,True
+False,C3_AF555,Logistic,raw,err_mean_radial_rms,first observed exceedance,4,1.0,23.588708426176424,23.588708426176424,0.12732113176837878,False
+False,C3_AF555,Logistic,raw,err_mean_eccentricity,above at baseline,4,0.0,inf,inf,0.3004296881956234,False
+False,C3_AF555,Modular,auto,err_count,above at baseline,7,0.0,inf,80.4823075688762,0.45454545454545453,False
+False,C3_AF555,Modular,auto,err_density,above at baseline,7,0.0,inf,80.4823075688762,0.45454545454545453,False
+False,C3_AF555,Modular,auto,err_occupancy,no observed exceedance,7,,,,,
+False,C3_AF555,Modular,auto,err_total_area,no observed exceedance,7,,,,,
+False,C3_AF555,Modular,auto,err_mean_a,first observed exceedance,7,50.0,6.358346664450006,33.56392674836567,0.11026340344465148,False
+False,C3_AF555,Modular,auto,err_mean_b,above at baseline,7,0.0,inf,80.4823075688762,0.17895430855482927,True
+False,C3_AF555,Modular,auto,err_mean_area,above at baseline,7,0.0,inf,80.4823075688762,0.3294120531211475,False
+False,C3_AF555,Modular,auto,err_mean_ellipse,above at baseline,7,0.0,inf,80.4823075688762,0.21062759124299857,True
+False,C3_AF555,Modular,auto,err_mean_aspect,above at baseline,7,0.0,inf,80.4823075688762,0.11818158267246295,True
+False,C3_AF555,Modular,auto,err_mean_circularity,above at baseline,7,0.0,inf,80.4823075688762,0.22729202466330622,False
+False,C3_AF555,Modular,auto,err_mean_perimeter,first observed exceedance,7,5.0,16.40208690790749,56.78747413303157,0.24601813594703031,False
+False,C3_AF555,Modular,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,80.4823075688762,2.425672694993636,False
+False,C3_AF555,Modular,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,80.4823075688762,0.6792528322831892,False
+False,C3_AF555,Modular,median,err_count,above at baseline,7,0.0,inf,46.97234540493507,0.45454545454545453,False
+False,C3_AF555,Modular,median,err_density,above at baseline,7,0.0,inf,46.97234540493507,0.45454545454545453,False
+False,C3_AF555,Modular,median,err_occupancy,first observed exceedance,7,50.0,6.358346664450006,13.296469363933603,1.0,False
+False,C3_AF555,Modular,median,err_total_area,first observed exceedance,7,50.0,6.358346664450006,13.296469363933603,1.0,False
+False,C3_AF555,Modular,median,err_mean_a,no observed exceedance,6,,,,,
+False,C3_AF555,Modular,median,err_mean_b,above at baseline,6,0.0,inf,46.97234540493507,0.18470596375358164,True
+False,C3_AF555,Modular,median,err_mean_area,above at baseline,6,0.0,inf,46.97234540493507,0.3386963465202286,False
+False,C3_AF555,Modular,median,err_mean_ellipse,above at baseline,6,0.0,inf,46.97234540493507,0.2140186591234112,True
+False,C3_AF555,Modular,median,err_mean_aspect,above at baseline,6,0.0,inf,46.97234540493507,0.12829682905893014,True
+False,C3_AF555,Modular,median,err_mean_circularity,above at baseline,6,0.0,inf,46.97234540493507,0.2391997307124344,False
+False,C3_AF555,Modular,median,err_mean_perimeter,first observed exceedance,6,10.0,13.320182942573416,39.76103242625812,0.15433404735079453,False
+False,C3_AF555,Modular,median,err_mean_radial_rms,above at baseline,6,0.0,inf,46.97234540493507,2.6319226264178446,False
+False,C3_AF555,Modular,median,err_mean_eccentricity,above at baseline,6,0.0,inf,46.97234540493507,0.6906176711416503,False
+False,C3_AF555,Modular,raw,err_count,above at baseline,7,0.0,inf,inf,0.45454545454545453,False
+False,C3_AF555,Modular,raw,err_density,above at baseline,7,0.0,inf,inf,0.45454545454545453,False
+False,C3_AF555,Modular,raw,err_occupancy,first observed exceedance,7,5.0,16.40208690790749,16.40208690790749,0.1774067017819119,False
+False,C3_AF555,Modular,raw,err_total_area,first observed exceedance,7,5.0,16.40208690790749,16.40208690790749,0.1774067017819119,False
+False,C3_AF555,Modular,raw,err_mean_a,first observed exceedance,7,1.0,23.588708426176424,23.588708426176424,0.2256757677194109,False
+False,C3_AF555,Modular,raw,err_mean_b,above at baseline,7,0.0,inf,inf,0.17895430855482927,False
+False,C3_AF555,Modular,raw,err_mean_area,above at baseline,7,0.0,inf,inf,0.3294120531211475,False
+False,C3_AF555,Modular,raw,err_mean_ellipse,above at baseline,7,0.0,inf,inf,0.21062759124299857,False
+False,C3_AF555,Modular,raw,err_mean_aspect,above at baseline,7,0.0,inf,inf,0.11818158267246295,False
+False,C3_AF555,Modular,raw,err_mean_circularity,above at baseline,7,0.0,inf,inf,0.22729202466330622,False
+False,C3_AF555,Modular,raw,err_mean_perimeter,first observed exceedance,7,5.0,16.40208690790749,16.40208690790749,0.37676056722775086,False
+False,C3_AF555,Modular,raw,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,2.425672694993636,False
+False,C3_AF555,Modular,raw,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.6792528322831892,False
+False,C3_AF555,Supported,auto,err_count,above at baseline,7,0.0,inf,80.4823075688762,0.36363636363636365,False
+False,C3_AF555,Supported,auto,err_density,above at baseline,7,0.0,inf,80.4823075688762,0.3636363636363636,False
+False,C3_AF555,Supported,auto,err_occupancy,no observed exceedance,7,,,,,
+False,C3_AF555,Supported,auto,err_total_area,no observed exceedance,7,,,,,
+False,C3_AF555,Supported,auto,err_mean_a,no observed exceedance,7,,,,,
+False,C3_AF555,Supported,auto,err_mean_b,above at baseline,7,0.0,inf,80.4823075688762,0.13567939981164115,True
+False,C3_AF555,Supported,auto,err_mean_area,above at baseline,7,0.0,inf,80.4823075688762,0.28454182076282236,False
+False,C3_AF555,Supported,auto,err_mean_ellipse,above at baseline,7,0.0,inf,80.4823075688762,0.15866798788476402,True
+False,C3_AF555,Supported,auto,err_mean_aspect,above at baseline,7,0.0,inf,80.4823075688762,0.11220760102321281,True
+False,C3_AF555,Supported,auto,err_mean_circularity,above at baseline,7,0.0,inf,80.4823075688762,0.2368176419117834,False
+False,C3_AF555,Supported,auto,err_mean_perimeter,first observed exceedance,7,5.0,16.40208690790749,56.78747413303157,0.14737863250471728,True
+False,C3_AF555,Supported,auto,err_mean_radial_rms,above at baseline,7,0.0,inf,80.4823075688762,2.4992823602139245,False
+False,C3_AF555,Supported,auto,err_mean_eccentricity,above at baseline,7,0.0,inf,80.4823075688762,0.6109220785040411,False
+False,C3_AF555,Supported,median,err_count,above at baseline,7,0.0,inf,46.97234540493507,0.45454545454545453,False
+False,C3_AF555,Supported,median,err_density,above at baseline,7,0.0,inf,46.97234540493507,0.45454545454545453,False
+False,C3_AF555,Supported,median,err_occupancy,first observed exceedance,7,50.0,6.358346664450006,13.296469363933603,1.0,False
+False,C3_AF555,Supported,median,err_total_area,first observed exceedance,7,50.0,6.358346664450006,13.296469363933603,1.0,False
+False,C3_AF555,Supported,median,err_mean_a,no observed exceedance,6,,,,,
+False,C3_AF555,Supported,median,err_mean_b,above at baseline,6,0.0,inf,46.97234540493507,0.18470596375358164,True
+False,C3_AF555,Supported,median,err_mean_area,above at baseline,6,0.0,inf,46.97234540493507,0.33854225036422725,False
+False,C3_AF555,Supported,median,err_mean_ellipse,above at baseline,6,0.0,inf,46.97234540493507,0.2140186591234112,True
+False,C3_AF555,Supported,median,err_mean_aspect,above at baseline,6,0.0,inf,46.97234540493507,0.12829682905893014,True
+False,C3_AF555,Supported,median,err_mean_circularity,above at baseline,6,0.0,inf,46.97234540493507,0.23435516264092537,False
+False,C3_AF555,Supported,median,err_mean_perimeter,first observed exceedance,6,10.0,13.320182942573416,39.76103242625812,0.14119029521981874,True
+False,C3_AF555,Supported,median,err_mean_radial_rms,above at baseline,6,0.0,inf,46.97234540493507,2.6319226264178446,False
+False,C3_AF555,Supported,median,err_mean_eccentricity,above at baseline,6,0.0,inf,46.97234540493507,0.6906176711416503,False
+False,C3_AF555,Supported,raw,err_count,above at baseline,7,0.0,inf,inf,0.36363636363636365,False
+False,C3_AF555,Supported,raw,err_density,above at baseline,7,0.0,inf,inf,0.3636363636363636,False
+False,C3_AF555,Supported,raw,err_occupancy,first observed exceedance,7,5.0,16.40208690790749,16.40208690790749,0.1774067017819119,False
+False,C3_AF555,Supported,raw,err_total_area,first observed exceedance,7,5.0,16.40208690790749,16.40208690790749,0.1774067017819119,False
+False,C3_AF555,Supported,raw,err_mean_a,first observed exceedance,7,1.0,23.588708426176424,23.588708426176424,0.29624248913969,False
+False,C3_AF555,Supported,raw,err_mean_b,above at baseline,7,0.0,inf,inf,0.13571904154268064,False
+False,C3_AF555,Supported,raw,err_mean_area,above at baseline,7,0.0,inf,inf,0.28454182076282236,False
+False,C3_AF555,Supported,raw,err_mean_ellipse,above at baseline,7,0.0,inf,inf,0.15867884843229815,False
+False,C3_AF555,Supported,raw,err_mean_aspect,above at baseline,7,0.0,inf,inf,0.11227152010689993,True
+False,C3_AF555,Supported,raw,err_mean_circularity,above at baseline,7,0.0,inf,inf,0.23682432679517118,False
+False,C3_AF555,Supported,raw,err_mean_perimeter,first observed exceedance,7,5.0,16.40208690790749,16.40208690790749,0.37676056722775086,False
+False,C3_AF555,Supported,raw,err_mean_radial_rms,above at baseline,7,0.0,inf,inf,2.498528473777214,False
+False,C3_AF555,Supported,raw,err_mean_eccentricity,above at baseline,7,0.0,inf,inf,0.6101291942544342,False
+True,C1_Bright,Logistic,auto,err_count,undefined,0,,,,,
+True,C1_Bright,Logistic,auto,err_density,undefined,0,,,,,
+True,C1_Bright,Logistic,auto,err_occupancy,undefined,0,,,,,
+True,C1_Bright,Logistic,auto,err_total_area,undefined,0,,,,,
+True,C1_Bright,Logistic,auto,err_mean_a,undefined,0,,,,,
+True,C1_Bright,Logistic,auto,err_mean_b,undefined,0,,,,,
+True,C1_Bright,Logistic,auto,err_mean_area,undefined,0,,,,,
+True,C1_Bright,Logistic,auto,err_mean_ellipse,undefined,0,,,,,
+True,C1_Bright,Logistic,auto,err_mean_aspect,undefined,0,,,,,
+True,C1_Bright,Logistic,auto,err_mean_circularity,undefined,0,,,,,
+True,C1_Bright,Logistic,auto,err_mean_perimeter,undefined,0,,,,,
+True,C1_Bright,Logistic,auto,err_mean_radial_rms,undefined,0,,,,,
+True,C1_Bright,Logistic,auto,err_mean_eccentricity,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_count,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_density,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_occupancy,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_total_area,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_mean_a,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_mean_b,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_mean_area,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_mean_ellipse,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_mean_aspect,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_mean_circularity,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_mean_perimeter,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_mean_radial_rms,undefined,0,,,,,
+True,C1_Bright,Logistic,median,err_mean_eccentricity,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_count,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_density,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_occupancy,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_total_area,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_mean_a,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_mean_b,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_mean_area,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_mean_ellipse,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_mean_aspect,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_mean_circularity,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_mean_perimeter,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_mean_radial_rms,undefined,0,,,,,
+True,C1_Bright,Logistic,raw,err_mean_eccentricity,undefined,0,,,,,
+True,C1_Bright,Modular,auto,err_count,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,auto,err_density,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,auto,err_occupancy,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,auto,err_total_area,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,auto,err_mean_a,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,auto,err_mean_b,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,auto,err_mean_area,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,auto,err_mean_ellipse,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,auto,err_mean_aspect,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,auto,err_mean_circularity,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,auto,err_mean_perimeter,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,auto,err_mean_radial_rms,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,auto,err_mean_eccentricity,no observed exceedance,7,,,,,
+True,C1_Bright,Modular,median,err_count,first observed exceedance,7,50.0,7.169642112782766,14.339980296418705,1.0,False
+True,C1_Bright,Modular,median,err_density,first observed exceedance,7,50.0,7.169642112782766,14.339980296418705,1.0,False
+True,C1_Bright,Modular,median,err_occupancy,first observed exceedance,7,30.0,9.394813472555883,23.018579420974675,0.1368131868131868,False
+True,C1_Bright,Modular,median,err_total_area,first observed exceedance,7,30.0,9.394813472555883,23.018579420974675,0.1368131868131869,False
+True,C1_Bright,Modular,median,err_mean_a,no observed exceedance,6,,,,,
+True,C1_Bright,Modular,median,err_mean_b,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,0.13719897867974315,False
+True,C1_Bright,Modular,median,err_mean_area,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,0.13681318681318677,False
+True,C1_Bright,Modular,median,err_mean_ellipse,no observed exceedance,6,,,,,
+True,C1_Bright,Modular,median,err_mean_aspect,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,0.2190079882804545,False
+True,C1_Bright,Modular,median,err_mean_circularity,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,0.24367454031939473,False
+True,C1_Bright,Modular,median,err_mean_perimeter,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,0.31317304141333957,False
+True,C1_Bright,Modular,median,err_mean_radial_rms,first observed exceedance,6,10.0,14.163006087238202,43.688862538245544,0.10223423457694998,True
+True,C1_Bright,Modular,median,err_mean_eccentricity,no observed exceedance,6,,,,,
+True,C1_Bright,Modular,raw,err_count,first observed exceedance,7,1.0,24.18007030228164,24.18007030228164,0.5,True
+True,C1_Bright,Modular,raw,err_density,first observed exceedance,7,1.0,24.18007030228164,24.18007030228164,0.5000000000000001,True
+True,C1_Bright,Modular,raw,err_occupancy,first observed exceedance,7,1.0,24.18007030228164,24.18007030228164,0.26868131868131856,False
+True,C1_Bright,Modular,raw,err_total_area,first observed exceedance,7,1.0,24.18007030228164,24.18007030228164,0.2686813186813186,False
+True,C1_Bright,Modular,raw,err_mean_a,first observed exceedance,4,1.0,24.18007030228164,24.18007030228164,0.2584951737808812,False
+True,C1_Bright,Modular,raw,err_mean_b,first observed exceedance,4,10.0,14.163006087238202,14.163006087238202,0.38620227402039337,False
+True,C1_Bright,Modular,raw,err_mean_area,first observed exceedance,4,1.0,24.18007030228164,24.18007030228164,0.15421245421245405,False
+True,C1_Bright,Modular,raw,err_mean_ellipse,first observed exceedance,4,1.0,24.18007030228164,24.18007030228164,0.18546543614637004,False
+True,C1_Bright,Modular,raw,err_mean_aspect,first observed exceedance,4,1.0,24.18007030228164,24.18007030228164,0.34644228685293627,False
+True,C1_Bright,Modular,raw,err_mean_circularity,first observed exceedance,4,5.0,17.208275926178292,17.208275926178292,0.5017881267578688,False
+True,C1_Bright,Modular,raw,err_mean_perimeter,first observed exceedance,4,1.0,24.18007030228164,24.18007030228164,0.10569707849551781,False
+True,C1_Bright,Modular,raw,err_mean_radial_rms,first observed exceedance,4,5.0,17.208275926178292,17.208275926178292,0.3220811416788221,False
+True,C1_Bright,Modular,raw,err_mean_eccentricity,first observed exceedance,4,1.0,24.18007030228164,24.18007030228164,0.20351071101731144,False
+True,C1_Bright,Supported,auto,err_count,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,auto,err_density,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,auto,err_occupancy,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,auto,err_total_area,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,auto,err_mean_a,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,auto,err_mean_b,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,auto,err_mean_area,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,auto,err_mean_ellipse,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,auto,err_mean_aspect,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,auto,err_mean_circularity,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,auto,err_mean_perimeter,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,auto,err_mean_radial_rms,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,auto,err_mean_eccentricity,no observed exceedance,7,,,,,
+True,C1_Bright,Supported,median,err_count,first observed exceedance,7,30.0,9.394813472555883,23.018579420974675,0.5,False
+True,C1_Bright,Supported,median,err_density,first observed exceedance,7,30.0,9.394813472555883,23.018579420974675,0.5,False
+True,C1_Bright,Supported,median,err_occupancy,first observed exceedance,7,30.0,9.394813472555883,23.018579420974675,0.14139194139194136,False
+True,C1_Bright,Supported,median,err_total_area,first observed exceedance,7,30.0,9.394813472555883,23.018579420974675,0.14139194139194144,False
+True,C1_Bright,Supported,median,err_mean_a,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,0.22624934933156107,False
+True,C1_Bright,Supported,median,err_mean_b,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,0.7920022236229468,False
+True,C1_Bright,Supported,median,err_mean_area,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,1.2827838827838831,False
+True,C1_Bright,Supported,median,err_mean_ellipse,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,1.1458772810241316,False
+True,C1_Bright,Supported,median,err_mean_aspect,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,0.38845746473392057,False
+True,C1_Bright,Supported,median,err_mean_circularity,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,0.6030587726265132,False
+True,C1_Bright,Supported,median,err_mean_perimeter,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,1.4739254513388254,False
+True,C1_Bright,Supported,median,err_mean_radial_rms,first observed exceedance,6,10.0,14.163006087238202,43.688862538245544,0.10223423457694998,False
+True,C1_Bright,Supported,median,err_mean_eccentricity,first observed exceedance,6,30.0,9.394813472555883,23.018579420974675,0.20768265119531518,False
+True,C1_Bright,Supported,raw,err_count,first observed exceedance,7,1.0,24.18007030228164,24.18007030228164,0.5,True
+True,C1_Bright,Supported,raw,err_density,first observed exceedance,7,1.0,24.18007030228164,24.18007030228164,0.5000000000000001,True
+True,C1_Bright,Supported,raw,err_occupancy,first observed exceedance,7,1.0,24.18007030228164,24.18007030228164,0.26868131868131856,False
+True,C1_Bright,Supported,raw,err_total_area,first observed exceedance,7,1.0,24.18007030228164,24.18007030228164,0.2686813186813186,False
+True,C1_Bright,Supported,raw,err_mean_a,first observed exceedance,4,1.0,24.18007030228164,24.18007030228164,0.2584951737808812,False
+True,C1_Bright,Supported,raw,err_mean_b,first observed exceedance,4,10.0,14.163006087238202,14.163006087238202,0.38620227402039337,False
+True,C1_Bright,Supported,raw,err_mean_area,first observed exceedance,4,1.0,24.18007030228164,24.18007030228164,0.15421245421245405,False
+True,C1_Bright,Supported,raw,err_mean_ellipse,first observed exceedance,4,1.0,24.18007030228164,24.18007030228164,0.18546543614637004,False
+True,C1_Bright,Supported,raw,err_mean_aspect,first observed exceedance,4,1.0,24.18007030228164,24.18007030228164,0.34644228685293627,False
+True,C1_Bright,Supported,raw,err_mean_circularity,first observed exceedance,4,5.0,17.208275926178292,17.208275926178292,0.4901942423091951,False
+True,C1_Bright,Supported,raw,err_mean_perimeter,first observed exceedance,4,1.0,24.18007030228164,24.18007030228164,0.10569707849551781,False
+True,C1_Bright,Supported,raw,err_mean_radial_rms,first observed exceedance,4,5.0,17.208275926178292,17.208275926178292,0.3220811416788221,False
+True,C1_Bright,Supported,raw,err_mean_eccentricity,first observed exceedance,4,1.0,24.18007030228164,24.18007030228164,0.20351071101731144,False
+True,C1_DsRed,Logistic,auto,err_count,undefined,0,,,,,
+True,C1_DsRed,Logistic,auto,err_density,undefined,0,,,,,
+True,C1_DsRed,Logistic,auto,err_occupancy,undefined,0,,,,,
+True,C1_DsRed,Logistic,auto,err_total_area,undefined,0,,,,,
+True,C1_DsRed,Logistic,auto,err_mean_a,undefined,0,,,,,
+True,C1_DsRed,Logistic,auto,err_mean_b,undefined,0,,,,,
+True,C1_DsRed,Logistic,auto,err_mean_area,undefined,0,,,,,
+True,C1_DsRed,Logistic,auto,err_mean_ellipse,undefined,0,,,,,
+True,C1_DsRed,Logistic,auto,err_mean_aspect,undefined,0,,,,,
+True,C1_DsRed,Logistic,auto,err_mean_circularity,undefined,0,,,,,
+True,C1_DsRed,Logistic,auto,err_mean_perimeter,undefined,0,,,,,
+True,C1_DsRed,Logistic,auto,err_mean_radial_rms,undefined,0,,,,,
+True,C1_DsRed,Logistic,auto,err_mean_eccentricity,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_count,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_density,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_occupancy,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_total_area,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_mean_a,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_mean_b,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_mean_area,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_mean_ellipse,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_mean_aspect,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_mean_circularity,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_mean_perimeter,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_mean_radial_rms,undefined,0,,,,,
+True,C1_DsRed,Logistic,median,err_mean_eccentricity,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_count,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_density,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_occupancy,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_total_area,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_mean_a,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_mean_b,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_mean_area,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_mean_ellipse,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_mean_aspect,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_mean_circularity,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_mean_perimeter,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_mean_radial_rms,undefined,0,,,,,
+True,C1_DsRed,Logistic,raw,err_mean_eccentricity,undefined,0,,,,,
+True,C1_DsRed,Modular,auto,err_count,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,auto,err_density,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,auto,err_occupancy,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,auto,err_total_area,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,auto,err_mean_a,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,auto,err_mean_b,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,auto,err_mean_area,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,auto,err_mean_ellipse,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,auto,err_mean_aspect,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,auto,err_mean_circularity,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,auto,err_mean_perimeter,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,auto,err_mean_radial_rms,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,auto,err_mean_eccentricity,no observed exceedance,7,,,,,
+True,C1_DsRed,Modular,median,err_count,first observed exceedance,7,50.0,8.906196896613839,16.013142932486343,1.0,False
+True,C1_DsRed,Modular,median,err_density,first observed exceedance,7,50.0,8.906196896613839,16.013142932486343,1.0,False
+True,C1_DsRed,Modular,median,err_occupancy,first observed exceedance,7,50.0,8.906196896613839,16.013142932486343,1.0,False
+True,C1_DsRed,Modular,median,err_total_area,first observed exceedance,7,50.0,8.906196896613839,16.013142932486343,1.0,False
+True,C1_DsRed,Modular,median,err_mean_a,no observed exceedance,6,,,,,
+True,C1_DsRed,Modular,median,err_mean_b,no observed exceedance,6,,,,,
+True,C1_DsRed,Modular,median,err_mean_area,no observed exceedance,6,,,,,
+True,C1_DsRed,Modular,median,err_mean_ellipse,no observed exceedance,6,,,,,
+True,C1_DsRed,Modular,median,err_mean_aspect,no observed exceedance,6,,,,,
+True,C1_DsRed,Modular,median,err_mean_circularity,first observed exceedance,6,30.0,11.119516084678683,25.287401181167,0.20912726787824884,False
+True,C1_DsRed,Modular,median,err_mean_perimeter,first observed exceedance,6,30.0,11.119516084678683,25.287401181167,0.11090062032581045,False
+True,C1_DsRed,Modular,median,err_mean_radial_rms,no observed exceedance,6,,,,,
+True,C1_DsRed,Modular,median,err_mean_eccentricity,no observed exceedance,6,,,,,
+True,C1_DsRed,Modular,raw,err_count,first observed exceedance,7,30.0,11.119516084678683,11.119516084678683,1.0,False
+True,C1_DsRed,Modular,raw,err_density,first observed exceedance,7,30.0,11.119516084678683,11.119516084678683,1.0,False
+True,C1_DsRed,Modular,raw,err_occupancy,first observed exceedance,7,30.0,11.119516084678683,11.119516084678683,1.0,False
+True,C1_DsRed,Modular,raw,err_total_area,first observed exceedance,7,30.0,11.119516084678683,11.119516084678683,1.0,False
+True,C1_DsRed,Modular,raw,err_mean_a,no observed exceedance,5,,,,,
+True,C1_DsRed,Modular,raw,err_mean_b,no observed exceedance,5,,,,,
+True,C1_DsRed,Modular,raw,err_mean_area,no observed exceedance,5,,,,,
+True,C1_DsRed,Modular,raw,err_mean_ellipse,no observed exceedance,5,,,,,
+True,C1_DsRed,Modular,raw,err_mean_aspect,first observed exceedance,5,20.0,12.88765337273195,12.88765337273195,0.11150486046536548,False
+True,C1_DsRed,Modular,raw,err_mean_circularity,first observed exceedance,5,5.0,18.95486191092089,18.95486191092089,0.2844756023148302,False
+True,C1_DsRed,Modular,raw,err_mean_perimeter,first observed exceedance,5,5.0,18.95486191092089,18.95486191092089,0.17467454005531338,False
+True,C1_DsRed,Modular,raw,err_mean_radial_rms,first observed exceedance,5,20.0,12.88765337273195,12.88765337273195,0.1659937507446583,False
+True,C1_DsRed,Modular,raw,err_mean_eccentricity,no observed exceedance,5,,,,,
+True,C1_DsRed,Supported,auto,err_count,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,auto,err_density,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,auto,err_occupancy,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,auto,err_total_area,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,auto,err_mean_a,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,auto,err_mean_b,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,auto,err_mean_area,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,auto,err_mean_ellipse,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,auto,err_mean_aspect,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,auto,err_mean_circularity,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,auto,err_mean_perimeter,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,auto,err_mean_radial_rms,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,auto,err_mean_eccentricity,no observed exceedance,7,,,,,
+True,C1_DsRed,Supported,median,err_count,first observed exceedance,7,50.0,8.906196896613839,16.013142932486343,1.0,False
+True,C1_DsRed,Supported,median,err_density,first observed exceedance,7,50.0,8.906196896613839,16.013142932486343,1.0,False
+True,C1_DsRed,Supported,median,err_occupancy,first observed exceedance,7,50.0,8.906196896613839,16.013142932486343,1.0,False
+True,C1_DsRed,Supported,median,err_total_area,first observed exceedance,7,50.0,8.906196896613839,16.013142932486343,1.0,False
+True,C1_DsRed,Supported,median,err_mean_a,no observed exceedance,6,,,,,
+True,C1_DsRed,Supported,median,err_mean_b,no observed exceedance,6,,,,,
+True,C1_DsRed,Supported,median,err_mean_area,no observed exceedance,6,,,,,
+True,C1_DsRed,Supported,median,err_mean_ellipse,no observed exceedance,6,,,,,
+True,C1_DsRed,Supported,median,err_mean_aspect,no observed exceedance,6,,,,,
+True,C1_DsRed,Supported,median,err_mean_circularity,first observed exceedance,6,30.0,11.119516084678683,25.287401181167,0.20912726787824884,False
+True,C1_DsRed,Supported,median,err_mean_perimeter,first observed exceedance,6,30.0,11.119516084678683,25.287401181167,0.11090062032581045,False
+True,C1_DsRed,Supported,median,err_mean_radial_rms,no observed exceedance,6,,,,,
+True,C1_DsRed,Supported,median,err_mean_eccentricity,no observed exceedance,6,,,,,
+True,C1_DsRed,Supported,raw,err_count,first observed exceedance,7,30.0,11.119516084678683,11.119516084678683,1.0,False
+True,C1_DsRed,Supported,raw,err_density,first observed exceedance,7,30.0,11.119516084678683,11.119516084678683,1.0,False
+True,C1_DsRed,Supported,raw,err_occupancy,first observed exceedance,7,30.0,11.119516084678683,11.119516084678683,1.0,False
+True,C1_DsRed,Supported,raw,err_total_area,first observed exceedance,7,30.0,11.119516084678683,11.119516084678683,1.0,False
+True,C1_DsRed,Supported,raw,err_mean_a,no observed exceedance,5,,,,,
+True,C1_DsRed,Supported,raw,err_mean_b,no observed exceedance,5,,,,,
+True,C1_DsRed,Supported,raw,err_mean_area,no observed exceedance,5,,,,,
+True,C1_DsRed,Supported,raw,err_mean_ellipse,no observed exceedance,5,,,,,
+True,C1_DsRed,Supported,raw,err_mean_aspect,first observed exceedance,5,20.0,12.88765337273195,12.88765337273195,0.11150486046536548,False
+True,C1_DsRed,Supported,raw,err_mean_circularity,first observed exceedance,5,5.0,18.95486191092089,18.95486191092089,0.2844756023148302,False
+True,C1_DsRed,Supported,raw,err_mean_perimeter,first observed exceedance,5,5.0,18.95486191092089,18.95486191092089,0.17467454005531338,False
+True,C1_DsRed,Supported,raw,err_mean_radial_rms,first observed exceedance,5,20.0,12.88765337273195,12.88765337273195,0.1659937507446583,False
+True,C1_DsRed,Supported,raw,err_mean_eccentricity,no observed exceedance,5,,,,,
+True,C2_AF555,Logistic,auto,err_count,no observed exceedance,7,,,,,
+True,C2_AF555,Logistic,auto,err_density,no observed exceedance,7,,,,,
+True,C2_AF555,Logistic,auto,err_occupancy,no observed exceedance,7,,,,,
+True,C2_AF555,Logistic,auto,err_total_area,no observed exceedance,7,,,,,
+True,C2_AF555,Logistic,auto,err_mean_a,no observed exceedance,7,,,,,
+True,C2_AF555,Logistic,auto,err_mean_b,no observed exceedance,7,,,,,
+True,C2_AF555,Logistic,auto,err_mean_area,no observed exceedance,7,,,,,
+True,C2_AF555,Logistic,auto,err_mean_ellipse,no observed exceedance,7,,,,,
+True,C2_AF555,Logistic,auto,err_mean_aspect,no observed exceedance,7,,,,,
+True,C2_AF555,Logistic,auto,err_mean_circularity,no observed exceedance,7,,,,,
+True,C2_AF555,Logistic,auto,err_mean_perimeter,no observed exceedance,7,,,,,
+True,C2_AF555,Logistic,auto,err_mean_radial_rms,first observed exceedance,7,20.0,10.646565839750172,35.163406744066,0.10227252973135656,False
+True,C2_AF555,Logistic,auto,err_mean_eccentricity,no observed exceedance,7,,,,,
+True,C2_AF555,Logistic,median,err_count,first observed exceedance,7,50.0,6.6854022355377465,13.449727538374294,1.0,False
+True,C2_AF555,Logistic,median,err_density,first observed exceedance,7,50.0,6.6854022355377465,13.449727538374294,1.0,False
+True,C2_AF555,Logistic,median,err_occupancy,first observed exceedance,7,50.0,6.6854022355377465,13.449727538374294,1.0,False
+True,C2_AF555,Logistic,median,err_total_area,first observed exceedance,7,50.0,6.6854022355377465,13.449727538374294,1.0,False
+True,C2_AF555,Logistic,median,err_mean_a,no observed exceedance,6,,,,,
+True,C2_AF555,Logistic,median,err_mean_b,no observed exceedance,6,,,,,
+True,C2_AF555,Logistic,median,err_mean_area,no observed exceedance,6,,,,,
+True,C2_AF555,Logistic,median,err_mean_ellipse,no observed exceedance,6,,,,,
+True,C2_AF555,Logistic,median,err_mean_aspect,first observed exceedance,6,20.0,10.646565839750172,28.002902574413095,0.10646922463624195,True
+True,C2_AF555,Logistic,median,err_mean_circularity,first observed exceedance,6,5.0,16.591882702177493,32.102768154728395,0.10549137995338427,True
+True,C2_AF555,Logistic,median,err_mean_perimeter,no observed exceedance,6,,,,,
+True,C2_AF555,Logistic,median,err_mean_radial_rms,above at baseline,6,0.0,inf,32.48090021523597,0.21678373420054578,True
+True,C2_AF555,Logistic,median,err_mean_eccentricity,no observed exceedance,6,,,,,
+True,C2_AF555,Logistic,raw,err_count,first observed exceedance,7,1.0,23.745918992042824,23.745918992042824,1.0,False
+True,C2_AF555,Logistic,raw,err_density,first observed exceedance,7,1.0,23.745918992042824,23.745918992042824,1.0,False
+True,C2_AF555,Logistic,raw,err_occupancy,first observed exceedance,7,1.0,23.745918992042824,23.745918992042824,1.0,False
+True,C2_AF555,Logistic,raw,err_total_area,first observed exceedance,7,1.0,23.745918992042824,23.745918992042824,1.0,False
+True,C2_AF555,Logistic,raw,err_mean_a,no observed exceedance,1,,,,,
+True,C2_AF555,Logistic,raw,err_mean_b,no observed exceedance,1,,,,,
+True,C2_AF555,Logistic,raw,err_mean_area,no observed exceedance,1,,,,,
+True,C2_AF555,Logistic,raw,err_mean_ellipse,no observed exceedance,1,,,,,
+True,C2_AF555,Logistic,raw,err_mean_aspect,no observed exceedance,1,,,,,
+True,C2_AF555,Logistic,raw,err_mean_circularity,no observed exceedance,1,,,,,
+True,C2_AF555,Logistic,raw,err_mean_perimeter,no observed exceedance,1,,,,,
+True,C2_AF555,Logistic,raw,err_mean_radial_rms,no observed exceedance,1,,,,,
+True,C2_AF555,Logistic,raw,err_mean_eccentricity,no observed exceedance,1,,,,,
+True,C2_AF555,Modular,auto,err_count,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,auto,err_density,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,auto,err_occupancy,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,auto,err_total_area,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,auto,err_mean_a,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,auto,err_mean_b,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,auto,err_mean_area,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,auto,err_mean_ellipse,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,auto,err_mean_aspect,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,auto,err_mean_circularity,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,auto,err_mean_perimeter,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,auto,err_mean_radial_rms,first observed exceedance,7,20.0,10.646565839750172,35.163406744066,0.10227252973135656,False
+True,C2_AF555,Modular,auto,err_mean_eccentricity,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,median,err_count,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,median,err_density,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,median,err_occupancy,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,median,err_total_area,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,median,err_mean_a,first observed exceedance,7,50.0,6.6854022355377465,13.449727538374294,0.10219389430503756,False
+True,C2_AF555,Modular,median,err_mean_b,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,median,err_mean_area,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,median,err_mean_ellipse,no observed exceedance,7,,,,,
+True,C2_AF555,Modular,median,err_mean_aspect,first observed exceedance,7,20.0,10.646565839750172,28.002902574413095,0.10646922463624195,True
+True,C2_AF555,Modular,median,err_mean_circularity,first observed exceedance,7,5.0,16.591882702177493,32.102768154728395,0.10549137995338427,True
+True,C2_AF555,Modular,median,err_mean_perimeter,first observed exceedance,7,50.0,6.6854022355377465,13.449727538374294,0.4708067207723463,False
+True,C2_AF555,Modular,median,err_mean_radial_rms,above at baseline,7,0.0,inf,32.48090021523597,0.21678373420054578,True
+True,C2_AF555,Modular,median,err_mean_eccentricity,first observed exceedance,7,50.0,6.6854022355377465,13.449727538374294,0.11902301778015105,False
+True,C2_AF555,Modular,raw,err_count,first observed exceedance,7,30.0,8.910196975730031,8.910196975730031,1.0,False
+True,C2_AF555,Modular,raw,err_density,first observed exceedance,7,30.0,8.910196975730031,8.910196975730031,1.0,False
+True,C2_AF555,Modular,raw,err_occupancy,first observed exceedance,7,5.0,16.591882702177493,16.591882702177493,0.11111111111111108,False
+True,C2_AF555,Modular,raw,err_total_area,first observed exceedance,7,5.0,16.591882702177493,16.591882702177493,0.11111111111111116,False
+True,C2_AF555,Modular,raw,err_mean_a,first observed exceedance,7,20.0,10.646565839750172,10.646565839750172,0.17330084937425644,True
+True,C2_AF555,Modular,raw,err_mean_b,first observed exceedance,7,10.0,13.638544689690473,13.638544689690473,0.13528253791702152,True
+True,C2_AF555,Modular,raw,err_mean_area,first observed exceedance,7,5.0,16.591882702177493,16.591882702177493,0.11111111111111116,False
+True,C2_AF555,Modular,raw,err_mean_ellipse,first observed exceedance,7,10.0,13.638544689690473,13.638544689690473,0.18195411434334813,True
+True,C2_AF555,Modular,raw,err_mean_aspect,first observed exceedance,7,20.0,10.646565839750172,10.646565839750172,0.9367751280334929,True
+True,C2_AF555,Modular,raw,err_mean_circularity,first observed exceedance,7,5.0,16.591882702177493,16.591882702177493,0.34640780248093184,False
+True,C2_AF555,Modular,raw,err_mean_perimeter,first observed exceedance,7,5.0,16.591882702177493,16.591882702177493,0.16619267508564436,False
+True,C2_AF555,Modular,raw,err_mean_radial_rms,first observed exceedance,7,1.0,23.745918992042824,23.745918992042824,0.35339699363683696,False
+True,C2_AF555,Modular,raw,err_mean_eccentricity,first observed exceedance,7,20.0,10.646565839750172,10.646565839750172,0.28677096175888483,True
+True,C2_AF555,Supported,auto,err_count,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,auto,err_density,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,auto,err_occupancy,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,auto,err_total_area,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,auto,err_mean_a,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,auto,err_mean_b,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,auto,err_mean_area,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,auto,err_mean_ellipse,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,auto,err_mean_aspect,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,auto,err_mean_circularity,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,auto,err_mean_perimeter,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,auto,err_mean_radial_rms,first observed exceedance,7,20.0,10.646565839750172,35.163406744066,0.10227252973135656,False
+True,C2_AF555,Supported,auto,err_mean_eccentricity,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,median,err_count,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,median,err_density,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,median,err_occupancy,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,median,err_total_area,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,median,err_mean_a,first observed exceedance,7,50.0,6.6854022355377465,13.449727538374294,0.10219389430503756,False
+True,C2_AF555,Supported,median,err_mean_b,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,median,err_mean_area,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,median,err_mean_ellipse,no observed exceedance,7,,,,,
+True,C2_AF555,Supported,median,err_mean_aspect,first observed exceedance,7,20.0,10.646565839750172,28.002902574413095,0.10646922463624195,True
+True,C2_AF555,Supported,median,err_mean_circularity,first observed exceedance,7,5.0,16.591882702177493,32.102768154728395,0.10549137995338427,True
+True,C2_AF555,Supported,median,err_mean_perimeter,first observed exceedance,7,50.0,6.6854022355377465,13.449727538374294,0.4203366131672386,False
+True,C2_AF555,Supported,median,err_mean_radial_rms,above at baseline,7,0.0,inf,32.48090021523597,0.21678373420054578,True
+True,C2_AF555,Supported,median,err_mean_eccentricity,first observed exceedance,7,50.0,6.6854022355377465,13.449727538374294,0.11902301778015105,False
+True,C2_AF555,Supported,raw,err_count,first observed exceedance,7,20.0,10.646565839750172,10.646565839750172,1.0,False
+True,C2_AF555,Supported,raw,err_density,first observed exceedance,7,20.0,10.646565839750172,10.646565839750172,1.0,False
+True,C2_AF555,Supported,raw,err_occupancy,first observed exceedance,7,5.0,16.591882702177493,16.591882702177493,0.11111111111111108,False
+True,C2_AF555,Supported,raw,err_total_area,first observed exceedance,7,5.0,16.591882702177493,16.591882702177493,0.11111111111111116,False
+True,C2_AF555,Supported,raw,err_mean_a,first observed exceedance,7,30.0,8.910196975730031,8.910196975730031,0.23027573709682536,True
+True,C2_AF555,Supported,raw,err_mean_b,first observed exceedance,7,10.0,13.638544689690473,13.638544689690473,0.13528253791702152,True
+True,C2_AF555,Supported,raw,err_mean_area,first observed exceedance,7,5.0,16.591882702177493,16.591882702177493,0.11111111111111116,False
+True,C2_AF555,Supported,raw,err_mean_ellipse,first observed exceedance,7,10.0,13.638544689690473,13.638544689690473,0.18195411434334813,True
+True,C2_AF555,Supported,raw,err_mean_aspect,first observed exceedance,7,20.0,10.646565839750172,10.646565839750172,0.6259229398446127,True
+True,C2_AF555,Supported,raw,err_mean_circularity,first observed exceedance,7,5.0,16.591882702177493,16.591882702177493,0.34640780248093184,False
+True,C2_AF555,Supported,raw,err_mean_perimeter,first observed exceedance,7,5.0,16.591882702177493,16.591882702177493,0.16619267508564436,False
+True,C2_AF555,Supported,raw,err_mean_radial_rms,first observed exceedance,7,1.0,23.745918992042824,23.745918992042824,0.35339699363683696,False
+True,C2_AF555,Supported,raw,err_mean_eccentricity,first observed exceedance,7,20.0,10.646565839750172,10.646565839750172,0.2301401409625144,True
+True,C2bis_AF555,Logistic,auto,err_count,undefined,0,,,,,
+True,C2bis_AF555,Logistic,auto,err_density,undefined,0,,,,,
+True,C2bis_AF555,Logistic,auto,err_occupancy,undefined,0,,,,,
+True,C2bis_AF555,Logistic,auto,err_total_area,undefined,0,,,,,
+True,C2bis_AF555,Logistic,auto,err_mean_a,undefined,0,,,,,
+True,C2bis_AF555,Logistic,auto,err_mean_b,undefined,0,,,,,
+True,C2bis_AF555,Logistic,auto,err_mean_area,undefined,0,,,,,
+True,C2bis_AF555,Logistic,auto,err_mean_ellipse,undefined,0,,,,,
+True,C2bis_AF555,Logistic,auto,err_mean_aspect,undefined,0,,,,,
+True,C2bis_AF555,Logistic,auto,err_mean_circularity,undefined,0,,,,,
+True,C2bis_AF555,Logistic,auto,err_mean_perimeter,undefined,0,,,,,
+True,C2bis_AF555,Logistic,auto,err_mean_radial_rms,undefined,0,,,,,
+True,C2bis_AF555,Logistic,auto,err_mean_eccentricity,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_count,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_density,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_occupancy,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_total_area,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_mean_a,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_mean_b,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_mean_area,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_mean_ellipse,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_mean_aspect,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_mean_circularity,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_mean_perimeter,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_mean_radial_rms,undefined,0,,,,,
+True,C2bis_AF555,Logistic,median,err_mean_eccentricity,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_count,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_density,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_occupancy,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_total_area,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_mean_a,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_mean_b,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_mean_area,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_mean_ellipse,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_mean_aspect,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_mean_circularity,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_mean_perimeter,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_mean_radial_rms,undefined,0,,,,,
+True,C2bis_AF555,Logistic,raw,err_mean_eccentricity,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_count,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_density,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_occupancy,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_total_area,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_mean_a,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_mean_b,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_mean_area,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_mean_ellipse,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_mean_aspect,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_mean_circularity,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_mean_perimeter,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_mean_radial_rms,undefined,0,,,,,
+True,C2bis_AF555,Modular,auto,err_mean_eccentricity,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_count,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_density,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_occupancy,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_total_area,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_mean_a,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_mean_b,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_mean_area,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_mean_ellipse,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_mean_aspect,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_mean_circularity,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_mean_perimeter,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_mean_radial_rms,undefined,0,,,,,
+True,C2bis_AF555,Modular,median,err_mean_eccentricity,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_count,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_density,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_occupancy,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_total_area,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_mean_a,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_mean_b,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_mean_area,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_mean_ellipse,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_mean_aspect,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_mean_circularity,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_mean_perimeter,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_mean_radial_rms,undefined,0,,,,,
+True,C2bis_AF555,Modular,raw,err_mean_eccentricity,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_count,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_density,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_occupancy,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_total_area,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_mean_a,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_mean_b,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_mean_area,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_mean_ellipse,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_mean_aspect,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_mean_circularity,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_mean_perimeter,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_mean_radial_rms,undefined,0,,,,,
+True,C2bis_AF555,Supported,auto,err_mean_eccentricity,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_count,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_density,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_occupancy,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_total_area,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_mean_a,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_mean_b,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_mean_area,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_mean_ellipse,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_mean_aspect,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_mean_circularity,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_mean_perimeter,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_mean_radial_rms,undefined,0,,,,,
+True,C2bis_AF555,Supported,median,err_mean_eccentricity,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_count,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_density,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_occupancy,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_total_area,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_mean_a,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_mean_b,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_mean_area,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_mean_ellipse,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_mean_aspect,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_mean_circularity,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_mean_perimeter,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_mean_radial_rms,undefined,0,,,,,
+True,C2bis_AF555,Supported,raw,err_mean_eccentricity,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_count,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_density,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_occupancy,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_total_area,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_mean_a,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_mean_b,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_mean_area,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_mean_ellipse,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_mean_aspect,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_mean_circularity,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_mean_perimeter,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_mean_radial_rms,undefined,0,,,,,
+True,C3_AF555,Logistic,auto,err_mean_eccentricity,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_count,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_density,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_occupancy,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_total_area,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_mean_a,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_mean_b,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_mean_area,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_mean_ellipse,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_mean_aspect,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_mean_circularity,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_mean_perimeter,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_mean_radial_rms,undefined,0,,,,,
+True,C3_AF555,Logistic,median,err_mean_eccentricity,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_count,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_density,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_occupancy,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_total_area,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_mean_a,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_mean_b,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_mean_area,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_mean_ellipse,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_mean_aspect,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_mean_circularity,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_mean_perimeter,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_mean_radial_rms,undefined,0,,,,,
+True,C3_AF555,Logistic,raw,err_mean_eccentricity,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_count,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_density,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_occupancy,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_total_area,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_mean_a,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_mean_b,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_mean_area,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_mean_ellipse,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_mean_aspect,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_mean_circularity,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_mean_perimeter,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_mean_radial_rms,undefined,0,,,,,
+True,C3_AF555,Modular,auto,err_mean_eccentricity,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_count,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_density,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_occupancy,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_total_area,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_mean_a,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_mean_b,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_mean_area,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_mean_ellipse,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_mean_aspect,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_mean_circularity,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_mean_perimeter,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_mean_radial_rms,undefined,0,,,,,
+True,C3_AF555,Modular,median,err_mean_eccentricity,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_count,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_density,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_occupancy,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_total_area,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_mean_a,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_mean_b,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_mean_area,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_mean_ellipse,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_mean_aspect,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_mean_circularity,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_mean_perimeter,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_mean_radial_rms,undefined,0,,,,,
+True,C3_AF555,Modular,raw,err_mean_eccentricity,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_count,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_density,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_occupancy,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_total_area,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_mean_a,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_mean_b,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_mean_area,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_mean_ellipse,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_mean_aspect,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_mean_circularity,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_mean_perimeter,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_mean_radial_rms,undefined,0,,,,,
+True,C3_AF555,Supported,auto,err_mean_eccentricity,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_count,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_density,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_occupancy,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_total_area,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_mean_a,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_mean_b,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_mean_area,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_mean_ellipse,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_mean_aspect,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_mean_circularity,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_mean_perimeter,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_mean_radial_rms,undefined,0,,,,,
+True,C3_AF555,Supported,median,err_mean_eccentricity,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_count,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_density,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_occupancy,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_total_area,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_mean_a,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_mean_b,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_mean_area,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_mean_ellipse,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_mean_aspect,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_mean_circularity,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_mean_perimeter,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_mean_radial_rms,undefined,0,,,,,
+True,C3_AF555,Supported,raw,err_mean_eccentricity,undefined,0,,,,,

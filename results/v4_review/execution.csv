@@ -1,0 +1,7 @@
+name,seconds,status,cells
+07_Segmentation_QC_V4.ipynb,9.468597400002182,PASS,4
+08_Morphometry_PSNR_QC_V4.ipynb,2.6509488000010606,PASS,3
+03_Sobel_segmentation_V4.ipynb,10.438731000002008,PASS,5
+04_Canny_segmentation_V4.ipynb,11.02986619999865,PASS,5
+05_Otsu_segmentation_V4.ipynb,9.016868599996087,PASS,5
+06_Watershed_segmentation_V4.ipynb,9.801659400007338,PASS,5

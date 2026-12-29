@@ -1,0 +1,973 @@
+key,z,kind,method,metric,defined,status,rate,psnr,filtered_db,error,recovered
+C1_Bright,0,field,Classical,err_count,2,no crossing,,,,,
+C1_Bright,0,field,Classical,err_density,2,no crossing,,,,,
+C1_Bright,0,field,Classical,err_occupancy,2,no crossing,,,,,
+C1_Bright,0,field,Classical,err_total_area,2,no crossing,,,,,
+C1_Bright,0,field,Classical,err_mean_a,2,no crossing,,,,,
+C1_Bright,0,field,Classical,err_mean_b,2,no crossing,,,,,
+C1_Bright,0,field,Classical,err_mean_area,2,no crossing,,,,,
+C1_Bright,0,field,Classical,err_mean_ellipse,2,no crossing,,,,,
+C1_Bright,0,field,Classical,err_mean_aspect,2,no crossing,,,,,
+C1_Bright,0,field,Classical,err_mean_circularity,2,no crossing,,,,,
+C1_Bright,0,field,Classical,err_mean_perimeter,2,no crossing,,,,,
+C1_Bright,0,field,Classical,err_mean_radial_rms,2,no crossing,,,,,
+C1_Bright,0,field,Classical,err_mean_eccentricity,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_count,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_density,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_occupancy,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_total_area,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_mean_a,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_mean_b,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_mean_area,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_mean_ellipse,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_mean_aspect,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_mean_circularity,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_mean_perimeter,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_mean_radial_rms,2,no crossing,,,,,
+C1_Bright,0,field,Learned,err_mean_eccentricity,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_count,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_density,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_occupancy,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_total_area,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_mean_a,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_mean_b,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_mean_area,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_mean_ellipse,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_mean_aspect,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_mean_circularity,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_mean_perimeter,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_mean_radial_rms,2,no crossing,,,,,
+C1_Bright,0,field,Modular,err_mean_eccentricity,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_count,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_density,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_occupancy,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_total_area,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_mean_a,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_mean_b,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_mean_area,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_mean_ellipse,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_mean_aspect,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_mean_circularity,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_mean_perimeter,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_mean_radial_rms,2,no crossing,,,,,
+C1_Bright,0,field,Watershed,err_mean_eccentricity,2,no crossing,,,,,
+C1_Bright,0,native,Classical,err_count,7,observed,5.0,17.494503128974316,59.070134011547125,0.3333333333333333,True
+C1_Bright,0,native,Classical,err_density,7,observed,5.0,17.494503128974316,59.070134011547125,0.3333333333333332,True
+C1_Bright,0,native,Classical,err_occupancy,7,observed,5.0,17.494503128974316,59.070134011547125,0.6414047582185065,True
+C1_Bright,0,native,Classical,err_total_area,7,observed,5.0,17.494503128974316,59.070134011547125,0.6414047582185065,True
+C1_Bright,0,native,Classical,err_mean_a,7,observed,5.0,17.494503128974316,59.070134011547125,0.11992890771044507,True
+C1_Bright,0,native,Classical,err_mean_b,7,no crossing,,,,,
+C1_Bright,0,native,Classical,err_mean_area,7,observed,5.0,17.494503128974316,59.070134011547125,0.23105356866387994,True
+C1_Bright,0,native,Classical,err_mean_ellipse,7,observed,5.0,17.494503128974316,59.070134011547125,0.22940540214037627,True
+C1_Bright,0,native,Classical,err_mean_aspect,7,no crossing,,,,,
+C1_Bright,0,native,Classical,err_mean_circularity,7,observed,5.0,17.494503128974316,59.070134011547125,0.13445982366494066,True
+C1_Bright,0,native,Classical,err_mean_perimeter,7,observed,5.0,17.494503128974316,59.070134011547125,0.21719276339677338,True
+C1_Bright,0,native,Classical,err_mean_radial_rms,7,no crossing,,,,,
+C1_Bright,0,native,Classical,err_mean_eccentricity,7,no crossing,,,,,
+C1_Bright,0,native,Learned,err_count,7,observed,5.0,17.494503128974316,59.070134011547125,0.3333333333333333,True
+C1_Bright,0,native,Learned,err_density,7,observed,5.0,17.494503128974316,59.070134011547125,0.3333333333333332,True
+C1_Bright,0,native,Learned,err_occupancy,7,observed,5.0,17.494503128974316,59.070134011547125,0.6414047582185065,True
+C1_Bright,0,native,Learned,err_total_area,7,observed,5.0,17.494503128974316,59.070134011547125,0.6414047582185065,True
+C1_Bright,0,native,Learned,err_mean_a,7,observed,5.0,17.494503128974316,59.070134011547125,0.11992890771044507,True
+C1_Bright,0,native,Learned,err_mean_b,7,no crossing,,,,,
+C1_Bright,0,native,Learned,err_mean_area,7,observed,5.0,17.494503128974316,59.070134011547125,0.23105356866387994,True
+C1_Bright,0,native,Learned,err_mean_ellipse,7,observed,5.0,17.494503128974316,59.070134011547125,0.22940540214037627,True
+C1_Bright,0,native,Learned,err_mean_aspect,7,no crossing,,,,,
+C1_Bright,0,native,Learned,err_mean_circularity,7,observed,5.0,17.494503128974316,59.070134011547125,0.13445982366494066,True
+C1_Bright,0,native,Learned,err_mean_perimeter,7,observed,5.0,17.494503128974316,59.070134011547125,0.21719276339677338,True
+C1_Bright,0,native,Learned,err_mean_radial_rms,7,no crossing,,,,,
+C1_Bright,0,native,Learned,err_mean_eccentricity,7,no crossing,,,,,
+C1_Bright,0,native,Modular,err_count,7,observed,5.0,17.494503128974316,59.070134011547125,0.3333333333333333,True
+C1_Bright,0,native,Modular,err_density,7,observed,5.0,17.494503128974316,59.070134011547125,0.3333333333333332,True
+C1_Bright,0,native,Modular,err_occupancy,7,observed,5.0,17.494503128974316,59.070134011547125,0.6414047582185065,True
+C1_Bright,0,native,Modular,err_total_area,7,observed,5.0,17.494503128974316,59.070134011547125,0.6414047582185065,True
+C1_Bright,0,native,Modular,err_mean_a,7,observed,5.0,17.494503128974316,59.070134011547125,0.11992890771044507,True
+C1_Bright,0,native,Modular,err_mean_b,7,no crossing,,,,,
+C1_Bright,0,native,Modular,err_mean_area,7,observed,5.0,17.494503128974316,59.070134011547125,0.23105356866387994,True
+C1_Bright,0,native,Modular,err_mean_ellipse,7,observed,5.0,17.494503128974316,59.070134011547125,0.22940540214037627,True
+C1_Bright,0,native,Modular,err_mean_aspect,7,no crossing,,,,,
+C1_Bright,0,native,Modular,err_mean_circularity,7,observed,5.0,17.494503128974316,59.070134011547125,0.13445982366494066,True
+C1_Bright,0,native,Modular,err_mean_perimeter,7,observed,5.0,17.494503128974316,59.070134011547125,0.21719276339677338,True
+C1_Bright,0,native,Modular,err_mean_radial_rms,7,no crossing,,,,,
+C1_Bright,0,native,Modular,err_mean_eccentricity,7,no crossing,,,,,
+C1_Bright,0,native,Watershed,err_count,7,observed,30.0,9.734514973380222,50.09877236067288,0.3333333333333333,True
+C1_Bright,0,native,Watershed,err_density,7,observed,30.0,9.734514973380222,50.09877236067288,0.3333333333333332,True
+C1_Bright,0,native,Watershed,err_occupancy,7,no crossing,,,,,
+C1_Bright,0,native,Watershed,err_total_area,7,no crossing,,,,,
+C1_Bright,0,native,Watershed,err_mean_a,7,observed,30.0,9.734514973380222,50.09877236067288,0.13982797991262144,True
+C1_Bright,0,native,Watershed,err_mean_b,7,observed,30.0,9.734514973380222,50.09877236067288,0.16988769456278685,True
+C1_Bright,0,native,Watershed,err_mean_area,7,observed,30.0,9.734514973380222,50.09877236067288,0.24984862246442632,True
+C1_Bright,0,native,Watershed,err_mean_ellipse,7,observed,30.0,9.734514973380222,50.09877236067288,0.24930504105611587,True
+C1_Bright,0,native,Watershed,err_mean_aspect,7,no crossing,,,,,
+C1_Bright,0,native,Watershed,err_mean_circularity,7,no crossing,,,,,
+C1_Bright,0,native,Watershed,err_mean_perimeter,7,observed,30.0,9.734514973380222,50.09877236067288,0.15983273825175712,True
+C1_Bright,0,native,Watershed,err_mean_radial_rms,7,observed,30.0,9.734514973380222,50.09877236067288,0.10660061505217872,True
+C1_Bright,0,native,Watershed,err_mean_eccentricity,7,no crossing,,,,,
+C1_Bright,0,sim,Classical,err_count,7,no crossing,,,,,
+C1_Bright,0,sim,Classical,err_density,7,no crossing,,,,,
+C1_Bright,0,sim,Classical,err_occupancy,7,no crossing,,,,,
+C1_Bright,0,sim,Classical,err_total_area,7,no crossing,,,,,
+C1_Bright,0,sim,Classical,err_mean_a,7,no crossing,,,,,
+C1_Bright,0,sim,Classical,err_mean_b,7,no crossing,,,,,
+C1_Bright,0,sim,Classical,err_mean_area,7,no crossing,,,,,
+C1_Bright,0,sim,Classical,err_mean_ellipse,7,no crossing,,,,,
+C1_Bright,0,sim,Classical,err_mean_aspect,7,no crossing,,,,,
+C1_Bright,0,sim,Classical,err_mean_circularity,7,no crossing,,,,,
+C1_Bright,0,sim,Classical,err_mean_perimeter,7,no crossing,,,,,
+C1_Bright,0,sim,Classical,err_mean_radial_rms,7,baseline,0.0,inf,inf,0.12604419540312511,False
+C1_Bright,0,sim,Classical,err_mean_eccentricity,7,baseline,0.0,inf,inf,0.18075163969355218,False
+C1_Bright,0,sim,Learned,err_count,7,no crossing,,,,,
+C1_Bright,0,sim,Learned,err_density,7,no crossing,,,,,
+C1_Bright,0,sim,Learned,err_occupancy,7,no crossing,,,,,
+C1_Bright,0,sim,Learned,err_total_area,7,no crossing,,,,,
+C1_Bright,0,sim,Learned,err_mean_a,7,no crossing,,,,,
+C1_Bright,0,sim,Learned,err_mean_b,7,no crossing,,,,,
+C1_Bright,0,sim,Learned,err_mean_area,7,no crossing,,,,,
+C1_Bright,0,sim,Learned,err_mean_ellipse,7,no crossing,,,,,
+C1_Bright,0,sim,Learned,err_mean_aspect,7,no crossing,,,,,
+C1_Bright,0,sim,Learned,err_mean_circularity,7,no crossing,,,,,
+C1_Bright,0,sim,Learned,err_mean_perimeter,7,no crossing,,,,,
+C1_Bright,0,sim,Learned,err_mean_radial_rms,7,baseline,0.0,inf,inf,0.12604419540312511,False
+C1_Bright,0,sim,Learned,err_mean_eccentricity,7,baseline,0.0,inf,inf,0.18075163969355218,False
+C1_Bright,0,sim,Modular,err_count,7,no crossing,,,,,
+C1_Bright,0,sim,Modular,err_density,7,no crossing,,,,,
+C1_Bright,0,sim,Modular,err_occupancy,7,no crossing,,,,,
+C1_Bright,0,sim,Modular,err_total_area,7,no crossing,,,,,
+C1_Bright,0,sim,Modular,err_mean_a,7,no crossing,,,,,
+C1_Bright,0,sim,Modular,err_mean_b,7,no crossing,,,,,
+C1_Bright,0,sim,Modular,err_mean_area,7,no crossing,,,,,
+C1_Bright,0,sim,Modular,err_mean_ellipse,7,no crossing,,,,,
+C1_Bright,0,sim,Modular,err_mean_aspect,7,no crossing,,,,,
+C1_Bright,0,sim,Modular,err_mean_circularity,7,no crossing,,,,,
+C1_Bright,0,sim,Modular,err_mean_perimeter,7,no crossing,,,,,
+C1_Bright,0,sim,Modular,err_mean_radial_rms,7,baseline,0.0,inf,inf,0.12604419540312511,False
+C1_Bright,0,sim,Modular,err_mean_eccentricity,7,baseline,0.0,inf,inf,0.18075163969355218,False
+C1_Bright,0,sim,Watershed,err_count,7,baseline,0.0,inf,inf,0.36363636363636365,False
+C1_Bright,0,sim,Watershed,err_density,7,baseline,0.0,inf,inf,0.3636363636363635,False
+C1_Bright,0,sim,Watershed,err_occupancy,7,baseline,0.0,inf,inf,0.14131313131313125,False
+C1_Bright,0,sim,Watershed,err_total_area,7,baseline,0.0,inf,inf,0.1413131313131313,False
+C1_Bright,0,sim,Watershed,err_mean_a,7,no crossing,,,,,
+C1_Bright,0,sim,Watershed,err_mean_b,7,baseline,0.0,inf,inf,0.13958513243580092,False
+C1_Bright,0,sim,Watershed,err_mean_area,7,baseline,0.0,inf,inf,0.16303703703703698,False
+C1_Bright,0,sim,Watershed,err_mean_ellipse,7,baseline,0.0,inf,inf,0.14865314042998123,False
+C1_Bright,0,sim,Watershed,err_mean_aspect,7,baseline,0.0,inf,inf,0.17981577146464875,False
+C1_Bright,0,sim,Watershed,err_mean_circularity,7,no crossing,,,,,
+C1_Bright,0,sim,Watershed,err_mean_perimeter,7,no crossing,,,,,
+C1_Bright,0,sim,Watershed,err_mean_radial_rms,7,baseline,0.0,inf,inf,1.3377207002981861,False
+C1_Bright,0,sim,Watershed,err_mean_eccentricity,7,baseline,0.0,inf,inf,0.5073736275483981,False
+C1_DsRed,0,field,Classical,err_count,2,no crossing,,,,,
+C1_DsRed,0,field,Classical,err_density,2,no crossing,,,,,
+C1_DsRed,0,field,Classical,err_occupancy,2,no crossing,,,,,
+C1_DsRed,0,field,Classical,err_total_area,2,no crossing,,,,,
+C1_DsRed,0,field,Classical,err_mean_a,2,no crossing,,,,,
+C1_DsRed,0,field,Classical,err_mean_b,2,no crossing,,,,,
+C1_DsRed,0,field,Classical,err_mean_area,2,no crossing,,,,,
+C1_DsRed,0,field,Classical,err_mean_ellipse,2,no crossing,,,,,
+C1_DsRed,0,field,Classical,err_mean_aspect,2,no crossing,,,,,
+C1_DsRed,0,field,Classical,err_mean_circularity,2,no crossing,,,,,
+C1_DsRed,0,field,Classical,err_mean_perimeter,2,no crossing,,,,,
+C1_DsRed,0,field,Classical,err_mean_radial_rms,2,no crossing,,,,,
+C1_DsRed,0,field,Classical,err_mean_eccentricity,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_count,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_density,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_occupancy,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_total_area,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_mean_a,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_mean_b,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_mean_area,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_mean_ellipse,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_mean_aspect,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_mean_circularity,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_mean_perimeter,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_mean_radial_rms,2,no crossing,,,,,
+C1_DsRed,0,field,Learned,err_mean_eccentricity,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_count,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_density,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_occupancy,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_total_area,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_mean_a,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_mean_b,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_mean_area,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_mean_ellipse,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_mean_aspect,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_mean_circularity,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_mean_perimeter,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_mean_radial_rms,2,no crossing,,,,,
+C1_DsRed,0,field,Modular,err_mean_eccentricity,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_count,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_density,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_occupancy,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_total_area,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_mean_a,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_mean_b,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_mean_area,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_mean_ellipse,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_mean_aspect,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_mean_circularity,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_mean_perimeter,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_mean_radial_rms,2,no crossing,,,,,
+C1_DsRed,0,field,Watershed,err_mean_eccentricity,2,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_count,7,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_density,7,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_occupancy,7,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_total_area,7,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_mean_a,7,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_mean_b,7,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_mean_area,7,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_mean_ellipse,7,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_mean_aspect,7,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_mean_circularity,7,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_mean_perimeter,7,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_mean_radial_rms,7,no crossing,,,,,
+C1_DsRed,0,native,Classical,err_mean_eccentricity,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_count,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_density,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_occupancy,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_total_area,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_mean_a,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_mean_b,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_mean_area,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_mean_ellipse,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_mean_aspect,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_mean_circularity,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_mean_perimeter,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_mean_radial_rms,7,no crossing,,,,,
+C1_DsRed,0,native,Learned,err_mean_eccentricity,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_count,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_density,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_occupancy,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_total_area,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_mean_a,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_mean_b,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_mean_area,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_mean_ellipse,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_mean_aspect,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_mean_circularity,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_mean_perimeter,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_mean_radial_rms,7,no crossing,,,,,
+C1_DsRed,0,native,Modular,err_mean_eccentricity,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_count,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_density,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_occupancy,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_total_area,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_mean_a,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_mean_b,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_mean_area,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_mean_ellipse,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_mean_aspect,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_mean_circularity,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_mean_perimeter,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_mean_radial_rms,7,no crossing,,,,,
+C1_DsRed,0,native,Watershed,err_mean_eccentricity,7,no crossing,,,,,
+C1_DsRed,0,sim,Classical,err_count,7,baseline,0.0,inf,inf,0.18181818181818182,False
+C1_DsRed,0,sim,Classical,err_density,7,baseline,0.0,inf,inf,0.18181818181818182,False
+C1_DsRed,0,sim,Classical,err_occupancy,7,baseline,0.0,inf,inf,0.1739564609546635,False
+C1_DsRed,0,sim,Classical,err_total_area,7,baseline,0.0,inf,inf,0.17395646095466352,False
+C1_DsRed,0,sim,Classical,err_mean_a,7,no crossing,,,,,
+C1_DsRed,0,sim,Classical,err_mean_b,7,no crossing,,,,,
+C1_DsRed,0,sim,Classical,err_mean_area,7,no crossing,,,,,
+C1_DsRed,0,sim,Classical,err_mean_ellipse,7,no crossing,,,,,
+C1_DsRed,0,sim,Classical,err_mean_aspect,7,no crossing,,,,,
+C1_DsRed,0,sim,Classical,err_mean_circularity,7,no crossing,,,,,
+C1_DsRed,0,sim,Classical,err_mean_perimeter,7,no crossing,,,,,
+C1_DsRed,0,sim,Classical,err_mean_radial_rms,7,baseline,0.0,inf,inf,1.122861630557455,False
+C1_DsRed,0,sim,Classical,err_mean_eccentricity,7,baseline,0.0,inf,inf,0.6476524981468934,False
+C1_DsRed,0,sim,Learned,err_count,7,baseline,0.0,inf,inf,0.18181818181818182,False
+C1_DsRed,0,sim,Learned,err_density,7,baseline,0.0,inf,inf,0.18181818181818182,False
+C1_DsRed,0,sim,Learned,err_occupancy,7,baseline,0.0,inf,inf,0.1739564609546635,False
+C1_DsRed,0,sim,Learned,err_total_area,7,baseline,0.0,inf,inf,0.17395646095466352,False
+C1_DsRed,0,sim,Learned,err_mean_a,7,no crossing,,,,,
+C1_DsRed,0,sim,Learned,err_mean_b,7,no crossing,,,,,
+C1_DsRed,0,sim,Learned,err_mean_area,7,no crossing,,,,,
+C1_DsRed,0,sim,Learned,err_mean_ellipse,7,no crossing,,,,,
+C1_DsRed,0,sim,Learned,err_mean_aspect,7,no crossing,,,,,
+C1_DsRed,0,sim,Learned,err_mean_circularity,7,no crossing,,,,,
+C1_DsRed,0,sim,Learned,err_mean_perimeter,7,no crossing,,,,,
+C1_DsRed,0,sim,Learned,err_mean_radial_rms,7,baseline,0.0,inf,inf,1.122861630557455,False
+C1_DsRed,0,sim,Learned,err_mean_eccentricity,7,baseline,0.0,inf,inf,0.6476524981468934,False
+C1_DsRed,0,sim,Modular,err_count,7,baseline,0.0,inf,inf,0.18181818181818182,False
+C1_DsRed,0,sim,Modular,err_density,7,baseline,0.0,inf,inf,0.18181818181818182,False
+C1_DsRed,0,sim,Modular,err_occupancy,7,baseline,0.0,inf,inf,0.1739564609546635,False
+C1_DsRed,0,sim,Modular,err_total_area,7,baseline,0.0,inf,inf,0.17395646095466352,False
+C1_DsRed,0,sim,Modular,err_mean_a,7,no crossing,,,,,
+C1_DsRed,0,sim,Modular,err_mean_b,7,no crossing,,,,,
+C1_DsRed,0,sim,Modular,err_mean_area,7,no crossing,,,,,
+C1_DsRed,0,sim,Modular,err_mean_ellipse,7,no crossing,,,,,
+C1_DsRed,0,sim,Modular,err_mean_aspect,7,no crossing,,,,,
+C1_DsRed,0,sim,Modular,err_mean_circularity,7,no crossing,,,,,
+C1_DsRed,0,sim,Modular,err_mean_perimeter,7,no crossing,,,,,
+C1_DsRed,0,sim,Modular,err_mean_radial_rms,7,baseline,0.0,inf,inf,1.122861630557455,False
+C1_DsRed,0,sim,Modular,err_mean_eccentricity,7,baseline,0.0,inf,inf,0.6476524981468934,False
+C1_DsRed,0,sim,Watershed,err_count,7,baseline,0.0,inf,inf,0.36363636363636365,False
+C1_DsRed,0,sim,Watershed,err_density,7,baseline,0.0,inf,inf,0.36363636363636365,False
+C1_DsRed,0,sim,Watershed,err_occupancy,7,baseline,0.0,inf,inf,0.5803375274615539,False
+C1_DsRed,0,sim,Watershed,err_total_area,7,baseline,0.0,inf,inf,0.5803375274615539,False
+C1_DsRed,0,sim,Watershed,err_mean_a,7,baseline,0.0,inf,inf,0.10911100001186458,False
+C1_DsRed,0,sim,Watershed,err_mean_b,7,baseline,0.0,inf,inf,0.2659542642029809,False
+C1_DsRed,0,sim,Watershed,err_mean_area,7,baseline,0.0,inf,inf,0.3405304002967272,False
+C1_DsRed,0,sim,Watershed,err_mean_ellipse,7,baseline,0.0,inf,inf,0.33965423077438,False
+C1_DsRed,0,sim,Watershed,err_mean_aspect,7,baseline,0.0,inf,inf,0.20723216301831204,False
+C1_DsRed,0,sim,Watershed,err_mean_circularity,7,no crossing,,,,,
+C1_DsRed,0,sim,Watershed,err_mean_perimeter,7,baseline,0.0,inf,inf,0.18846346893552302,False
+C1_DsRed,0,sim,Watershed,err_mean_radial_rms,7,baseline,0.0,inf,inf,0.5314355166736182,False
+C1_DsRed,0,sim,Watershed,err_mean_eccentricity,7,baseline,0.0,inf,inf,0.7951732818077158,False
+C2_AF555,89,field,Classical,err_count,2,no crossing,,,,,
+C2_AF555,89,field,Classical,err_density,2,no crossing,,,,,
+C2_AF555,89,field,Classical,err_occupancy,2,no crossing,,,,,
+C2_AF555,89,field,Classical,err_total_area,2,no crossing,,,,,
+C2_AF555,89,field,Classical,err_mean_a,2,no crossing,,,,,
+C2_AF555,89,field,Classical,err_mean_b,2,no crossing,,,,,
+C2_AF555,89,field,Classical,err_mean_area,2,no crossing,,,,,
+C2_AF555,89,field,Classical,err_mean_ellipse,2,no crossing,,,,,
+C2_AF555,89,field,Classical,err_mean_aspect,2,no crossing,,,,,
+C2_AF555,89,field,Classical,err_mean_circularity,2,no crossing,,,,,
+C2_AF555,89,field,Classical,err_mean_perimeter,2,no crossing,,,,,
+C2_AF555,89,field,Classical,err_mean_radial_rms,2,no crossing,,,,,
+C2_AF555,89,field,Classical,err_mean_eccentricity,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_count,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_density,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_occupancy,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_total_area,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_mean_a,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_mean_b,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_mean_area,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_mean_ellipse,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_mean_aspect,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_mean_circularity,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_mean_perimeter,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_mean_radial_rms,2,no crossing,,,,,
+C2_AF555,89,field,Learned,err_mean_eccentricity,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_count,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_density,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_occupancy,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_total_area,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_mean_a,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_mean_b,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_mean_area,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_mean_ellipse,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_mean_aspect,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_mean_circularity,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_mean_perimeter,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_mean_radial_rms,2,no crossing,,,,,
+C2_AF555,89,field,Modular,err_mean_eccentricity,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_count,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_density,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_occupancy,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_total_area,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_mean_a,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_mean_b,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_mean_area,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_mean_ellipse,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_mean_aspect,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_mean_circularity,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_mean_perimeter,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_mean_radial_rms,2,no crossing,,,,,
+C2_AF555,89,field,Watershed,err_mean_eccentricity,2,no crossing,,,,,
+C2_AF555,89,native,Classical,err_count,0,undefined,,,,,
+C2_AF555,89,native,Classical,err_density,0,undefined,,,,,
+C2_AF555,89,native,Classical,err_occupancy,0,undefined,,,,,
+C2_AF555,89,native,Classical,err_total_area,0,undefined,,,,,
+C2_AF555,89,native,Classical,err_mean_a,0,undefined,,,,,
+C2_AF555,89,native,Classical,err_mean_b,0,undefined,,,,,
+C2_AF555,89,native,Classical,err_mean_area,0,undefined,,,,,
+C2_AF555,89,native,Classical,err_mean_ellipse,0,undefined,,,,,
+C2_AF555,89,native,Classical,err_mean_aspect,0,undefined,,,,,
+C2_AF555,89,native,Classical,err_mean_circularity,0,undefined,,,,,
+C2_AF555,89,native,Classical,err_mean_perimeter,0,undefined,,,,,
+C2_AF555,89,native,Classical,err_mean_radial_rms,0,undefined,,,,,
+C2_AF555,89,native,Classical,err_mean_eccentricity,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_count,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_density,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_occupancy,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_total_area,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_mean_a,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_mean_b,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_mean_area,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_mean_ellipse,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_mean_aspect,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_mean_circularity,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_mean_perimeter,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_mean_radial_rms,0,undefined,,,,,
+C2_AF555,89,native,Learned,err_mean_eccentricity,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_count,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_density,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_occupancy,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_total_area,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_mean_a,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_mean_b,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_mean_area,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_mean_ellipse,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_mean_aspect,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_mean_circularity,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_mean_perimeter,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_mean_radial_rms,0,undefined,,,,,
+C2_AF555,89,native,Modular,err_mean_eccentricity,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_count,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_density,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_occupancy,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_total_area,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_mean_a,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_mean_b,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_mean_area,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_mean_ellipse,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_mean_aspect,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_mean_circularity,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_mean_perimeter,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_mean_radial_rms,0,undefined,,,,,
+C2_AF555,89,native,Watershed,err_mean_eccentricity,0,undefined,,,,,
+C2_AF555,113,sim,Classical,err_count,7,observed,50.0,6.430899393512146,26.470011426382097,0.2727272727272727,False
+C2_AF555,113,sim,Classical,err_density,7,observed,50.0,6.430899393512146,26.470011426382097,0.2727272727272728,False
+C2_AF555,113,sim,Classical,err_occupancy,7,no crossing,,,,,
+C2_AF555,113,sim,Classical,err_total_area,7,no crossing,,,,,
+C2_AF555,113,sim,Classical,err_mean_a,7,observed,50.0,6.430899393512146,26.470011426382097,0.1361161711980967,False
+C2_AF555,113,sim,Classical,err_mean_b,7,observed,50.0,6.430899393512146,26.470011426382097,0.2003730901864442,False
+C2_AF555,113,sim,Classical,err_mean_area,7,observed,50.0,6.430899393512146,26.470011426382097,0.25034971148802254,False
+C2_AF555,113,sim,Classical,err_mean_ellipse,7,observed,50.0,6.430899393512146,26.470011426382097,0.2437405671824325,False
+C2_AF555,113,sim,Classical,err_mean_aspect,7,no crossing,,,,,
+C2_AF555,113,sim,Classical,err_mean_circularity,7,observed,50.0,6.430899393512146,26.470011426382097,0.18387486224185906,False
+C2_AF555,113,sim,Classical,err_mean_perimeter,7,no crossing,,,,,
+C2_AF555,113,sim,Classical,err_mean_radial_rms,7,baseline,0.0,inf,77.34960776662136,0.1113319599913864,False
+C2_AF555,113,sim,Classical,err_mean_eccentricity,7,baseline,0.0,inf,77.34960776662136,0.10582676626543838,True
+C2_AF555,113,sim,Learned,err_count,7,observed,50.0,6.430899393512146,26.470011426382097,0.2727272727272727,False
+C2_AF555,113,sim,Learned,err_density,7,observed,50.0,6.430899393512146,26.470011426382097,0.2727272727272728,False
+C2_AF555,113,sim,Learned,err_occupancy,7,no crossing,,,,,
+C2_AF555,113,sim,Learned,err_total_area,7,no crossing,,,,,
+C2_AF555,113,sim,Learned,err_mean_a,7,observed,50.0,6.430899393512146,26.470011426382097,0.1361161711980967,False
+C2_AF555,113,sim,Learned,err_mean_b,7,observed,50.0,6.430899393512146,26.470011426382097,0.2003730901864442,False
+C2_AF555,113,sim,Learned,err_mean_area,7,observed,50.0,6.430899393512146,26.470011426382097,0.25034971148802254,False
+C2_AF555,113,sim,Learned,err_mean_ellipse,7,observed,50.0,6.430899393512146,26.470011426382097,0.2437405671824325,False
+C2_AF555,113,sim,Learned,err_mean_aspect,7,no crossing,,,,,
+C2_AF555,113,sim,Learned,err_mean_circularity,7,observed,50.0,6.430899393512146,26.470011426382097,0.18387486224185906,False
+C2_AF555,113,sim,Learned,err_mean_perimeter,7,no crossing,,,,,
+C2_AF555,113,sim,Learned,err_mean_radial_rms,7,baseline,0.0,inf,77.34960776662136,0.1113319599913864,False
+C2_AF555,113,sim,Learned,err_mean_eccentricity,7,baseline,0.0,inf,77.34960776662136,0.10582676626543838,True
+C2_AF555,113,sim,Modular,err_count,7,observed,50.0,6.430899393512146,26.470011426382097,0.2727272727272727,False
+C2_AF555,113,sim,Modular,err_density,7,observed,50.0,6.430899393512146,26.470011426382097,0.2727272727272728,False
+C2_AF555,113,sim,Modular,err_occupancy,7,no crossing,,,,,
+C2_AF555,113,sim,Modular,err_total_area,7,no crossing,,,,,
+C2_AF555,113,sim,Modular,err_mean_a,7,observed,50.0,6.430899393512146,26.470011426382097,0.1361161711980967,False
+C2_AF555,113,sim,Modular,err_mean_b,7,observed,50.0,6.430899393512146,26.470011426382097,0.2003730901864442,False
+C2_AF555,113,sim,Modular,err_mean_area,7,observed,50.0,6.430899393512146,26.470011426382097,0.25034971148802254,False
+C2_AF555,113,sim,Modular,err_mean_ellipse,7,observed,50.0,6.430899393512146,26.470011426382097,0.2437405671824325,False
+C2_AF555,113,sim,Modular,err_mean_aspect,7,no crossing,,,,,
+C2_AF555,113,sim,Modular,err_mean_circularity,7,observed,50.0,6.430899393512146,26.470011426382097,0.18387486224185906,False
+C2_AF555,113,sim,Modular,err_mean_perimeter,7,no crossing,,,,,
+C2_AF555,113,sim,Modular,err_mean_radial_rms,7,baseline,0.0,inf,77.34960776662136,0.1113319599913864,False
+C2_AF555,113,sim,Modular,err_mean_eccentricity,7,baseline,0.0,inf,77.34960776662136,0.10582676626543838,True
+C2_AF555,113,sim,Watershed,err_count,7,observed,5.0,16.436724142125897,52.11840620162622,0.18181818181818182,True
+C2_AF555,113,sim,Watershed,err_density,7,observed,5.0,16.436724142125897,52.11840620162622,0.1818181818181819,True
+C2_AF555,113,sim,Watershed,err_occupancy,7,no crossing,,,,,
+C2_AF555,113,sim,Watershed,err_total_area,7,no crossing,,,,,
+C2_AF555,113,sim,Watershed,err_mean_a,7,observed,5.0,16.436724142125897,52.11840620162622,0.13953183412609826,True
+C2_AF555,113,sim,Watershed,err_mean_b,7,baseline,0.0,inf,77.34960776662136,0.11216397168620157,True
+C2_AF555,113,sim,Watershed,err_mean_area,7,baseline,0.0,inf,77.34960776662136,0.14092887256901943,True
+C2_AF555,113,sim,Watershed,err_mean_ellipse,7,baseline,0.0,inf,77.34960776662136,0.14007018913069566,True
+C2_AF555,113,sim,Watershed,err_mean_aspect,7,baseline,0.0,inf,77.34960776662136,0.1060505825455243,True
+C2_AF555,113,sim,Watershed,err_mean_circularity,7,observed,5.0,16.436724142125897,52.11840620162622,0.11756915447608526,True
+C2_AF555,113,sim,Watershed,err_mean_perimeter,7,observed,5.0,16.436724142125897,52.11840620162622,0.1288072480840611,True
+C2_AF555,113,sim,Watershed,err_mean_radial_rms,7,baseline,0.0,inf,77.34960776662136,0.731092642718958,False
+C2_AF555,113,sim,Watershed,err_mean_eccentricity,7,baseline,0.0,inf,77.34960776662136,0.22889099534621057,False
+C2bis_AF555,61,field,Classical,err_count,2,no crossing,,,,,
+C2bis_AF555,61,field,Classical,err_density,2,no crossing,,,,,
+C2bis_AF555,61,field,Classical,err_occupancy,2,no crossing,,,,,
+C2bis_AF555,61,field,Classical,err_total_area,2,no crossing,,,,,
+C2bis_AF555,61,field,Classical,err_mean_a,2,no crossing,,,,,
+C2bis_AF555,61,field,Classical,err_mean_b,2,no crossing,,,,,
+C2bis_AF555,61,field,Classical,err_mean_area,2,no crossing,,,,,
+C2bis_AF555,61,field,Classical,err_mean_ellipse,2,no crossing,,,,,
+C2bis_AF555,61,field,Classical,err_mean_aspect,2,no crossing,,,,,
+C2bis_AF555,61,field,Classical,err_mean_circularity,2,no crossing,,,,,
+C2bis_AF555,61,field,Classical,err_mean_perimeter,2,no crossing,,,,,
+C2bis_AF555,61,field,Classical,err_mean_radial_rms,2,no crossing,,,,,
+C2bis_AF555,61,field,Classical,err_mean_eccentricity,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_count,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_density,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_occupancy,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_total_area,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_mean_a,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_mean_b,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_mean_area,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_mean_ellipse,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_mean_aspect,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_mean_circularity,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_mean_perimeter,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_mean_radial_rms,2,no crossing,,,,,
+C2bis_AF555,61,field,Learned,err_mean_eccentricity,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_count,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_density,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_occupancy,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_total_area,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_mean_a,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_mean_b,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_mean_area,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_mean_ellipse,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_mean_aspect,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_mean_circularity,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_mean_perimeter,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_mean_radial_rms,2,no crossing,,,,,
+C2bis_AF555,61,field,Modular,err_mean_eccentricity,2,no crossing,,,,,
+C2bis_AF555,61,field,Watershed,err_count,2,observed,10.0,13.141981375740109,49.09940894223014,0.11428571428571428,False
+C2bis_AF555,61,field,Watershed,err_density,2,observed,10.0,13.141981375740109,49.09940894223014,0.11428571428571423,False
+C2bis_AF555,61,field,Watershed,err_occupancy,2,no crossing,,,,,
+C2bis_AF555,61,field,Watershed,err_total_area,2,no crossing,,,,,
+C2bis_AF555,61,field,Watershed,err_mean_a,2,no crossing,,,,,
+C2bis_AF555,61,field,Watershed,err_mean_b,2,no crossing,,,,,
+C2bis_AF555,61,field,Watershed,err_mean_area,2,observed,10.0,13.141981375740109,49.09940894223014,0.10309230134561533,False
+C2bis_AF555,61,field,Watershed,err_mean_ellipse,2,observed,10.0,13.141981375740109,49.09940894223014,0.10254124878204988,False
+C2bis_AF555,61,field,Watershed,err_mean_aspect,2,no crossing,,,,,
+C2bis_AF555,61,field,Watershed,err_mean_circularity,2,no crossing,,,,,
+C2bis_AF555,61,field,Watershed,err_mean_perimeter,2,no crossing,,,,,
+C2bis_AF555,61,field,Watershed,err_mean_radial_rms,2,no crossing,,,,,
+C2bis_AF555,61,field,Watershed,err_mean_eccentricity,2,no crossing,,,,,
+C2bis_AF555,61,native,Classical,err_count,0,undefined,,,,,
+C2bis_AF555,61,native,Classical,err_density,0,undefined,,,,,
+C2bis_AF555,61,native,Classical,err_occupancy,0,undefined,,,,,
+C2bis_AF555,61,native,Classical,err_total_area,0,undefined,,,,,
+C2bis_AF555,61,native,Classical,err_mean_a,0,undefined,,,,,
+C2bis_AF555,61,native,Classical,err_mean_b,0,undefined,,,,,
+C2bis_AF555,61,native,Classical,err_mean_area,0,undefined,,,,,
+C2bis_AF555,61,native,Classical,err_mean_ellipse,0,undefined,,,,,
+C2bis_AF555,61,native,Classical,err_mean_aspect,0,undefined,,,,,
+C2bis_AF555,61,native,Classical,err_mean_circularity,0,undefined,,,,,
+C2bis_AF555,61,native,Classical,err_mean_perimeter,0,undefined,,,,,
+C2bis_AF555,61,native,Classical,err_mean_radial_rms,0,undefined,,,,,
+C2bis_AF555,61,native,Classical,err_mean_eccentricity,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_count,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_density,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_occupancy,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_total_area,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_mean_a,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_mean_b,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_mean_area,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_mean_ellipse,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_mean_aspect,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_mean_circularity,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_mean_perimeter,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_mean_radial_rms,0,undefined,,,,,
+C2bis_AF555,61,native,Learned,err_mean_eccentricity,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_count,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_density,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_occupancy,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_total_area,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_mean_a,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_mean_b,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_mean_area,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_mean_ellipse,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_mean_aspect,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_mean_circularity,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_mean_perimeter,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_mean_radial_rms,0,undefined,,,,,
+C2bis_AF555,61,native,Modular,err_mean_eccentricity,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_count,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_density,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_occupancy,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_total_area,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_mean_a,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_mean_b,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_mean_area,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_mean_ellipse,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_mean_aspect,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_mean_circularity,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_mean_perimeter,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_mean_radial_rms,0,undefined,,,,,
+C2bis_AF555,61,native,Watershed,err_mean_eccentricity,0,undefined,,,,,
+C2bis_AF555,71,sim,Classical,err_count,7,no crossing,,,,,
+C2bis_AF555,71,sim,Classical,err_density,7,no crossing,,,,,
+C2bis_AF555,71,sim,Classical,err_occupancy,7,no crossing,,,,,
+C2bis_AF555,71,sim,Classical,err_total_area,7,no crossing,,,,,
+C2bis_AF555,71,sim,Classical,err_mean_a,7,no crossing,,,,,
+C2bis_AF555,71,sim,Classical,err_mean_b,7,no crossing,,,,,
+C2bis_AF555,71,sim,Classical,err_mean_area,7,no crossing,,,,,
+C2bis_AF555,71,sim,Classical,err_mean_ellipse,7,no crossing,,,,,
+C2bis_AF555,71,sim,Classical,err_mean_aspect,7,baseline,0.0,inf,72.44951343685847,0.17620473661100422,False
+C2bis_AF555,71,sim,Classical,err_mean_circularity,7,no crossing,,,,,
+C2bis_AF555,71,sim,Classical,err_mean_perimeter,7,no crossing,,,,,
+C2bis_AF555,71,sim,Classical,err_mean_radial_rms,7,baseline,0.0,inf,72.44951343685847,0.14419562022299756,False
+C2bis_AF555,71,sim,Classical,err_mean_eccentricity,7,observed,30.0,8.599434141253301,46.637585575445904,0.13550057093550671,False
+C2bis_AF555,71,sim,Learned,err_count,7,no crossing,,,,,
+C2bis_AF555,71,sim,Learned,err_density,7,no crossing,,,,,
+C2bis_AF555,71,sim,Learned,err_occupancy,7,no crossing,,,,,
+C2bis_AF555,71,sim,Learned,err_total_area,7,no crossing,,,,,
+C2bis_AF555,71,sim,Learned,err_mean_a,7,no crossing,,,,,
+C2bis_AF555,71,sim,Learned,err_mean_b,7,no crossing,,,,,
+C2bis_AF555,71,sim,Learned,err_mean_area,7,no crossing,,,,,
+C2bis_AF555,71,sim,Learned,err_mean_ellipse,7,no crossing,,,,,
+C2bis_AF555,71,sim,Learned,err_mean_aspect,7,baseline,0.0,inf,72.44951343685847,0.17620473661100422,False
+C2bis_AF555,71,sim,Learned,err_mean_circularity,7,no crossing,,,,,
+C2bis_AF555,71,sim,Learned,err_mean_perimeter,7,no crossing,,,,,
+C2bis_AF555,71,sim,Learned,err_mean_radial_rms,7,baseline,0.0,inf,72.44951343685847,0.14419562022299756,False
+C2bis_AF555,71,sim,Learned,err_mean_eccentricity,7,observed,30.0,8.599434141253301,46.637585575445904,0.13550057093550671,False
+C2bis_AF555,71,sim,Modular,err_count,7,no crossing,,,,,
+C2bis_AF555,71,sim,Modular,err_density,7,no crossing,,,,,
+C2bis_AF555,71,sim,Modular,err_occupancy,7,no crossing,,,,,
+C2bis_AF555,71,sim,Modular,err_total_area,7,no crossing,,,,,
+C2bis_AF555,71,sim,Modular,err_mean_a,7,no crossing,,,,,
+C2bis_AF555,71,sim,Modular,err_mean_b,7,no crossing,,,,,
+C2bis_AF555,71,sim,Modular,err_mean_area,7,no crossing,,,,,
+C2bis_AF555,71,sim,Modular,err_mean_ellipse,7,no crossing,,,,,
+C2bis_AF555,71,sim,Modular,err_mean_aspect,7,baseline,0.0,inf,72.44951343685847,0.17620473661100422,False
+C2bis_AF555,71,sim,Modular,err_mean_circularity,7,no crossing,,,,,
+C2bis_AF555,71,sim,Modular,err_mean_perimeter,7,no crossing,,,,,
+C2bis_AF555,71,sim,Modular,err_mean_radial_rms,7,baseline,0.0,inf,72.44951343685847,0.14419562022299756,False
+C2bis_AF555,71,sim,Modular,err_mean_eccentricity,7,observed,30.0,8.599434141253301,46.637585575445904,0.13550057093550671,False
+C2bis_AF555,71,sim,Watershed,err_count,7,no crossing,,,,,
+C2bis_AF555,71,sim,Watershed,err_density,7,no crossing,,,,,
+C2bis_AF555,71,sim,Watershed,err_occupancy,7,no crossing,,,,,
+C2bis_AF555,71,sim,Watershed,err_total_area,7,no crossing,,,,,
+C2bis_AF555,71,sim,Watershed,err_mean_a,7,no crossing,,,,,
+C2bis_AF555,71,sim,Watershed,err_mean_b,7,no crossing,,,,,
+C2bis_AF555,71,sim,Watershed,err_mean_area,7,no crossing,,,,,
+C2bis_AF555,71,sim,Watershed,err_mean_ellipse,7,no crossing,,,,,
+C2bis_AF555,71,sim,Watershed,err_mean_aspect,7,no crossing,,,,,
+C2bis_AF555,71,sim,Watershed,err_mean_circularity,7,no crossing,,,,,
+C2bis_AF555,71,sim,Watershed,err_mean_perimeter,7,no crossing,,,,,
+C2bis_AF555,71,sim,Watershed,err_mean_radial_rms,7,baseline,0.0,inf,72.44951343685847,0.12619779712615886,False
+C2bis_AF555,71,sim,Watershed,err_mean_eccentricity,7,baseline,0.0,inf,72.44951343685847,0.23304357067635972,False
+C3_AF555,181,field,Classical,err_count,2,observed,10.0,13.089938129722345,51.65776473547531,0.45454545454545453,False
+C3_AF555,181,field,Classical,err_density,2,observed,10.0,13.089938129722345,51.65776473547531,0.4545454545454546,False
+C3_AF555,181,field,Classical,err_occupancy,2,no crossing,,,,,
+C3_AF555,181,field,Classical,err_total_area,2,no crossing,,,,,
+C3_AF555,181,field,Classical,err_mean_a,2,observed,10.0,13.089938129722345,51.65776473547531,0.29026615164793923,False
+C3_AF555,181,field,Classical,err_mean_b,2,observed,10.0,13.089938129722345,51.65776473547531,0.29650818970218545,False
+C3_AF555,181,field,Classical,err_mean_area,2,observed,10.0,13.089938129722345,51.65776473547531,0.3125933588864013,False
+C3_AF555,181,field,Classical,err_mean_ellipse,2,observed,10.0,13.089938129722345,51.65776473547531,0.31195815441948566,False
+C3_AF555,181,field,Classical,err_mean_aspect,2,no crossing,,,,,
+C3_AF555,181,field,Classical,err_mean_circularity,2,no crossing,,,,,
+C3_AF555,181,field,Classical,err_mean_perimeter,2,observed,10.0,13.089938129722345,51.65776473547531,0.288529133743375,False
+C3_AF555,181,field,Classical,err_mean_radial_rms,2,no crossing,,,,,
+C3_AF555,181,field,Classical,err_mean_eccentricity,2,no crossing,,,,,
+C3_AF555,181,field,Learned,err_count,2,observed,10.0,13.089938129722345,51.65776473547531,0.23809523809523808,False
+C3_AF555,181,field,Learned,err_density,2,observed,10.0,13.089938129722345,51.65776473547531,0.2380952380952382,False
+C3_AF555,181,field,Learned,err_occupancy,2,no crossing,,,,,
+C3_AF555,181,field,Learned,err_total_area,2,no crossing,,,,,
+C3_AF555,181,field,Learned,err_mean_a,2,observed,10.0,13.089938129722345,51.65776473547531,0.1567990637690966,False
+C3_AF555,181,field,Learned,err_mean_b,2,observed,10.0,13.089938129722345,51.65776473547531,0.1625793547971742,False
+C3_AF555,181,field,Learned,err_mean_area,2,observed,10.0,13.089938129722345,51.65776473547531,0.19175058226283465,False
+C3_AF555,181,field,Learned,err_mean_ellipse,2,observed,10.0,13.089938129722345,51.65776473547531,0.19102301879675046,False
+C3_AF555,181,field,Learned,err_mean_aspect,2,no crossing,,,,,
+C3_AF555,181,field,Learned,err_mean_circularity,2,no crossing,,,,,
+C3_AF555,181,field,Learned,err_mean_perimeter,2,observed,10.0,13.089938129722345,51.65776473547531,0.14971033243020332,False
+C3_AF555,181,field,Learned,err_mean_radial_rms,2,no crossing,,,,,
+C3_AF555,181,field,Learned,err_mean_eccentricity,2,no crossing,,,,,
+C3_AF555,181,field,Modular,err_count,2,observed,10.0,13.089938129722345,51.65776473547531,0.6666666666666666,False
+C3_AF555,181,field,Modular,err_density,2,observed,10.0,13.089938129722345,51.65776473547531,0.6666666666666666,False
+C3_AF555,181,field,Modular,err_occupancy,2,no crossing,,,,,
+C3_AF555,181,field,Modular,err_total_area,2,no crossing,,,,,
+C3_AF555,181,field,Modular,err_mean_a,2,observed,10.0,13.089938129722345,51.65776473547531,0.37736947727067965,False
+C3_AF555,181,field,Modular,err_mean_b,2,observed,10.0,13.089938129722345,51.65776473547531,0.38406807704415713,False
+C3_AF555,181,field,Modular,err_mean_area,2,observed,10.0,13.089938129722345,51.65776473547531,0.40006019179480734,False
+C3_AF555,181,field,Modular,err_mean_ellipse,2,observed,10.0,13.089938129722345,51.65776473547531,0.3995068528316985,False
+C3_AF555,181,field,Modular,err_mean_aspect,2,observed,10.0,13.089938129722345,51.65776473547531,0.1184113967954653,False
+C3_AF555,181,field,Modular,err_mean_circularity,2,no crossing,,,,,
+C3_AF555,181,field,Modular,err_mean_perimeter,2,observed,10.0,13.089938129722345,51.65776473547531,0.37654145682544565,False
+C3_AF555,181,field,Modular,err_mean_radial_rms,2,no crossing,,,,,
+C3_AF555,181,field,Modular,err_mean_eccentricity,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_count,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_density,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_occupancy,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_total_area,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_mean_a,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_mean_b,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_mean_area,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_mean_ellipse,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_mean_aspect,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_mean_circularity,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_mean_perimeter,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_mean_radial_rms,2,no crossing,,,,,
+C3_AF555,181,field,Watershed,err_mean_eccentricity,2,no crossing,,,,,
+C3_AF555,181,native,Classical,err_count,0,undefined,,,,,
+C3_AF555,181,native,Classical,err_density,0,undefined,,,,,
+C3_AF555,181,native,Classical,err_occupancy,0,undefined,,,,,
+C3_AF555,181,native,Classical,err_total_area,0,undefined,,,,,
+C3_AF555,181,native,Classical,err_mean_a,0,undefined,,,,,
+C3_AF555,181,native,Classical,err_mean_b,0,undefined,,,,,
+C3_AF555,181,native,Classical,err_mean_area,0,undefined,,,,,
+C3_AF555,181,native,Classical,err_mean_ellipse,0,undefined,,,,,
+C3_AF555,181,native,Classical,err_mean_aspect,0,undefined,,,,,
+C3_AF555,181,native,Classical,err_mean_circularity,0,undefined,,,,,
+C3_AF555,181,native,Classical,err_mean_perimeter,0,undefined,,,,,
+C3_AF555,181,native,Classical,err_mean_radial_rms,0,undefined,,,,,
+C3_AF555,181,native,Classical,err_mean_eccentricity,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_count,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_density,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_occupancy,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_total_area,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_mean_a,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_mean_b,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_mean_area,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_mean_ellipse,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_mean_aspect,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_mean_circularity,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_mean_perimeter,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_mean_radial_rms,0,undefined,,,,,
+C3_AF555,181,native,Learned,err_mean_eccentricity,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_count,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_density,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_occupancy,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_total_area,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_mean_a,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_mean_b,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_mean_area,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_mean_ellipse,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_mean_aspect,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_mean_circularity,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_mean_perimeter,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_mean_radial_rms,0,undefined,,,,,
+C3_AF555,181,native,Modular,err_mean_eccentricity,0,undefined,,,,,
+C3_AF555,181,native,Watershed,err_count,7,no crossing,,,,,
+C3_AF555,181,native,Watershed,err_density,7,no crossing,,,,,
+C3_AF555,181,native,Watershed,err_occupancy,7,observed,50.0,6.080289669688421,44.926126785124644,0.3622751226603671,False
+C3_AF555,181,native,Watershed,err_total_area,7,observed,50.0,6.080289669688421,44.926126785124644,0.362275122660367,False
+C3_AF555,181,native,Watershed,err_mean_a,7,observed,50.0,6.080289669688421,44.926126785124644,0.1585170718906773,False
+C3_AF555,181,native,Watershed,err_mean_b,7,observed,50.0,6.080289669688421,44.926126785124644,0.16331645345096626,False
+C3_AF555,181,native,Watershed,err_mean_area,7,observed,30.0,8.3238634327867,47.77716412029815,0.12403893392136517,False
+C3_AF555,181,native,Watershed,err_mean_ellipse,7,observed,30.0,8.3238634327867,47.77716412029815,0.12527422003525016,False
+C3_AF555,181,native,Watershed,err_mean_aspect,7,no crossing,,,,,
+C3_AF555,181,native,Watershed,err_mean_circularity,7,no crossing,,,,,
+C3_AF555,181,native,Watershed,err_mean_perimeter,7,observed,50.0,6.080289669688421,44.926126785124644,0.24469616983187084,False
+C3_AF555,181,native,Watershed,err_mean_radial_rms,7,no crossing,,,,,
+C3_AF555,181,native,Watershed,err_mean_eccentricity,7,no crossing,,,,,
+C3_AF555,193,sim,Classical,err_count,7,baseline,0.0,inf,85.95728715661767,0.5454545454545454,False
+C3_AF555,193,sim,Classical,err_density,7,baseline,0.0,inf,85.95728715661767,0.5454545454545455,False
+C3_AF555,193,sim,Classical,err_occupancy,7,baseline,0.0,inf,85.95728715661767,0.18214591225711843,False
+C3_AF555,193,sim,Classical,err_total_area,7,baseline,0.0,inf,85.95728715661767,0.18214591225711846,False
+C3_AF555,193,sim,Classical,err_mean_a,7,baseline,0.0,inf,85.95728715661767,0.23738870512619317,False
+C3_AF555,193,sim,Classical,err_mean_b,7,baseline,0.0,inf,85.95728715661767,0.34133127598133634,False
+C3_AF555,193,sim,Classical,err_mean_area,7,baseline,0.0,inf,85.95728715661767,0.47080029616637065,False
+C3_AF555,193,sim,Classical,err_mean_ellipse,7,baseline,0.0,inf,85.95728715661767,0.4669401903234093,False
+C3_AF555,193,sim,Classical,err_mean_aspect,7,baseline,0.0,inf,85.95728715661767,0.13938020051423397,False
+C3_AF555,193,sim,Classical,err_mean_circularity,7,baseline,0.0,inf,85.95728715661767,0.23931039378920024,False
+C3_AF555,193,sim,Classical,err_mean_perimeter,7,baseline,0.0,inf,85.95728715661767,0.19371046098456135,True
+C3_AF555,193,sim,Classical,err_mean_radial_rms,7,baseline,0.0,inf,85.95728715661767,2.545978756951065,False
+C3_AF555,193,sim,Classical,err_mean_eccentricity,7,baseline,0.0,inf,85.95728715661767,0.6548373045466823,False
+C3_AF555,193,sim,Learned,err_count,7,baseline,0.0,inf,85.95728715661767,0.5454545454545454,False
+C3_AF555,193,sim,Learned,err_density,7,baseline,0.0,inf,85.95728715661767,0.5454545454545455,False
+C3_AF555,193,sim,Learned,err_occupancy,7,baseline,0.0,inf,85.95728715661767,0.18214591225711843,False
+C3_AF555,193,sim,Learned,err_total_area,7,baseline,0.0,inf,85.95728715661767,0.18214591225711846,False
+C3_AF555,193,sim,Learned,err_mean_a,7,baseline,0.0,inf,85.95728715661767,0.23738870512619317,False
+C3_AF555,193,sim,Learned,err_mean_b,7,baseline,0.0,inf,85.95728715661767,0.34133127598133634,False
+C3_AF555,193,sim,Learned,err_mean_area,7,baseline,0.0,inf,85.95728715661767,0.47080029616637065,False
+C3_AF555,193,sim,Learned,err_mean_ellipse,7,baseline,0.0,inf,85.95728715661767,0.4669401903234093,False
+C3_AF555,193,sim,Learned,err_mean_aspect,7,baseline,0.0,inf,85.95728715661767,0.13938020051423397,False
+C3_AF555,193,sim,Learned,err_mean_circularity,7,baseline,0.0,inf,85.95728715661767,0.23931039378920024,False
+C3_AF555,193,sim,Learned,err_mean_perimeter,7,baseline,0.0,inf,85.95728715661767,0.19371046098456135,True
+C3_AF555,193,sim,Learned,err_mean_radial_rms,7,baseline,0.0,inf,85.95728715661767,2.545978756951065,False
+C3_AF555,193,sim,Learned,err_mean_eccentricity,7,baseline,0.0,inf,85.95728715661767,0.6548373045466823,False
+C3_AF555,193,sim,Modular,err_count,7,baseline,0.0,inf,85.95728715661767,0.5454545454545454,False
+C3_AF555,193,sim,Modular,err_density,7,baseline,0.0,inf,85.95728715661767,0.5454545454545455,False
+C3_AF555,193,sim,Modular,err_occupancy,7,baseline,0.0,inf,85.95728715661767,0.18214591225711843,False
+C3_AF555,193,sim,Modular,err_total_area,7,baseline,0.0,inf,85.95728715661767,0.18214591225711846,False
+C3_AF555,193,sim,Modular,err_mean_a,7,baseline,0.0,inf,85.95728715661767,0.23738870512619317,False
+C3_AF555,193,sim,Modular,err_mean_b,7,baseline,0.0,inf,85.95728715661767,0.34133127598133634,False
+C3_AF555,193,sim,Modular,err_mean_area,7,baseline,0.0,inf,85.95728715661767,0.47080029616637065,False
+C3_AF555,193,sim,Modular,err_mean_ellipse,7,baseline,0.0,inf,85.95728715661767,0.4669401903234093,False
+C3_AF555,193,sim,Modular,err_mean_aspect,7,baseline,0.0,inf,85.95728715661767,0.13938020051423397,False
+C3_AF555,193,sim,Modular,err_mean_circularity,7,baseline,0.0,inf,85.95728715661767,0.23931039378920024,False
+C3_AF555,193,sim,Modular,err_mean_perimeter,7,baseline,0.0,inf,85.95728715661767,0.19371046098456135,True
+C3_AF555,193,sim,Modular,err_mean_radial_rms,7,baseline,0.0,inf,85.95728715661767,2.545978756951065,False
+C3_AF555,193,sim,Modular,err_mean_eccentricity,7,baseline,0.0,inf,85.95728715661767,0.6548373045466823,False
+C3_AF555,193,sim,Watershed,err_count,7,baseline,0.0,inf,85.95728715661767,1.6363636363636365,False
+C3_AF555,193,sim,Watershed,err_density,7,baseline,0.0,inf,85.95728715661767,1.6363636363636365,False
+C3_AF555,193,sim,Watershed,err_occupancy,7,baseline,0.0,inf,85.95728715661767,0.4660271294146402,False
+C3_AF555,193,sim,Watershed,err_total_area,7,baseline,0.0,inf,85.95728715661767,0.46602712941464,False
+C3_AF555,193,sim,Watershed,err_mean_a,7,baseline,0.0,inf,85.95728715661767,0.15783259308944136,False
+C3_AF555,193,sim,Watershed,err_mean_b,7,baseline,0.0,inf,85.95728715661767,0.306190449792303,False
+C3_AF555,193,sim,Watershed,err_mean_area,7,baseline,0.0,inf,85.95728715661767,0.44392074401513665,False
+C3_AF555,193,sim,Watershed,err_mean_ellipse,7,baseline,0.0,inf,85.95728715661767,0.4227051103101246,False
+C3_AF555,193,sim,Watershed,err_mean_aspect,7,baseline,0.0,inf,85.95728715661767,0.19798360734844286,False
+C3_AF555,193,sim,Watershed,err_mean_circularity,7,baseline,0.0,inf,85.95728715661767,0.41505749170792766,False
+C3_AF555,193,sim,Watershed,err_mean_perimeter,7,observed,30.0,8.542516216499545,44.523635810763444,0.14771810260164323,False
+C3_AF555,193,sim,Watershed,err_mean_radial_rms,7,baseline,0.0,inf,85.95728715661767,2.3030810856130035,False
+C3_AF555,193,sim,Watershed,err_mean_eccentricity,7,baseline,0.0,inf,85.95728715661767,0.7371296949678026,False
+C2_AF555,89,fresh,blind,volume_error,7,observed,1.0,23.270746578831915,44.58581349739947,1.0,False
+C2_AF555,89,fresh,blind,surface_error,7,observed,1.0,23.270746578831915,44.58581349739947,1.0,False
+C2_AF555,89,fresh,blind,porosity_error,7,no crossing,,,,,
+C2_AF555,89,fresh,blind,err_count,7,observed,1.0,23.270746578831915,44.58581349739947,1.0,False
+C2_AF555,89,fresh,median,volume_error,0,undefined,,,,,
+C2_AF555,89,fresh,median,surface_error,0,undefined,,,,,
+C2_AF555,89,fresh,median,porosity_error,7,observed,50.0,6.269871388663006,13.177150073903183,0.14368092087174872,False
+C2_AF555,89,fresh,median,err_count,0,undefined,,,,,
+C2_AF555,89,fresh,none,volume_error,0,undefined,,,,,
+C2_AF555,89,fresh,none,surface_error,0,undefined,,,,,
+C2_AF555,89,fresh,none,porosity_error,7,observed,5.0,16.19272767885301,16.19272767885301,0.15135038935378892,True
+C2_AF555,89,fresh,none,err_count,0,undefined,,,,,
+C2_AF555,89,fresh,shield,volume_error,0,undefined,,,,,
+C2_AF555,89,fresh,shield,surface_error,0,undefined,,,,,
+C2_AF555,89,fresh,shield,porosity_error,7,observed,50.0,6.269871388663006,14.463921564476648,0.10782297102818679,False
+C2_AF555,89,fresh,shield,err_count,0,undefined,,,,,
+C2_AF555,89,phantom,blind,volume_error,7,no crossing,,,,,
+C2_AF555,89,phantom,blind,surface_error,7,observed,50.0,7.170541263721796,26.805671796072307,0.43864558367211054,False
+C2_AF555,89,phantom,blind,porosity_error,7,no crossing,,,,,
+C2_AF555,89,phantom,blind,err_count,7,observed,30.0,9.39594289537602,37.44873954779252,0.5,False
+C2_AF555,89,phantom,median,volume_error,7,observed,50.0,7.170541263721796,14.083857121852008,1.0,False
+C2_AF555,89,phantom,median,surface_error,7,observed,30.0,9.39594289537602,23.111226383513902,0.14365631010222674,False
+C2_AF555,89,phantom,median,porosity_error,7,observed,50.0,7.170541263721796,14.083857121852008,7.414590159770379,False
+C2_AF555,89,phantom,median,err_count,7,baseline,0.0,inf,39.632699878889376,0.16666666666666666,True
+C2_AF555,89,phantom,none,volume_error,7,observed,10.0,14.166871589626941,14.166871589626941,0.999007155328837,False
+C2_AF555,89,phantom,none,surface_error,7,observed,1.0,24.087114052499725,24.087114052499725,0.12258199459849167,False
+C2_AF555,89,phantom,none,porosity_error,7,observed,10.0,14.166871589626941,14.166871589626941,5.092204526404024,False
+C2_AF555,89,phantom,none,err_count,7,observed,1.0,24.087114052499725,24.087114052499725,1.0,False
+C2_AF555,89,phantom,shield,volume_error,7,observed,50.0,7.170541263721796,15.410561732296452,1.0,False
+C2_AF555,89,phantom,shield,surface_error,7,observed,30.0,9.39594289537602,24.96475407077162,0.11507453049644652,False
+C2_AF555,89,phantom,shield,porosity_error,7,observed,50.0,7.170541263721796,15.410561732296452,7.592979247631385,False
+C2_AF555,89,phantom,shield,err_count,7,observed,20.0,11.150416459720523,31.978835039488928,0.16666666666666666,False
+C2_AF555,112,trace,blind,volume_error,0,undefined,,,,,
+C2_AF555,112,trace,blind,surface_error,0,undefined,,,,,
+C2_AF555,112,trace,blind,porosity_error,7,no crossing,,,,,
+C2_AF555,112,trace,blind,err_count,0,undefined,,,,,
+C2_AF555,112,trace,median,volume_error,0,undefined,,,,,
+C2_AF555,112,trace,median,surface_error,0,undefined,,,,,
+C2_AF555,112,trace,median,porosity_error,7,observed,50.0,6.212886214681919,13.141158534474716,0.11756347101174695,False
+C2_AF555,112,trace,median,err_count,0,undefined,,,,,
+C2_AF555,112,trace,none,volume_error,0,undefined,,,,,
+C2_AF555,112,trace,none,surface_error,0,undefined,,,,,
+C2_AF555,112,trace,none,porosity_error,7,observed,5.0,16.200504465217275,16.200504465217275,0.11749485495674745,True
+C2_AF555,112,trace,none,err_count,0,undefined,,,,,
+C2_AF555,112,trace,shield,volume_error,0,undefined,,,,,
+C2_AF555,112,trace,shield,surface_error,0,undefined,,,,,
+C2_AF555,112,trace,shield,porosity_error,7,no crossing,,,,,
+C2_AF555,112,trace,shield,err_count,0,undefined,,,,,
+C2_AF555,112,wide,blind,volume_error,3,observed,5.0,16.161262916287228,45.885213269842005,0.3333333333333333,False
+C2_AF555,112,wide,blind,surface_error,3,observed,5.0,16.161262916287228,45.885213269842005,0.3614769836599313,False
+C2_AF555,112,wide,blind,porosity_error,3,no crossing,,,,,
+C2_AF555,112,wide,blind,err_count,3,observed,5.0,16.161262916287228,45.885213269842005,0.3333333333333333,False
+C2_AF555,112,wide,median,volume_error,3,observed,5.0,16.161262916287228,40.55706594474258,1.0,False
+C2_AF555,112,wide,median,surface_error,3,observed,5.0,16.161262916287228,40.55706594474258,1.0,False
+C2_AF555,112,wide,median,porosity_error,3,no crossing,,,,,
+C2_AF555,112,wide,median,err_count,3,observed,5.0,16.161262916287228,40.55706594474258,1.0,True
+C2_AF555,112,wide,none,volume_error,3,observed,5.0,16.161262916287228,16.161262916287228,1.0,False
+C2_AF555,112,wide,none,surface_error,3,observed,5.0,16.161262916287228,16.161262916287228,1.0,False
+C2_AF555,112,wide,none,porosity_error,3,no crossing,,,,,
+C2_AF555,112,wide,none,err_count,3,observed,5.0,16.161262916287228,16.161262916287228,1.0,False
+C2_AF555,112,wide,shield,volume_error,3,observed,5.0,16.161262916287228,46.77599472704156,0.16666666666666666,False
+C2_AF555,112,wide,shield,surface_error,3,observed,5.0,16.161262916287228,46.77599472704156,0.20003612349923472,False
+C2_AF555,112,wide,shield,porosity_error,3,no crossing,,,,,
+C2_AF555,112,wide,shield,err_count,3,observed,5.0,16.161262916287228,46.77599472704156,0.5,False
+C2bis_AF555,61,fresh,blind,volume_error,7,observed,5.0,16.01324645163729,57.468320894093054,0.26436781609195403,False
+C2bis_AF555,61,fresh,blind,surface_error,7,observed,5.0,16.01324645163729,57.468320894093054,0.48438426520693545,False
+C2bis_AF555,61,fresh,blind,porosity_error,7,no crossing,,,,,
+C2bis_AF555,61,fresh,blind,err_count,7,observed,1.0,23.105524426316105,59.0388646526809,0.3333333333333333,False
+C2bis_AF555,61,fresh,median,volume_error,7,observed,1.0,23.105524426316105,48.39713067966888,0.32978723404255317,True
+C2bis_AF555,61,fresh,median,surface_error,7,observed,1.0,23.105524426316105,48.39713067966888,0.3467347301491536,False
+C2bis_AF555,61,fresh,median,porosity_error,7,observed,5.0,16.01324645163729,47.00711327297468,0.10242183611601291,True
+C2bis_AF555,61,fresh,median,err_count,7,observed,1.0,23.105524426316105,48.39713067966888,0.25,False
+C2bis_AF555,61,fresh,none,volume_error,7,observed,1.0,23.105524426316105,23.105524426316105,0.9115646258503401,False
+C2bis_AF555,61,fresh,none,surface_error,7,observed,1.0,23.105524426316105,23.105524426316105,0.8828538359788359,False
+C2bis_AF555,61,fresh,none,porosity_error,7,observed,5.0,16.01324645163729,16.01324645163729,0.228809608922571,False
+C2bis_AF555,61,fresh,none,err_count,7,observed,1.0,23.105524426316105,23.105524426316105,0.875,False
+C2bis_AF555,61,fresh,shield,volume_error,7,observed,5.0,16.01324645163729,51.764522797754545,0.2777777777777778,False
+C2bis_AF555,61,fresh,shield,surface_error,7,observed,5.0,16.01324645163729,51.764522797754545,0.3789528221097183,False
+C2bis_AF555,61,fresh,shield,porosity_error,7,observed,50.0,6.048295301851314,14.261558434413942,0.23646028696022361,False
+C2bis_AF555,61,fresh,shield,err_count,7,observed,10.0,13.06230537310396,44.059605983625275,0.9,False
+C2bis_AF555,61,phantom,blind,volume_error,7,observed,50.0,6.08342101076408,27.92980643587768,1.0,False
+C2bis_AF555,61,phantom,blind,surface_error,7,observed,50.0,6.08342101076408,27.92980643587768,1.0,False
+C2bis_AF555,61,phantom,blind,porosity_error,7,observed,50.0,6.08342101076408,27.92980643587768,9.683340557722873,False
+C2bis_AF555,61,phantom,blind,err_count,7,observed,10.0,13.05369360954203,55.495463006801,0.16666666666666666,False
+C2bis_AF555,61,phantom,median,volume_error,7,observed,10.0,13.05369360954203,40.257908909464874,1.0,False
+C2bis_AF555,61,phantom,median,surface_error,7,observed,10.0,13.05369360954203,40.257908909464874,1.0,False
+C2bis_AF555,61,phantom,median,porosity_error,7,observed,10.0,13.05369360954203,40.257908909464874,9.876231758416415,False
+C2bis_AF555,61,phantom,median,err_count,7,observed,10.0,13.05369360954203,40.257908909464874,1.0,False
+C2bis_AF555,61,phantom,none,volume_error,7,observed,1.0,23.165927786222543,23.165927786222543,1.0,False
+C2bis_AF555,61,phantom,none,surface_error,7,observed,1.0,23.165927786222543,23.165927786222543,1.0,False
+C2bis_AF555,61,phantom,none,porosity_error,7,observed,1.0,23.165927786222543,23.165927786222543,8.857477243172953,False
+C2bis_AF555,61,phantom,none,err_count,7,observed,1.0,23.165927786222543,23.165927786222543,1.0,False
+C2bis_AF555,61,phantom,shield,volume_error,7,observed,10.0,13.05369360954203,41.86250747467004,1.0,False
+C2bis_AF555,61,phantom,shield,surface_error,7,observed,10.0,13.05369360954203,41.86250747467004,1.0,False
+C2bis_AF555,61,phantom,shield,porosity_error,7,observed,10.0,13.05369360954203,41.86250747467004,9.880393006790927,False
+C2bis_AF555,61,phantom,shield,err_count,7,observed,5.0,16.150560122922148,52.81350379058494,0.16666666666666666,False
+C2bis_AF555,82,trace,blind,volume_error,0,undefined,,,,,
+C2bis_AF555,82,trace,blind,surface_error,0,undefined,,,,,
+C2bis_AF555,82,trace,blind,porosity_error,7,observed,30.0,8.236391808037881,50.07716296182658,0.14152319513497966,False
+C2bis_AF555,82,trace,blind,err_count,0,undefined,,,,,
+C2bis_AF555,82,trace,median,volume_error,0,undefined,,,,,
+C2bis_AF555,82,trace,median,surface_error,0,undefined,,,,,
+C2bis_AF555,82,trace,median,porosity_error,7,observed,5.0,16.007432047432925,46.6094537001408,0.5809242348321385,True
+C2bis_AF555,82,trace,median,err_count,0,undefined,,,,,
+C2bis_AF555,82,trace,none,volume_error,0,undefined,,,,,
+C2bis_AF555,82,trace,none,surface_error,0,undefined,,,,,
+C2bis_AF555,82,trace,none,porosity_error,7,observed,1.0,23.076069001611906,23.076069001611906,0.4370501015155554,True
+C2bis_AF555,82,trace,none,err_count,0,undefined,,,,,
+C2bis_AF555,82,trace,shield,volume_error,0,undefined,,,,,
+C2bis_AF555,82,trace,shield,surface_error,0,undefined,,,,,
+C2bis_AF555,82,trace,shield,porosity_error,7,observed,5.0,16.007432047432925,48.6825560175796,0.6053187742162733,True
+C2bis_AF555,82,trace,shield,err_count,0,undefined,,,,,
+C2bis_AF555,82,wide,blind,volume_error,3,observed,10.0,13.055453537291495,56.60099465448984,0.46808510638297873,False
+C2bis_AF555,82,wide,blind,surface_error,3,observed,10.0,13.055453537291495,56.60099465448984,0.4185225499104525,False
+C2bis_AF555,82,wide,blind,porosity_error,3,no crossing,,,,,
+C2bis_AF555,82,wide,blind,err_count,3,observed,10.0,13.055453537291495,56.60099465448984,0.25,False
+C2bis_AF555,82,wide,median,volume_error,3,observed,5.0,16.086676568364716,47.68394312118787,1.0,False
+C2bis_AF555,82,wide,median,surface_error,3,observed,5.0,16.086676568364716,47.68394312118787,1.0,True
+C2bis_AF555,82,wide,median,porosity_error,3,no crossing,,,,,
+C2bis_AF555,82,wide,median,err_count,3,observed,5.0,16.086676568364716,47.68394312118787,1.0,True
+C2bis_AF555,82,wide,none,volume_error,3,observed,5.0,16.086676568364716,16.086676568364716,0.35714285714285715,False
+C2bis_AF555,82,wide,none,surface_error,3,observed,5.0,16.086676568364716,16.086676568364716,0.5383872575397295,False
+C2bis_AF555,82,wide,none,porosity_error,3,observed,5.0,16.086676568364716,16.086676568364716,0.262255926072991,False
+C2bis_AF555,82,wide,none,err_count,3,observed,5.0,16.086676568364716,16.086676568364716,0.5,False
+C2bis_AF555,82,wide,shield,volume_error,3,observed,5.0,16.086676568364716,54.36697716021841,0.5454545454545454,False
+C2bis_AF555,82,wide,shield,surface_error,3,observed,5.0,16.086676568364716,54.36697716021841,0.5224275045027212,False
+C2bis_AF555,82,wide,shield,porosity_error,3,no crossing,,,,,
+C2bis_AF555,82,wide,shield,err_count,3,observed,5.0,16.086676568364716,54.36697716021841,0.5,False
+C3_AF555,181,fresh,blind,volume_error,0,undefined,,,,,
+C3_AF555,181,fresh,blind,surface_error,0,undefined,,,,,
+C3_AF555,181,fresh,blind,porosity_error,7,no crossing,,,,,
+C3_AF555,181,fresh,blind,err_count,0,undefined,,,,,
+C3_AF555,181,fresh,median,volume_error,0,undefined,,,,,
+C3_AF555,181,fresh,median,surface_error,0,undefined,,,,,
+C3_AF555,181,fresh,median,porosity_error,7,observed,50.0,6.215864189471656,13.06204997848762,0.131764337711016,False
+C3_AF555,181,fresh,median,err_count,0,undefined,,,,,
+C3_AF555,181,fresh,none,volume_error,0,undefined,,,,,
+C3_AF555,181,fresh,none,surface_error,0,undefined,,,,,
+C3_AF555,181,fresh,none,porosity_error,7,observed,20.0,10.210637657871104,10.210637657871104,0.14190445882394545,False
+C3_AF555,181,fresh,none,err_count,0,undefined,,,,,
+C3_AF555,181,fresh,shield,volume_error,0,undefined,,,,,
+C3_AF555,181,fresh,shield,surface_error,0,undefined,,,,,
+C3_AF555,181,fresh,shield,porosity_error,7,no crossing,,,,,
+C3_AF555,181,fresh,shield,err_count,0,undefined,,,,,
+C3_AF555,181,phantom,blind,volume_error,7,no crossing,,,,,
+C3_AF555,181,phantom,blind,surface_error,7,observed,50.0,6.833200445237378,28.14223548595576,0.4166273160803981,False
+C3_AF555,181,phantom,blind,porosity_error,7,no crossing,,,,,
+C3_AF555,181,phantom,blind,err_count,7,baseline,0.0,inf,53.967022700875944,0.16666666666666666,False
+C3_AF555,181,phantom,median,volume_error,7,observed,50.0,6.833200445237378,13.743314039165643,1.0,False
+C3_AF555,181,phantom,median,surface_error,7,observed,30.0,9.061657541899477,22.7653128637019,0.18226933703999432,False
+C3_AF555,181,phantom,median,porosity_error,7,observed,50.0,6.833200445237378,13.743314039165643,7.509881219241967,False
+C3_AF555,181,phantom,median,err_count,7,baseline,0.0,inf,42.67373245367652,0.16666666666666666,True
+C3_AF555,181,phantom,none,volume_error,7,observed,5.0,16.859839550346983,16.859839550346983,1.0,False
+C3_AF555,181,phantom,none,surface_error,7,observed,1.0,23.729559063225523,23.729559063225523,0.20813646592973623,False
+C3_AF555,181,phantom,none,porosity_error,7,observed,5.0,16.859839550346983,16.859839550346983,6.962278735410064,False
+C3_AF555,181,phantom,none,err_count,7,baseline,0.0,inf,inf,0.16666666666666666,False
+C3_AF555,181,phantom,shield,volume_error,7,observed,50.0,6.833200445237378,15.081989970340743,1.0,False
+C3_AF555,181,phantom,shield,surface_error,7,observed,30.0,9.061657541899477,24.45473664642512,0.14491752332674973,False
+C3_AF555,181,phantom,shield,porosity_error,7,observed,50.0,6.833200445237378,15.081989970340743,7.657287882301409,False
+C3_AF555,181,phantom,shield,err_count,7,baseline,0.0,inf,63.30373533648518,0.16666666666666666,True
+C3_AF555,217,trace,blind,volume_error,7,observed,1.0,23.021869829936037,59.79592218140991,0.5,False
+C3_AF555,217,trace,blind,surface_error,7,observed,1.0,23.021869829936037,59.79592218140991,0.34687371648230614,True
+C3_AF555,217,trace,blind,porosity_error,7,no crossing,,,,,
+C3_AF555,217,trace,blind,err_count,7,observed,5.0,16.0805363127591,56.81360384151566,1.0,True
+C3_AF555,217,trace,median,volume_error,0,undefined,,,,,
+C3_AF555,217,trace,median,surface_error,0,undefined,,,,,
+C3_AF555,217,trace,median,porosity_error,7,no crossing,,,,,
+C3_AF555,217,trace,median,err_count,0,undefined,,,,,
+C3_AF555,217,trace,none,volume_error,7,observed,1.0,23.021869829936037,23.021869829936037,1.0,False
+C3_AF555,217,trace,none,surface_error,7,observed,1.0,23.021869829936037,23.021869829936037,1.0,False
+C3_AF555,217,trace,none,porosity_error,7,observed,10.0,13.059782465196964,13.059782465196964,0.16028364572559584,False
+C3_AF555,217,trace,none,err_count,7,observed,1.0,23.021869829936037,23.021869829936037,1.0,False
+C3_AF555,217,trace,shield,volume_error,7,observed,1.0,23.021869829936037,61.13476488772895,1.0,True
+C3_AF555,217,trace,shield,surface_error,7,observed,1.0,23.021869829936037,61.13476488772895,1.0,True
+C3_AF555,217,trace,shield,porosity_error,7,no crossing,,,,,
+C3_AF555,217,trace,shield,err_count,7,observed,1.0,23.021869829936037,61.13476488772895,1.0,True
+C3_AF555,217,wide,blind,volume_error,0,undefined,,,,,
+C3_AF555,217,wide,blind,surface_error,0,undefined,,,,,
+C3_AF555,217,wide,blind,porosity_error,3,no crossing,,,,,
+C3_AF555,217,wide,blind,err_count,0,undefined,,,,,
+C3_AF555,217,wide,median,volume_error,0,undefined,,,,,
+C3_AF555,217,wide,median,surface_error,0,undefined,,,,,
+C3_AF555,217,wide,median,porosity_error,3,no crossing,,,,,
+C3_AF555,217,wide,median,err_count,0,undefined,,,,,
+C3_AF555,217,wide,none,volume_error,0,undefined,,,,,
+C3_AF555,217,wide,none,surface_error,0,undefined,,,,,
+C3_AF555,217,wide,none,porosity_error,3,observed,10.0,13.182217659477471,13.182217659477471,0.11648735946941487,False
+C3_AF555,217,wide,none,err_count,0,undefined,,,,,
+C3_AF555,217,wide,shield,volume_error,0,undefined,,,,,
+C3_AF555,217,wide,shield,surface_error,0,undefined,,,,,
+C3_AF555,217,wide,shield,porosity_error,3,no crossing,,,,,
+C3_AF555,217,wide,shield,err_count,0,undefined,,,,,

@@ -1,0 +1,21 @@
+key,z,point,cue,x,y,DN,signal90,signal95,access90,access95
+C1_Bright,0,1,Enclosed at P90,1899,41,1182,False,False,False,True
+C1_Bright,0,2,Strong contrast,1893,38,880,True,True,False,False
+C1_Bright,0,3,Frame access,135,199,562,False,False,True,True
+C1_Bright,0,4,Weaker cue,702,1722,552,True,False,False,True
+C1_DsRed,0,1,Enclosed at P90,1680,1653,1946,False,False,False,True
+C1_DsRed,0,2,Bright signal,1609,1625,2335,True,True,False,False
+C1_DsRed,0,3,Frame access,2329,135,1629,False,False,True,True
+C1_DsRed,0,4,Weaker cue,1374,335,2306,True,False,False,True
+C2_AF555,98,1,Enclosed at P90,871,1499,48,False,False,False,True
+C2_AF555,98,2,Bright signal,1038,1510,12751,True,True,False,False
+C2_AF555,98,3,Frame access,135,135,20,False,False,True,True
+C2_AF555,98,4,Weaker cue,1265,816,5268,True,False,False,True
+C2bis_AF555,72,1,Enclosed at P90,354,1503,476,False,False,False,True
+C2bis_AF555,72,2,Bright signal,251,1554,3903,True,True,False,False
+C2bis_AF555,72,3,Frame access,135,135,21,False,False,True,True
+C2bis_AF555,72,4,Weaker cue,1878,1660,2561,True,False,False,True
+C3_AF555,191,1,Enclosed at P90,971,714,2,False,False,False,True
+C3_AF555,191,2,Bright signal,964,938,2147,True,True,False,False
+C3_AF555,191,3,Frame access,1913,193,167,False,False,True,True
+C3_AF555,191,4,Weaker cue,2009,1960,1788,True,False,False,True

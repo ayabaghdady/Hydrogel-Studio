@@ -1,0 +1,10 @@
+{
+  "C2bis_AF555_1_Canny.npz": "48162c283c41a581084de8f24cb25777ad1f2e264e2e06a628934e9751ef6edc",
+  "C2bis_AF555_1_Otsu.npz": "bbfa1717ef679792d0104909b63befb103a362d81eee37a09f63faa40806d0cb",
+  "C2bis_AF555_1_Sobel.npz": "936e20436ab1d2b2708c1d69eccfe63512cc49a51974c2e065a659e90a1de3c6",
+  "C2bis_AF555_1_Watershed.npz": "bbfa1717ef679792d0104909b63befb103a362d81eee37a09f63faa40806d0cb",
+  "C2bis_AF555_2_Canny.npz": "49fcb1c98122321ec7cbc751c1259717aee5e13c66ba74deb38494aea0e0232c",
+  "C2bis_AF555_2_Otsu.npz": "82a655446b22f9d4b79d4c788c3d66f92f6edce93555deb013477d4b7c2b866a",
+  "C2bis_AF555_2_Sobel.npz": "7ef59aa0df108ac13d0eec0cef58d418a29f416bc4dcb60f6efd954ea149293d",
+  "C2bis_AF555_2_Watershed.npz": "82a655446b22f9d4b79d4c788c3d66f92f6edce93555deb013477d4b7c2b866a"
+}

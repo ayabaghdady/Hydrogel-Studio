@@ -1,0 +1,20 @@
+{
+  "C1_Bright.png": "1db1566be6ef3bf6261488819e671e9acb9076e5d72b498b563c185d170e384e",
+  "C1_Bright_masks.png": "1fa98eba03f72a5ae42af6336daa839f26dc23abec675bb4f202d34af786edee",
+  "C1_Bright_sensitivity.png": "477f3402f4d18bf160403f3278c93b6abe7d48b834bd5078f48d056191f566b4",
+  "C1_DsRed.png": "dacf85bd86ce169fa322a5a043ccf7645dba3d83954cffaf82e23da1454e91fc",
+  "C1_DsRed_masks.png": "519cb850fc9bbc7fce75a3cf5c049e36b4a837f4b30daf4f35de308d0e5f4da4",
+  "C1_DsRed_sensitivity.png": "f0ec48029cb4332c71a92d54a48dff91d9ddd195a8b8664ee13c9eaf89f3185f",
+  "C2bis_AF555.png": "2d9410b38c1288e644eac9972db5e15d4c2b83ff41102f829b4a6e4afe7edc8c",
+  "C2bis_AF555_3d.png": "5cf3efd31d2ab2eb3eea3a0260df31b15daa7685d96b422bd807f3c18ffaa4fa",
+  "C2bis_AF555_masks.png": "57d6c48c05ce30a40eb8368c232b7c3a8866c97873dcd3b2369c59fbcb8002af",
+  "C2bis_AF555_sensitivity.png": "5adfa96e1fd6a74d8c1dcc85a9002580543b277e3e4e9948872fbd24683a5c67",
+  "C2_AF555.png": "b800e36526956d22fcc91b9a8785cd8e84a56c0122a7febe214c3a298e85bda1",
+  "C2_AF555_3d.png": "c6fd7167062210d7cd78b4c29f3a6bf7f7730a17ce3951427dbbf1d584c852bb",
+  "C2_AF555_masks.png": "8c9db070eedba26101e7aca1986f1b42f8a9fa8b2bb3a22ca3fb8aed53040d9d",
+  "C2_AF555_sensitivity.png": "1ed9047a870fd47f305b9a4fc1c90a6105ac755770f83c4b7890b2256a77f7cc",
+  "C3_AF555.png": "30d77df92e187c07624b323e9fb817380414b596d981e32bad97c6b2b4fd7215",
+  "C3_AF555_3d.png": "03cfd3065a7fe966857dd935a3a65111ff6c94e3bfdbc98090e576b8e686a6f5",
+  "C3_AF555_masks.png": "57dce9c645b75be83c55eb65aafc8ff0af7ddfe34d66945a95268aaf52a1dfc7",
+  "C3_AF555_sensitivity.png": "e035b0d2913f802da77a0a0fd005693e2ef2b887493c4391d84d0333fa592c20"
+}

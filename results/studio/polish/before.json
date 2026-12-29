@@ -1,0 +1,18 @@
+{
+  "protected_hashes": 218,
+  "changed": [],
+  "launch": "HydrogelStudio.cmd",
+  "model_plane": "C1_DsRed 0",
+  "methods": 16,
+  "archived_masks_identical": 9,
+  "verified_export": "results\\studio\\frontend\\C1_DsRed_Z0_1797964342247362600",
+  "frontend": {
+    "HydrogelStudio.cmd": "35f3a7da7c802af54263be80930ec9652055b2108a743d9a835824951ca58d5d",
+    "studio\\interface.py": "d7d15d81014578951785fce23fbc7671f6d1397b0072eb49ea0f64e9233bf344",
+    "studio\\ui_check.py": "5da5af9d2106186c990faccb2b07b5e4a745095d98a0d42a8bf4b04ff51451a3",
+    "studio\\ui_freeze.py": "988d0f0c968e7649ecb58cddf38f080f8b02a059f7b0b72299a4ef86a318666c",
+    "studio\\ui_layout.py": "6b27f175b0cbc9620d4b9ced0f8c4532b1e9eabd5ef7510a503a4640d97f9502",
+    "studio\\ui_legacy.py": "00b7880e7aa914e48c267196875b7c573fbf89634fefa2138e00cc7f181b4fbf",
+    "studio\\ui_methods.py": "d64a5238afeb380dd2d78eb1a1fe780e27976888e5a0e94a17eeb0b887226e9a"
+  }
+}

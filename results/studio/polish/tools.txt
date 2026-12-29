@@ -1,0 +1,119 @@
+﻿    def polish_tools(self):
+        self.metrics=ui.Readouts(['Measured sections','Total area (µm²)','Density (/mm²)','Occupancy'])
+        self.pickInfo=label('','muted');self.pickInfo.setWordWrap(True)
+        self.main.layout().insertWidget(self.main.layout().indexOf(self.stack),self.metrics)
+        tab=self.tabs.widget(0).layout()
+        self.captions=[label('Original image','cyan'),label('Segmentation result','cyan')]
+        tab.insertWidget(1,box(*self.captions));tab.insertWidget(3,self.pickInfo)
+        tab.setSpacing(3)
+        self.pair.setChildrenCollapsible(False)
+        self.layer.setToolTip('Measured excludes unresolved candidates. Quality separates measured, unresolved and frame-connected regions.')
+        self.reference.setToolTip('Choose the reference for the left panel. Both image views share zoom and pan.')
+        self.rail.setFixedWidth(214)
+        self.focusBtn=button('Expand   F10',self.toggle_focus)
+        self.focusBtn.setToolTip('Maximize the current workspace. Press Esc to return.')
+        self.main.layout().itemAt(0).widget().layout().addWidget(self.focusBtn)
+        self.main.layout().setSpacing(4)
+        self.canvas.setMinimumHeight(78)
+        self.msplit=self.tabs.widget(2).findChild(QSplitter)
+        self.msplit.setHandleWidth(8);self.msplit.setChildrenCollapsible(False)
+        self.msplit.setSizes([650,195]);self.msplit.setStretchFactor(0,3);self.msplit.setStretchFactor(1,1)
+        self.msplit.setToolTip('Drag the divider to resize the table and plot.')
+        self.detail=label('Select a row to inspect a measured section.','muted');self.detail.setWordWrap(True)
+        self.locate=button('Locate section',self.locate_section)
+        self.tabs.widget(2).layout().insertWidget(1,box(self.detail,self.locate))
+        self.table.setHorizontalScrollMode(QAbstractItemView.ScrollPerPixel)
+        self.table.verticalHeader().setDefaultSectionSize(26)
+        self.table.cellDoubleClicked.connect(lambda *_:self.locate_section())
+        self.bars.setMinimumHeight(112)
+        self.comparePage.layout().setStretch(0,3);self.comparePage.layout().setStretch(1,1)
+        self.volTools.layout().addWidget(button('Reset camera',lambda:ui.reset_camera(self) if self.gl and self.valid and self.tabs.currentIndex()==1 else self.fit()))
+        self.voltype.setItemText(6,'Material surface')
+        self.voltype.setItemText(7,'Bracketed paths (uncertain)')
+        self.voltype.setToolTip('Global IDs are voxel components. Tracks link separate 2D observations and can branch or terminate.')
+        self.voltype.setMinimumContentsLength(22)
+        self.voltype.currentIndexChanged.connect(self.volume_changed)
+        self.clip.sliderReleased.connect(self.volume_changed)
+        self.vnote=label('','muted');self.vnote.setWordWrap(True);self.tabs.widget(1).layout().addWidget(self.vnote)
+        self.tabs.currentChanged.connect(self.volume_caption)
+        self.bar.setTextVisible(True);self.bar.setAlignment(Qt.AlignCenter)
+        self.bar.setStyleSheet('QProgressBar{border:1px solid #264561;background:#12273d;border-radius:4px;color:white} QProgressBar::chunk{background:#087871}')
+        self.bar.setFixedHeight(19)
+        self.resize(1420,810)
+        self.nav.setToolTip('F11 starts the guided demonstration. Alt + Left or Right changes stages.')
+        self.showFields=[self.left,self.right,self.previewView,self.xz,self.yz,*self.noiseViews,*self.compViews]
+        for v in self.showFields:
+            v.ci.layout.setContentsMargins(2,2,2,2)
+            v.setMinimumHeight(78)
+        self.setStyleSheet(self.styleSheet()+"""
+        QSplitter::handle:vertical{background:#375268;border-radius:3px}
+        QSplitter::handle:hover{background:#49c7bb}
+        QProgressBar{font-size:12px}
+        QPushButton:pressed{background:#11665f}
+        QHeaderView::section{color:#d5e6f4;padding:5px}
+        """)
+    def volume_changed(self,*_):
+        if self.gl and self.valid and self.tabs.currentIndex()==1:
+            self.gl.clear();self.status.setText('View changed. Select Render to apply it.')
+        self.volume_caption()
+    def volume_caption(self,*_):
+        if not self.data or not self.data['meta'].get('volume'):return
+        isfull=self.data['meta'].get('full')
+        self.voltype.setItemText(0,'Connected voxel IDs' if isfull else 'ROI candidate volumes')
+        self.vnote.setText('X coral   /   Y green   /   Z blue     ·     '+('Global voxel components, including truncated and unresolved regions. Display sampled in XY.' if isfull else 'Local volumetric segmentation. Frame contact is not proof of exterior background.'))
+    def render3d(self):
+        super().render3d()
+        if self.gl and self.gl.items and not self.error:
+            self.volume_caption();ui.light(self)
+    def frame_images(self):
+        if not self.built:return
+        for v in self.showFields:
+            if not v.isVisible() or v.img.image is None:continue
+            if v in [self.previewView,self.left,self.compViews[0],self.noiseViews[0],self.xz,self.yz]:
+                v.v.setRange(rect=v.img.boundingRect(),padding=.012)
+            if v.bar is not None:
+                v.bar.text.setColor('#ffffff');v.bar.text.fill=pg.mkBrush(5,15,28,220)
+                v.bar.text.setFont(QFont(QApplication.font().family(),10,QFont.DemiBold))
+    def fit(self):
+        super().fit();self.frame_images()
+    def panel_titles(self):
+        left={'Native':'Original image','Processed':'Preprocessed image','Clean measured':'Clean measured sections'}
+        right={'Instances':'Segmentation result  ·  Individual candidates','Measured':'Measured sections','Contours':'Closed contours','Ellipses':'Fitted ellipses','Processed':'Preprocessed image','Quality':'Measurement eligibility','Probability':'Model score  ·  Uncalibrated'}
+        self.captions[0].setText(left.get(self.reference.currentText(),self.reference.currentText()))
+        self.captions[1].setText(right.get(self.layer.currentText(),self.layer.currentText()))
+    def details(self):
+        self.locate.setEnabled(False);self.detail.setText('Select a row to inspect a section. Drag the divider to resize the table.')
+        if not self.data:return
+        t=self.data['table']
+        if 'id' not in t:return
+        q=t[t.id==self.selected]
+        if q.empty:return
+        r=q.iloc[0];self.locate.setEnabled(True)
+        if 'area' in t:
+            self.detail.setText(f"<b>Section {int(r.id)}</b>   ·   Area {r.area:,.2f} µm²   ·   Perimeter {r.perimeter:,.2f} µm   ·   Ellipse area {r.ellipse:,.2f} µm²<br>Semi-axes {r.a:.2f} × {r.b:.2f} µm   ·   Orientation {r.angle_deg:.2f}°   ·   Circularity {r.circularity:.3f}   ·   Eccentricity {r.eccentricity:.3f}")
+        else:self.detail.setText(f'Volume ID {self.selected}')
+    def locate_section(self):
+        if self.data['meta']['volume']:self.show_tab(0)
+        else:self.nav.setCurrentRow(3)
+        self.layer.setCurrentText('Instances');self.repaint_data()
+    def escape(self):
+        if self.focusMode:self.toggle_focus()
+        else:self.present.setChecked(False)
+    def toggle_focus(self):
+        if not self.focusMode and (not self.focusBtn.isVisible() or not self.focusBtn.isEnabled()):return
+        self.focusMode=not self.focusMode
+        if self.focusMode:
+            self.savedWindow=self.windowState()
+            self.folded=[]
+            for j in range(self.main.layout().count()):
+                w=self.main.layout().itemAt(j).widget()
+                if w and w!=self.stack and not w.isHidden():self.folded.append(w)
+            self.folded.extend(w for w in [self.rail,self.hist,self.toolbar,self.pickInfo,self.pixel,self.noiseText,self.bars,self.compareNote,self.aiText] if w.isVisible())
+            for w in self.folded:w.hide()
+            self.showFullScreen()
+            QToolTip.showText(self.mapToGlobal(QPoint(20,25)),'Esc or F10 to return',self)
+        else:
+            for w in self.folded:w.show()
+            self.setWindowState(self.savedWindow);self.layout_page()
+        QTimer.singleShot(120,self.frame_images)
+

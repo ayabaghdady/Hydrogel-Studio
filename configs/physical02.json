@@ -1,0 +1,63 @@
+﻿{
+  "assessment": {
+    "C2_AF555": [
+      52,
+      151
+    ],
+    "C2bis_AF555": [
+      53,
+      26
+    ],
+    "C3_AF555": [
+      247,
+      293
+    ]
+  },
+  "dev": {
+    "C1_Bright": [
+      0
+    ],
+    "C1_DsRed": [
+      0
+    ],
+    "C2_AF555": [
+      112,
+      163
+    ],
+    "C2bis_AF555": [
+      82,
+      119
+    ],
+    "C3_AF555": [
+      217,
+      316
+    ]
+  },
+  "notes": "Predeclared report only. Unused in sparse development logs; historical dense exposure, no independent specimens. Retain all original auto01 gate requirements including two legacy crops per channel, manual support and numeric thresholds. Additional checks on native full-XY frames and translation. No override for empty fields.",
+  "scale_af": [
+    1.5,
+    2,
+    2.5
+  ],
+  "scale_c1": [
+    0.75,
+    1,
+    1.25
+  ],
+  "cut_offset_MAD": 3,
+  "overlap_strict": 0.5,
+  "rim_strict": 0.5,
+  "shift_yx": [
+    9,
+    13
+  ],
+  "rates": [
+    1,
+    5,
+    10,
+    20,
+    30,
+    50
+  ],
+  "seed": 20261218
+}

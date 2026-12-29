@@ -1,0 +1,305 @@
+file,planes,n
+results\auto01\context.csv,0 82 112 217,4
+results\auto01\escape.csv,217,1
+results\auto01\signal_concentration.csv,82 112 119 163 217 316,6
+results\auto01\signal_stress.csv,82 112 119 163 217 316,6
+results\auto01\volume.csv,82 112 217,3
+results\hybrid_segmentation\C1_Bright_0.csv,0,1
+results\hybrid_segmentation\C1_Bright_1.csv,0,1
+results\hybrid_segmentation\C1_DsRed_0.csv,0,1
+results\hybrid_segmentation\C1_DsRed_1.csv,0,1
+results\hybrid_segmentation\C2bis_AF555_0.csv,82,1
+results\hybrid_segmentation\C2bis_AF555_1.csv,119,1
+results\hybrid_segmentation\C2_AF555_0.csv,112,1
+results\hybrid_segmentation\C2_AF555_1.csv,163,1
+results\hybrid_segmentation\C3_AF555_0.csv,217,1
+results\hybrid_segmentation\C3_AF555_1.csv,316,1
+results\hybrid_segmentation\classical.csv,0 82 112 119 163 217 316,7
+results\machine_learning\acquisition.csv,1 144 197 382,4
+results\machine_learning\manifest.csv,0 82 112 119 163 217 316,7
+results\machine_learning\active01\queue.csv,0 82 112 217,4
+results\machine_learning\active01\stream_tests.csv,0 82 112 143 196 217 381,7
+results\machine_learning\paired_review\candidates.csv,0 82 112 217,4
+results\machine_learning\paired_review\planned_planes.csv,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 373 374 375 376 377 378 379 380 381,382
+results\machine_learning\editor_v2\audit\acquisition.csv,1 144 197 382,4
+results\machine_learning\editor_v2\features\index.csv,0 80 84 110 114 117 121 161 165 215 219 314 318,13
+results\native_adapt\ablation.csv,0 61 84 103 141 164 274,7
+results\native_adapt\calibration.csv,0 33 45 88,4
+results\native_adapt\context.csv,0 61 84 164,4
+results\native_adapt\expert_crosswalk.csv,0 82 112 217,4
+results\native_adapt\fields.csv,0 61 84 103 141 164 274,7
+results\native_adapt\legacy.csv,0 82 112 119 163 217 316,7
+results\native_adapt\original_adapted.csv,0 82 112 119 163 217 316,7
+results\native_adapt\original_markers.csv,0,1
+results\native_adapt\stability.csv,0 61 84 103 141 164 274,7
+results\native_adapt\statistics.csv,0 33 45 61 84 88 103 141 164 274,10
+results\native_adapt\sweep.csv,0 61 84 103 141 164 274,7
+results\native_adapt\volumes.csv,61 84 103 141 164 274,6
+results\native_review\breaks.csv,0 82 112,3
+results\native_review\mask_pairs.csv,0 82 112 119 163 217 316,7
+results\native_review\parent.csv,0 82 112 119 163 217 316,7
+results\phase1_v3\exploration\acquisition.csv,1 144 197 382,4
+results\phase1_v3\exploration\planes.csv,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 373 374 375 376 377 378 379 380 381,382
+results\phase1_v3\preprocessing\access.csv,0 72 98 191,4
+results\phase1_v3\preprocessing\filters.csv,0 14 19 38 72 98 129 177 191 343,10
+results\phase1_v3\preprocessing\tiles.csv,0 14 19 38 72 98 129 177 191 343,10
+results\phase1_v3\validation\parameters.csv,0 14 19 38 72 98 129 177 191 343,10
+results\phase1_v3\validation\points.csv,0 72 98 191,4
+results\phase2_v3\comparison\followup.csv,0 66 72 78 92 98 104 185 191 197,10
+results\phase2_v3\comparison\pilot.csv,0 66 72 78 92 98 104 185 191 197,10
+results\phase2_v3\comparison\stability.csv,0 72 98 191,4
+results\phase2_v3\comparison\wide.csv,68 72 76 94 98 102,6
+results\phase2_v3\Watershed\1d838e7cb367\real.csv,0 66 72 78 92 98 104 185 191 197,10
+results\phase2_v3\Watershed\1d838e7cb367\stability.csv,0 72 98 191,4
+results\phase2_v3\Watershed\1d838e7cb367\review_033f0fbde1\summary.csv,0 66 72 78 92 98 104 185 191 197,10
+results\phase2_v3\Watershed\1d838e7cb367\stress\C1_Bright.csv,0,1
+results\phase2_v3\Watershed\1d838e7cb367\stress\C1_DsRed.csv,0,1
+results\phase2_v3\Watershed\1d838e7cb367\stress\C2bis_AF555.csv,72,1
+results\phase2_v3\Watershed\1d838e7cb367\stress\C2_AF555.csv,98,1
+results\phase2_v3\Watershed\1d838e7cb367\stress\C3_AF555.csv,191,1
+results\phase2_v3\Watershed\1d838e7cb367\review_033f0fbde1\checks_79dfcced80\wide\C2bis_AF555.csv,68 72 76,3
+results\phase2_v3\Watershed\1d838e7cb367\review_033f0fbde1\checks_79dfcced80\wide\C2_AF555.csv,94 98 102,3
+results\phase2_v3\Watershed\1d838e7cb367\review_033f0fbde1\checks_79dfcced80\wide\summary.csv,68 72 76 94 98 102,6
+results\phase2_v3\Watershed\1d838e7cb367\review_033f0fbde1\3D\C2bis_AF555\summary.csv,66 72 78,3
+results\phase2_v3\Watershed\1d838e7cb367\review_033f0fbde1\3D\C2_AF555\summary.csv,92 98 104,3
+results\phase2_v3\Watershed\1d838e7cb367\review_033f0fbde1\3D\C3_AF555\summary.csv,185 191 197,3
+results\phase2_v3\Watershed\1d838e7cb367\review_033f0fbde1\2D\C1_Bright\summary.csv,0,1
+results\phase2_v3\Watershed\1d838e7cb367\review_033f0fbde1\2D\C1_DsRed\summary.csv,0,1
+results\phase2_v3\Watershed\1d838e7cb367\review_033f0fbde1\2D\C2bis_AF555\summary.csv,72,1
+results\phase2_v3\Watershed\1d838e7cb367\review_033f0fbde1\2D\C2_AF555\summary.csv,98,1
+results\phase2_v3\Watershed\1d838e7cb367\review_033f0fbde1\2D\C3_AF555\summary.csv,191,1
+results\phase2_v3\Watershed\1d838e7cb367\3D\C2bis_AF555\results.csv,66 72 78,3
+results\phase2_v3\Watershed\1d838e7cb367\3D\C2_AF555\results.csv,92 98 104,3
+results\phase2_v3\Watershed\1d838e7cb367\3D\C3_AF555\results.csv,185 191 197,3
+results\phase2_v3\Watershed\1d838e7cb367\2D\C1_Bright\results.csv,0,1
+results\phase2_v3\Watershed\1d838e7cb367\2D\C1_DsRed\results.csv,0,1
+results\phase2_v3\Watershed\1d838e7cb367\2D\C2bis_AF555\results.csv,72,1
+results\phase2_v3\Watershed\1d838e7cb367\2D\C2_AF555\results.csv,98,1
+results\phase2_v3\Watershed\1d838e7cb367\2D\C3_AF555\results.csv,191,1
+results\phase2_v3\Sobel\29d4e268868f\real.csv,0 66 72 78 92 98 104 185 191 197,10
+results\phase2_v3\Sobel\29d4e268868f\stability.csv,0 72 98 191,4
+results\phase2_v3\Sobel\29d4e268868f\review_033f0fbde1\summary.csv,0 66 72 78 92 98 104 185 191 197,10
+results\phase2_v3\Sobel\29d4e268868f\stress\C1_Bright.csv,0,1
+results\phase2_v3\Sobel\29d4e268868f\stress\C1_DsRed.csv,0,1
+results\phase2_v3\Sobel\29d4e268868f\stress\C2bis_AF555.csv,72,1
+results\phase2_v3\Sobel\29d4e268868f\stress\C2_AF555.csv,98,1
+results\phase2_v3\Sobel\29d4e268868f\stress\C3_AF555.csv,191,1
+results\phase2_v3\Sobel\29d4e268868f\review_033f0fbde1\checks_79dfcced80\wide\C2bis_AF555.csv,68 72 76,3
+results\phase2_v3\Sobel\29d4e268868f\review_033f0fbde1\checks_79dfcced80\wide\C2_AF555.csv,94 98 102,3
+results\phase2_v3\Sobel\29d4e268868f\review_033f0fbde1\checks_79dfcced80\wide\summary.csv,68 72 76 94 98 102,6
+results\phase2_v3\Sobel\29d4e268868f\review_033f0fbde1\3D\C2bis_AF555\summary.csv,66 72 78,3
+results\phase2_v3\Sobel\29d4e268868f\review_033f0fbde1\3D\C2_AF555\summary.csv,92 98 104,3
+results\phase2_v3\Sobel\29d4e268868f\review_033f0fbde1\3D\C3_AF555\summary.csv,185 191 197,3
+results\phase2_v3\Sobel\29d4e268868f\review_033f0fbde1\2D\C1_Bright\summary.csv,0,1
+results\phase2_v3\Sobel\29d4e268868f\review_033f0fbde1\2D\C1_DsRed\summary.csv,0,1
+results\phase2_v3\Sobel\29d4e268868f\review_033f0fbde1\2D\C2bis_AF555\summary.csv,72,1
+results\phase2_v3\Sobel\29d4e268868f\review_033f0fbde1\2D\C2_AF555\summary.csv,98,1
+results\phase2_v3\Sobel\29d4e268868f\review_033f0fbde1\2D\C3_AF555\summary.csv,191,1
+results\phase2_v3\Sobel\29d4e268868f\3D\C2bis_AF555\results.csv,66 72 78,3
+results\phase2_v3\Sobel\29d4e268868f\3D\C2_AF555\results.csv,92 98 104,3
+results\phase2_v3\Sobel\29d4e268868f\3D\C3_AF555\results.csv,185 191 197,3
+results\phase2_v3\Sobel\29d4e268868f\2D\C1_Bright\results.csv,0,1
+results\phase2_v3\Sobel\29d4e268868f\2D\C1_DsRed\results.csv,0,1
+results\phase2_v3\Sobel\29d4e268868f\2D\C2bis_AF555\results.csv,72,1
+results\phase2_v3\Sobel\29d4e268868f\2D\C2_AF555\results.csv,98,1
+results\phase2_v3\Sobel\29d4e268868f\2D\C3_AF555\results.csv,191,1
+results\phase2_v3\Otsu\a4084dbd12a3\real.csv,0 66 72 78 92 98 104 185 191 197,10
+results\phase2_v3\Otsu\a4084dbd12a3\stability.csv,0 72 98 191,4
+results\phase2_v3\Otsu\a4084dbd12a3\review_033f0fbde1\summary.csv,0 66 72 78 92 98 104 185 191 197,10
+results\phase2_v3\Otsu\a4084dbd12a3\stress\C1_Bright.csv,0,1
+results\phase2_v3\Otsu\a4084dbd12a3\stress\C1_DsRed.csv,0,1
+results\phase2_v3\Otsu\a4084dbd12a3\stress\C2bis_AF555.csv,72,1
+results\phase2_v3\Otsu\a4084dbd12a3\stress\C2_AF555.csv,98,1
+results\phase2_v3\Otsu\a4084dbd12a3\stress\C3_AF555.csv,191,1
+results\phase2_v3\Otsu\a4084dbd12a3\review_033f0fbde1\checks_79dfcced80\wide\C2bis_AF555.csv,68 72 76,3
+results\phase2_v3\Otsu\a4084dbd12a3\review_033f0fbde1\checks_79dfcced80\wide\C2_AF555.csv,94 98 102,3
+results\phase2_v3\Otsu\a4084dbd12a3\review_033f0fbde1\checks_79dfcced80\wide\summary.csv,68 72 76 94 98 102,6
+results\phase2_v3\Otsu\a4084dbd12a3\review_033f0fbde1\3D\C2bis_AF555\summary.csv,66 72 78,3
+results\phase2_v3\Otsu\a4084dbd12a3\review_033f0fbde1\3D\C2_AF555\summary.csv,92 98 104,3
+results\phase2_v3\Otsu\a4084dbd12a3\review_033f0fbde1\3D\C3_AF555\summary.csv,185 191 197,3
+results\phase2_v3\Otsu\a4084dbd12a3\review_033f0fbde1\2D\C1_Bright\summary.csv,0,1
+results\phase2_v3\Otsu\a4084dbd12a3\review_033f0fbde1\2D\C1_DsRed\summary.csv,0,1
+results\phase2_v3\Otsu\a4084dbd12a3\review_033f0fbde1\2D\C2bis_AF555\summary.csv,72,1
+results\phase2_v3\Otsu\a4084dbd12a3\review_033f0fbde1\2D\C2_AF555\summary.csv,98,1
+results\phase2_v3\Otsu\a4084dbd12a3\review_033f0fbde1\2D\C3_AF555\summary.csv,191,1
+results\phase2_v3\Otsu\a4084dbd12a3\3D\C2bis_AF555\results.csv,66 72 78,3
+results\phase2_v3\Otsu\a4084dbd12a3\3D\C2_AF555\results.csv,92 98 104,3
+results\phase2_v3\Otsu\a4084dbd12a3\3D\C3_AF555\results.csv,185 191 197,3
+results\phase2_v3\Otsu\a4084dbd12a3\2D\C1_Bright\results.csv,0,1
+results\phase2_v3\Otsu\a4084dbd12a3\2D\C1_DsRed\results.csv,0,1
+results\phase2_v3\Otsu\a4084dbd12a3\2D\C2bis_AF555\results.csv,72,1
+results\phase2_v3\Otsu\a4084dbd12a3\2D\C2_AF555\results.csv,98,1
+results\phase2_v3\Otsu\a4084dbd12a3\2D\C3_AF555\results.csv,191,1
+results\phase2_v3\Canny\033f2079b76c\real.csv,0 66 72 78 92 98 104 185 191 197,10
+results\phase2_v3\Canny\033f2079b76c\stability.csv,0 72 98 191,4
+results\phase2_v3\Canny\033f2079b76c\review_033f0fbde1\summary.csv,0 66 72 78 92 98 104 185 191 197,10
+results\phase2_v3\Canny\033f2079b76c\stress\C1_Bright.csv,0,1
+results\phase2_v3\Canny\033f2079b76c\stress\C1_DsRed.csv,0,1
+results\phase2_v3\Canny\033f2079b76c\stress\C2bis_AF555.csv,72,1
+results\phase2_v3\Canny\033f2079b76c\stress\C2_AF555.csv,98,1
+results\phase2_v3\Canny\033f2079b76c\stress\C3_AF555.csv,191,1
+results\phase2_v3\Canny\033f2079b76c\review_033f0fbde1\checks_79dfcced80\wide\C2bis_AF555.csv,68 72 76,3
+results\phase2_v3\Canny\033f2079b76c\review_033f0fbde1\checks_79dfcced80\wide\C2_AF555.csv,94 98 102,3
+results\phase2_v3\Canny\033f2079b76c\review_033f0fbde1\checks_79dfcced80\wide\summary.csv,68 72 76 94 98 102,6
+results\phase2_v3\Canny\033f2079b76c\review_033f0fbde1\3D\C2bis_AF555\summary.csv,66 72 78,3
+results\phase2_v3\Canny\033f2079b76c\review_033f0fbde1\3D\C2_AF555\summary.csv,92 98 104,3
+results\phase2_v3\Canny\033f2079b76c\review_033f0fbde1\3D\C3_AF555\summary.csv,185 191 197,3
+results\phase2_v3\Canny\033f2079b76c\review_033f0fbde1\2D\C1_Bright\summary.csv,0,1
+results\phase2_v3\Canny\033f2079b76c\review_033f0fbde1\2D\C1_DsRed\summary.csv,0,1
+results\phase2_v3\Canny\033f2079b76c\review_033f0fbde1\2D\C2bis_AF555\summary.csv,72,1
+results\phase2_v3\Canny\033f2079b76c\review_033f0fbde1\2D\C2_AF555\summary.csv,98,1
+results\phase2_v3\Canny\033f2079b76c\review_033f0fbde1\2D\C3_AF555\summary.csv,191,1
+results\phase2_v3\Canny\033f2079b76c\3D\C2bis_AF555\results.csv,66 72 78,3
+results\phase2_v3\Canny\033f2079b76c\3D\C2_AF555\results.csv,92 98 104,3
+results\phase2_v3\Canny\033f2079b76c\3D\C3_AF555\results.csv,185 191 197,3
+results\phase2_v3\Canny\033f2079b76c\2D\C1_Bright\results.csv,0,1
+results\phase2_v3\Canny\033f2079b76c\2D\C1_DsRed\results.csv,0,1
+results\phase2_v3\Canny\033f2079b76c\2D\C2bis_AF555\results.csv,72,1
+results\phase2_v3\Canny\033f2079b76c\2D\C2_AF555\results.csv,98,1
+results\phase2_v3\Canny\033f2079b76c\2D\C3_AF555\results.csv,191,1
+results\qc_v1\equivariance.csv,0 119 163 316,4
+results\qc_v1\impulse.csv,0 82 112 217,4
+results\qc_v1\C1_Bright\calibration.csv,0,1
+results\qc_v1\C1_DsRed\calibration.csv,0,1
+results\qc_v1\C2bis_AF555\calibration.csv,33,1
+results\qc_v1\C2bis_AF555\native3.csv,79 82 85 116 119 122,6
+results\qc_v1\C2_AF555\calibration.csv,45,1
+results\qc_v1\C2_AF555\native3.csv,109 112 115 160 163 166,6
+results\qc_v1\C3_AF555\calibration.csv,88,1
+results\qc_v1\C3_AF555\native3.csv,214 217 220 313 316 319,6
+results\qc_v1\stress\C1_Bright.csv,0,1
+results\qc_v1\stress\C1_Bright_eq.csv,0,1
+results\qc_v1\stress\C1_DsRed.csv,0,1
+results\qc_v1\stress\C1_DsRed_eq.csv,0,1
+results\qc_v1\stress\C2bis_AF555.csv,82,1
+results\qc_v1\stress\C2bis_AF555_eq.csv,119,1
+results\qc_v1\stress\C2_AF555.csv,112,1
+results\qc_v1\stress\C2_AF555_eq.csv,163,1
+results\qc_v1\stress\C3_AF555.csv,217,1
+results\qc_v1\stress\C3_AF555_eq.csv,316,1
+results\qc_v1\C3_AF555\cal\fits.csv,88,1
+results\qc_v1\C3_AF555\cal\native.csv,88,1
+results\qc_v1\C3_AF555\test1\native.csv,217,1
+results\qc_v1\C3_AF555\test2\native.csv,316,1
+results\qc_v1\C2_AF555\cal\fits.csv,45,1
+results\qc_v1\C2_AF555\cal\native.csv,45,1
+results\qc_v1\C2_AF555\test1\fits.csv,112,1
+results\qc_v1\C2_AF555\test1\native.csv,112,1
+results\qc_v1\C2_AF555\test2\fits.csv,163,1
+results\qc_v1\C2_AF555\test2\native.csv,163,1
+results\qc_v1\C2bis_AF555\cal\native.csv,33,1
+results\qc_v1\C2bis_AF555\test1\fits.csv,82,1
+results\qc_v1\C2bis_AF555\test1\native.csv,82,1
+results\qc_v1\C2bis_AF555\test2\native.csv,119,1
+results\qc_v1\C1_DsRed\cal\fits.csv,0,1
+results\qc_v1\C1_DsRed\cal\native.csv,0,1
+results\qc_v1\C1_DsRed\test1\fits.csv,0,1
+results\qc_v1\C1_DsRed\test1\native.csv,0,1
+results\qc_v1\C1_DsRed\test2\fits.csv,0,1
+results\qc_v1\C1_DsRed\test2\native.csv,0,1
+results\qc_v1\C1_Bright\cal\fits.csv,0,1
+results\qc_v1\C1_Bright\cal\native.csv,0,1
+results\qc_v1\C1_Bright\test1\fits.csv,0,1
+results\qc_v1\C1_Bright\test1\native.csv,0,1
+results\qc_v1\C1_Bright\test2\fits.csv,0,1
+results\qc_v1\C1_Bright\test2\native.csv,0,1
+results\qc_v2\calibration.csv,0 33 45 88,4
+results\qc_v2\ellipses.csv,0 45 82 88 112 163,6
+results\qc_v2\equivariance.csv,0 119 163 316,4
+results\qc_v2\impulse.csv,0 82 112 217,4
+results\qc_v2\native.csv,0 33 45 82 88 112 119 163 217 316,10
+results\qc_v2\native3.csv,79 82 85 109 112 115 116 119 122 160 163 166 214 217 220 313 316 319,18
+results\qc_v2\physical_native3.csv,79 82 85 109 112 115 116 119 122 160 163 166 214 217 220 313 316 319,18
+results\qc_v2\sensitivity.csv,0 82 112 119 163 217 316,7
+results\qc_v2\stencil_effect.csv,82 112 119 163 217 316,6
+results\qc_v2\C1_Bright\calibration.csv,0,1
+results\qc_v2\C1_DsRed\calibration.csv,0,1
+results\qc_v2\C2bis_AF555\calibration.csv,33,1
+results\qc_v2\C2bis_AF555\native3.csv,79 82 85 116 119 122,6
+results\qc_v2\C2_AF555\calibration.csv,45,1
+results\qc_v2\C2_AF555\native3.csv,109 112 115 160 163 166,6
+results\qc_v2\C3_AF555\calibration.csv,88,1
+results\qc_v2\C3_AF555\native3.csv,214 217 220 313 316 319,6
+results\qc_v2\stress\C1_Bright.csv,0,1
+results\qc_v2\stress\C1_Bright_eq.csv,0,1
+results\qc_v2\stress\C1_DsRed.csv,0,1
+results\qc_v2\stress\C1_DsRed_eq.csv,0,1
+results\qc_v2\stress\C2bis_AF555.csv,82,1
+results\qc_v2\stress\C2bis_AF555_eq.csv,119,1
+results\qc_v2\stress\C2_AF555.csv,112,1
+results\qc_v2\stress\C2_AF555_eq.csv,163,1
+results\qc_v2\stress\C3_AF555.csv,217,1
+results\qc_v2\stress\C3_AF555_eq.csv,316,1
+results\qc_v2\physical\C2bis_AF555\native3.csv,79 82 85 116 119 122,6
+results\qc_v2\physical\C2_AF555\native3.csv,109 112 115 160 163 166,6
+results\qc_v2\physical\C3_AF555\native3.csv,214 217 220 313 316 319,6
+results\qc_v2\C3_AF555\cal\fits.csv,88,1
+results\qc_v2\C3_AF555\cal\native.csv,88,1
+results\qc_v2\C3_AF555\test1\native.csv,217,1
+results\qc_v2\C3_AF555\test2\native.csv,316,1
+results\qc_v2\C2_AF555\cal\fits.csv,45,1
+results\qc_v2\C2_AF555\cal\native.csv,45,1
+results\qc_v2\C2_AF555\test1\fits.csv,112,1
+results\qc_v2\C2_AF555\test1\native.csv,112,1
+results\qc_v2\C2_AF555\test2\fits.csv,163,1
+results\qc_v2\C2_AF555\test2\native.csv,163,1
+results\qc_v2\C2bis_AF555\cal\native.csv,33,1
+results\qc_v2\C2bis_AF555\test1\fits.csv,82,1
+results\qc_v2\C2bis_AF555\test1\native.csv,82,1
+results\qc_v2\C2bis_AF555\test2\native.csv,119,1
+results\qc_v2\C1_DsRed\cal\fits.csv,0,1
+results\qc_v2\C1_DsRed\cal\native.csv,0,1
+results\qc_v2\C1_DsRed\test1\fits.csv,0,1
+results\qc_v2\C1_DsRed\test1\native.csv,0,1
+results\qc_v2\C1_DsRed\test2\fits.csv,0,1
+results\qc_v2\C1_DsRed\test2\native.csv,0,1
+results\qc_v2\C1_Bright\cal\fits.csv,0,1
+results\qc_v2\C1_Bright\cal\native.csv,0,1
+results\qc_v2\C1_Bright\test1\fits.csv,0,1
+results\qc_v2\C1_Bright\test1\native.csv,0,1
+results\qc_v2\C1_Bright\test2\fits.csv,0,1
+results\qc_v2\C1_Bright\test2\native.csv,0,1
+results\representative_validation\Sobel\PHOTO2 - echantillon-03-01-5x_2ce89acdd8_S0_C0_Z0_T0\edges.csv,0,1
+results\representative_validation\Sobel\PHOTO2 - echantillon-03-01-5x_2ce89acdd8_S0_C0_Z0_T0\noise_stability.csv,0,1
+results\representative_validation\Sobel\PHOTO2 - echantillon-03-01-5x_2ce89acdd8_S0_C0_Z0_T0\sensitivity.csv,0,1
+results\representative_validation\Sobel\PHOTO2 - echantillon-03-01-5x_2ce89acdd8_S0_C1_Z0_T0\edges.csv,0,1
+results\representative_validation\Sobel\PHOTO2 - echantillon-03-01-5x_2ce89acdd8_S0_C1_Z0_T0\noise_stability.csv,0,1
+results\representative_validation\Sobel\PHOTO2 - echantillon-03-01-5x_2ce89acdd8_S0_C1_Z0_T0\sensitivity.csv,0,1
+results\segmentation\canny_validated_v2\coverage.csv,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 373 374 375 376 377 378 379 380 381,382
+results\segmentation\canny_validated_v2\edges.csv,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 373 374 375 376 377 378 379 380 381,382
+results\segmentation\canny_validated_v2\noise.csv,0 72 98 191,4
+results\segmentation\canny_validated_v2\sensitivity.csv,0 72 98 143 191 196 381,7
+results\segmentation\otsu_validated_v2\coverage.csv,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 373 374 375 376 377 378 379 380 381,382
+results\segmentation\otsu_validated_v2\edges.csv,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 373 374 375 376 377 378 379 380 381,382
+results\segmentation\otsu_validated_v2\noise.csv,0 72 98 191,4
+results\segmentation\otsu_validated_v2\sensitivity.csv,0 72 98 143 191 196 381,7
+results\segmentation\sobel_extended\coverage.csv,0 72 98 143 191 196 381,7
+results\segmentation\sobel_extended\edges.csv,0 72 98 143 191 196 381,7
+results\segmentation\sobel_extended\noise.csv,0 72 98 191,4
+results\segmentation\sobel_extended\sensitivity.csv,0 72 98 143 191 196 381,7
+results\segmentation\sobel_validated_v2\coverage.csv,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 373 374 375 376 377 378 379 380 381,382
+results\segmentation\sobel_validated_v2\edges.csv,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 373 374 375 376 377 378 379 380 381,382
+results\segmentation\sobel_validated_v2\noise.csv,0 72 98 191,4
+results\segmentation\sobel_validated_v2\sensitivity.csv,0 72 98 143 191 196 381,7
+results\v4\impulse.csv,0 82 112 217,4
+results\v4\planes.csv,217 316,2
+results\v4\volumes.csv,73 76 79 103 106 109 208 211 214,9
+results\v4\stress\C1_Bright.csv,0,1
+results\v4\stress\C1_DsRed.csv,0,1
+results\v4\stress\C2bis_AF555.csv,82,1
+results\v4\stress\C2_AF555.csv,112,1
+results\v4\stress\C3_AF555.csv,217,1
+results\v4_review\alignment.csv,0 82 112 119 163 217 316,7
+results\v4_review\controls.csv,0 33 45 82 88 112 119 163 217 316,10
+results\v4_review\impulse.csv,0 82 112 217,4
+results\v4_review\native.csv,0 82 112 119 163 217 316,7
+results\v4_review\necks.csv,217 316,2
+results\v4_review\planes.csv,217 316,2
+results\v4_review\plane_controls.csv,217 316,2
+results\v4_review\points.csv,0 82 112 217,4
+results\v4_review\volumes.csv,73 76 79 103 106 109 208 211 214,9
+results\v4_review\stress\C1_Bright.csv,0,1
+results\v4_review\stress\C1_DsRed.csv,0,1
+results\v4_review\stress\C2bis_AF555.csv,82,1
+results\v4_review\stress\C2_AF555.csv,112,1
+results\v4_review\stress\C3_AF555.csv,217,1

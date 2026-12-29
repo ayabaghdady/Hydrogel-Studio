@@ -1,0 +1,9 @@
+tag,role,kind,key,z,area,iou,dice,bp,br,bf,matched,instance_f1,dn,da,ref_n,n,passed
+C2_AF555_163_crop1,crop1,low,C2_AF555,163,0.0,,,,,,0,,,,0,0,False
+C2_AF555_163_crop1,crop1,high,C2_AF555,163,0.0,0.0,0.0,0.0,0.0,0.0,0,0.0,,,0,1,False
+C2_AF555_163_crop1,crop1,median1,C2_AF555,163,0.0,,,,,,0,,,,0,0,False
+C2_AF555_163_crop1,crop1,contrast,C2_AF555,163,0.0,,,,,,0,,,,0,0,False
+C2_AF555_163_crop1,crop1,light,C2_AF555,163,0.0,0.0,0.0,0.0,0.0,0.0,0,0.0,,,0,1,False
+C2_AF555_163_crop1,crop1,rot90,C2_AF555,163,0.0,,,,,,0,,,,0,0,False
+C2_AF555_163_crop1,crop1,translate,C2_AF555,163,0.0,0.0,0.0,0.0,0.0,0.0,0,0.0,,,0,1,False
+C2_AF555_163_crop1,crop1,scale,C2_AF555,163,0.0,,,,,,0,,,,0,0,False

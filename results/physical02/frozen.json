@@ -1,0 +1,15 @@
+{
+  "configs\\physical02.json": "4fe573b7098bd06f3745c8717600cc4b6add78c5fd7bd81dcafe56d41fe3ebc4",
+  "configs\\auto01.json": "5e0172253692e86c665b21609041273a763c70f9d2e5a65937beb790ad207386",
+  "results\\native_adapt\\locked.json": "3292af21f18a810d07ffdc25f91a24f24f9376a55286bf40f5f1f47ebe393eae",
+  "src\\phys_model.py": "d51dcfcd3b5d0630e979c3c5f9ff53ae030f418dcee11d8e7034aa70163a216e",
+  "src\\phys_measure.py": "4b0575ff7f8736be5f69572afb12f08a74c903dd160aaa6d8bd426490f71307e",
+  "src\\phys_protocol.py": "1ca33fdf98aebb13dfd1f55b07874a6a8b93f4a0e78f9903191391cd2aef6ba5",
+  "src\\auto_methods.py": "ce4b13b7e654e0a1347f47a8809efccddd35ca8e0393fc91ab514b84e1e0363e",
+  "src\\seg_v4.py": "374097658303cb891d8fca03386a7fc2b4b9c5769f8f11135a4cfb29708fa6f9",
+  "results\\auto01\\C1_Bright_0_lock.json": "67c222baa7b605a1d7ad643d3770b2f54edc4300d9d1ab18492592af001f75b9",
+  "results\\auto01\\C1_DsRed_0_lock.json": "09d01ce4d4483a33e666943e0e30936ec2f89bcd17ec0e9ca41d2f19955804ee",
+  "results\\auto01\\C2bis_AF555_0_lock.json": "f3bbf95856688230f05c261a0e6342c10e02491eae769c5326cb6c41810c9369",
+  "results\\auto01\\C2_AF555_0_lock.json": "0709139edaf36b9ffa60372992e37f04f0d7bdd5d46357249ddcd3b2caa6d808",
+  "results\\auto01\\C3_AF555_0_lock.json": "105ca5afcd509a9751df9e4e88ccf4ebc78d6e1a9f3838dfe65858202576a6f2"
+}

@@ -1,0 +1,11 @@
+name,key,x,y,z,dx,group,role,source,sha,lo,hi
+C1_Bright_0,C1_Bright,720,516,0,1.0952380952380953,photo03,development_only,data/raw/Config 1/PHOTO2 - echantillon-03-01-5x.czi,4ade059221ac5a03556f18f665da865e209866e46fed6974c7ec51190809bf84,642.0,2502.0
+C1_Bright_1,C1_Bright,1080,774,0,1.0952380952380953,photo03,development_only,data/raw/Config 1/PHOTO2 - echantillon-03-01-5x.czi,1b52bc31877208392a45a95c8d6635715429bf3ce7252f7717227c9ae96c9045,711.0,2653.425000000163
+C1_DsRed_0,C1_DsRed,720,516,0,1.0952380952380953,photo03,development_only,data/raw/Config 1/PHOTO2 - echantillon-03-01-5x.czi,140d723721cce68864ff1c4e3fb7cbd9486bbca272a4f95956c75afe23a7d8e0,1475.0,2855.0
+C1_DsRed_1,C1_DsRed,1080,774,0,1.0952380952380953,photo03,development_only,data/raw/Config 1/PHOTO2 - echantillon-03-01-5x.czi,04625e7eabeaf543e5db52c0a8992b518db9567924780fc9c2b720b160c32cad,1451.0,2995.0
+C2_AF555_0,C2_AF555,512,512,112,0.311962890625,gel03_echan3,development_only,data/raw/Config 2/Gel-03-echan3-02.czi,b9a59518705cb26a52379fcae17726ee38e7d6adf54f6c730f96a8b0cfa54063,0.0,26768.27500000049
+C2_AF555_1,C2_AF555,768,768,163,0.311962890625,gel03_echan3,development_only,data/raw/Config 2/Gel-03-echan3-02.czi,68696630c97e153e1022c8ceae288ec56144a8b20e35b12072d81a96cb0c50c5,0.0,12071.100000001956
+C2bis_AF555_0,C2bis_AF555,512,512,82,0.311962890625,gel03_echan3,development_only,data/raw/Config 2bis/Gel-03-echan3-02bis.czi,807582702b958c0bd4cc11cbba319637617d5ef9eb46a2c3f6d74fe6d55e216b,0.0,18544.125000000815
+C2bis_AF555_1,C2bis_AF555,768,768,119,0.311962890625,gel03_echan3,development_only,data/raw/Config 2bis/Gel-03-echan3-02bis.czi,b51107d401ebf38ac16a26fedc3f2fcfa3e4efeb3411cc59997433391b20b954,0.0,7143.850000000326
+C3_AF555_0,C3_AF555,512,512,217,0.1559814453125,gel03_echan3,development_only,data/raw/Config 3/Gel-03-echan3-01.czi,9196cc112057edef581ca085410249707f82ba95cd96d4af4a973af7796b1a05,0.0,11437.425000000163
+C3_AF555_1,C3_AF555,768,768,316,0.1559814453125,gel03_echan3,development_only,data/raw/Config 3/Gel-03-echan3-01.czi,16b867952fc626bdee96a6dc8f968e7bf88d71a6fb50aadd2b020aa205967f05,0.0,6121.0

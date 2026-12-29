@@ -1,0 +1,106 @@
+case,key,stage,tp,pred
+C1_Bright_0,C1_Bright,1 parents,7,9
+C1_Bright_0,C1_Bright,2 split,9,11
+C1_Bright_0,C1_Bright,3 clearance,9,10
+C1_Bright_0,C1_Bright,4 persistence,9,10
+C1_Bright_0,C1_Bright,5 rim,9,10
+C1_Bright_0,C1_Bright,6 contrast,9,10
+C1_Bright_0,C1_Bright,7 valid fit,9,10
+C1_Bright_1,C1_Bright,1 parents,7,11
+C1_Bright_1,C1_Bright,2 split,9,12
+C1_Bright_1,C1_Bright,3 clearance,8,9
+C1_Bright_1,C1_Bright,4 persistence,8,9
+C1_Bright_1,C1_Bright,5 rim,8,9
+C1_Bright_1,C1_Bright,6 contrast,8,9
+C1_Bright_1,C1_Bright,7 valid fit,8,9
+C1_Bright_2,C1_Bright,1 parents,7,9
+C1_Bright_2,C1_Bright,2 split,9,10
+C1_Bright_2,C1_Bright,3 clearance,8,9
+C1_Bright_2,C1_Bright,4 persistence,8,9
+C1_Bright_2,C1_Bright,5 rim,8,9
+C1_Bright_2,C1_Bright,6 contrast,8,9
+C1_Bright_2,C1_Bright,7 valid fit,8,9
+C1_DsRed_0,C1_DsRed,1 parents,6,9
+C1_DsRed_0,C1_DsRed,2 split,8,10
+C1_DsRed_0,C1_DsRed,3 clearance,7,7
+C1_DsRed_0,C1_DsRed,4 persistence,7,7
+C1_DsRed_0,C1_DsRed,5 rim,7,7
+C1_DsRed_0,C1_DsRed,6 contrast,7,7
+C1_DsRed_0,C1_DsRed,7 valid fit,7,7
+C1_DsRed_1,C1_DsRed,1 parents,6,12
+C1_DsRed_1,C1_DsRed,2 split,8,13
+C1_DsRed_1,C1_DsRed,3 clearance,6,7
+C1_DsRed_1,C1_DsRed,4 persistence,6,7
+C1_DsRed_1,C1_DsRed,5 rim,6,7
+C1_DsRed_1,C1_DsRed,6 contrast,6,7
+C1_DsRed_1,C1_DsRed,7 valid fit,6,7
+C1_DsRed_2,C1_DsRed,1 parents,5,9
+C1_DsRed_2,C1_DsRed,2 split,7,10
+C1_DsRed_2,C1_DsRed,3 clearance,6,8
+C1_DsRed_2,C1_DsRed,4 persistence,5,7
+C1_DsRed_2,C1_DsRed,5 rim,5,7
+C1_DsRed_2,C1_DsRed,6 contrast,5,7
+C1_DsRed_2,C1_DsRed,7 valid fit,5,7
+C2bis_AF555_0,C2bis_AF555,1 parents,0,0
+C2bis_AF555_0,C2bis_AF555,2 split,0,0
+C2bis_AF555_0,C2bis_AF555,3 clearance,0,0
+C2bis_AF555_0,C2bis_AF555,4 persistence,0,0
+C2bis_AF555_0,C2bis_AF555,5 rim,0,0
+C2bis_AF555_0,C2bis_AF555,6 contrast,0,0
+C2bis_AF555_0,C2bis_AF555,7 valid fit,0,0
+C2bis_AF555_1,C2bis_AF555,1 parents,0,0
+C2bis_AF555_1,C2bis_AF555,2 split,0,0
+C2bis_AF555_1,C2bis_AF555,3 clearance,0,0
+C2bis_AF555_1,C2bis_AF555,4 persistence,0,0
+C2bis_AF555_1,C2bis_AF555,5 rim,0,0
+C2bis_AF555_1,C2bis_AF555,6 contrast,0,0
+C2bis_AF555_1,C2bis_AF555,7 valid fit,0,0
+C2bis_AF555_2,C2bis_AF555,1 parents,0,0
+C2bis_AF555_2,C2bis_AF555,2 split,0,0
+C2bis_AF555_2,C2bis_AF555,3 clearance,0,0
+C2bis_AF555_2,C2bis_AF555,4 persistence,0,0
+C2bis_AF555_2,C2bis_AF555,5 rim,0,0
+C2bis_AF555_2,C2bis_AF555,6 contrast,0,0
+C2bis_AF555_2,C2bis_AF555,7 valid fit,0,0
+C2_AF555_0,C2_AF555,1 parents,0,0
+C2_AF555_0,C2_AF555,2 split,0,0
+C2_AF555_0,C2_AF555,3 clearance,0,0
+C2_AF555_0,C2_AF555,4 persistence,0,0
+C2_AF555_0,C2_AF555,5 rim,0,0
+C2_AF555_0,C2_AF555,6 contrast,0,0
+C2_AF555_0,C2_AF555,7 valid fit,0,0
+C2_AF555_1,C2_AF555,1 parents,0,0
+C2_AF555_1,C2_AF555,2 split,0,0
+C2_AF555_1,C2_AF555,3 clearance,0,0
+C2_AF555_1,C2_AF555,4 persistence,0,0
+C2_AF555_1,C2_AF555,5 rim,0,0
+C2_AF555_1,C2_AF555,6 contrast,0,0
+C2_AF555_1,C2_AF555,7 valid fit,0,0
+C2_AF555_2,C2_AF555,1 parents,0,0
+C2_AF555_2,C2_AF555,2 split,0,0
+C2_AF555_2,C2_AF555,3 clearance,0,0
+C2_AF555_2,C2_AF555,4 persistence,0,0
+C2_AF555_2,C2_AF555,5 rim,0,0
+C2_AF555_2,C2_AF555,6 contrast,0,0
+C2_AF555_2,C2_AF555,7 valid fit,0,0
+C3_AF555_0,C3_AF555,1 parents,1,1
+C3_AF555_0,C3_AF555,2 split,1,1
+C3_AF555_0,C3_AF555,3 clearance,1,1
+C3_AF555_0,C3_AF555,4 persistence,1,1
+C3_AF555_0,C3_AF555,5 rim,1,1
+C3_AF555_0,C3_AF555,6 contrast,1,1
+C3_AF555_0,C3_AF555,7 valid fit,1,1
+C3_AF555_1,C3_AF555,1 parents,0,0
+C3_AF555_1,C3_AF555,2 split,0,0
+C3_AF555_1,C3_AF555,3 clearance,0,0
+C3_AF555_1,C3_AF555,4 persistence,0,0
+C3_AF555_1,C3_AF555,5 rim,0,0
+C3_AF555_1,C3_AF555,6 contrast,0,0
+C3_AF555_1,C3_AF555,7 valid fit,0,0
+C3_AF555_2,C3_AF555,1 parents,0,0
+C3_AF555_2,C3_AF555,2 split,0,0
+C3_AF555_2,C3_AF555,3 clearance,0,0
+C3_AF555_2,C3_AF555,4 persistence,0,0
+C3_AF555_2,C3_AF555,5 rim,0,0
+C3_AF555_2,C3_AF555,6 contrast,0,0
+C3_AF555_2,C3_AF555,7 valid fit,0,0

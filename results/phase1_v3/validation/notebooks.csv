@@ -1,0 +1,20 @@
+notebook,cell,execution_or_heading,tables,images,matched_png
+01_dataset_exploration_V3.ipynb,1,# 01  |  Native acquisition and depth audit,0,0,
+01_dataset_exploration_V3.ipynb,2,1,1,0,
+01_dataset_exploration_V3.ipynb,3,## Stream full histograms,0,0,
+01_dataset_exploration_V3.ipynb,4,2,1,0,
+01_dataset_exploration_V3.ipynb,5,## Depth and illumination review,0,0,
+01_dataset_exploration_V3.ipynb,6,3,0,5,C1_Bright.png | C1_DsRed.png | C2_AF555.png | C2bis_AF555.png | C3_AF555.png
+01_dataset_exploration_V3.ipynb,7,## Rendered references only,0,0,
+01_dataset_exploration_V3.ipynb,8,4,0,5,display preview | display preview | display preview | display preview | display preview
+02_image_preprocessing_V3.ipynb,1,# 02  |  Channel-specific preprocessing and structure review,0,0,
+02_image_preprocessing_V3.ipynb,2,1,1,0,
+02_image_preprocessing_V3.ipynb,3,## Sampling and controls,0,0,
+02_image_preprocessing_V3.ipynb,4,2,1,15,C1_Bright_z0_support.png | C1_Bright_z0_filters.png | C1_Bright_z0_profile.png | C1_DsRed_z0_support.png | C1_DsRed_z0_filters.png | C1_DsRed_z0_profile.png | C2_AF555_z98_support.png | C2_AF555_z98_filters.png | C2_AF555_z98_profile.png | C2bis_AF555_z72_support.png | C2bis_AF555_z72_filters.png | C2bis_AF555_z72_profile.png | C3_AF555_z191_support.png | C3_AF555_z191_filters.png | C3_AF555_z191_profile.png
+02_image_preprocessing_V3.ipynb,5,## Geometry and connectivity checks,0,0,
+02_image_preprocessing_V3.ipynb,6,3,5,0,
+02_image_preprocessing_V3.ipynb,7,## Matched XY and XYZ tests,0,0,
+02_image_preprocessing_V3.ipynb,8,4,1,3,C2_AF555_volume.png | C2bis_AF555_volume.png | C3_AF555_volume.png
+02_image_preprocessing_V3.ipynb,9,## Does the dark space reach the frame?,0,0,
+02_image_preprocessing_V3.ipynb,10,5,1,5,C1_Bright_access.png | C1_DsRed_access.png | C2_AF555_access.png | C2bis_AF555_access.png | C3_AF555_access.png
+02_image_preprocessing_V3.ipynb,11,## Expert review before advancing,0,0,

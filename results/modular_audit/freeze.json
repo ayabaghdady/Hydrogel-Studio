@@ -1,0 +1,15 @@
+{
+  "sha": "0ba8d844805c05c3558d93a479fc09f565af4d1a4fd3efa69a8b86301da7b8a9",
+  "gates": {
+    "iou": 0.7,
+    "count": 0.3,
+    "area": 0.2,
+    "max_occupancy": 0.9,
+    "fields": "11 full native fields and central crops; stability on full planes at 1% auto, all 5 transforms on crops with positive clean reference",
+    "geometry": "all measured must have valid closed contours, finite positive axes and area, no singleton",
+    "fragmentation": "at most 30% more measured instances than resolved parents",
+    "loss": "retain at least 80% of area of multi-scale supported, resolved enclosures; C3 Z217 largest supported parent must remain measurable",
+    "empty": "no full empty pass; both-empty crop stress is unassessable"
+  },
+  "extra": "apply the same full-plane stability bounds at 5 and 10 percent; no bulk runs"
+}

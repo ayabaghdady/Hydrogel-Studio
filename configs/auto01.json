@@ -1,0 +1,35 @@
+﻿{
+  "scope": "Development only. No acquisition held out. No verified accuracy.",
+  "seed": 20261218,
+  "thresholds": [
+    0.8,
+    1,
+    1.2
+  ],
+  "fit_quantiles": [
+    0.9,
+    0.8
+  ],
+  "gate": {
+    "rule": "Before 725-plane application, a frozen per-channel candidate must pass all checks in both native 1024 fields per channel. Disjoint fields are not claimed. A failed gate leaves full run locked.",
+    "min_enclosed_resolved": 1,
+    "max_enclosed_fraction": 0.9,
+    "min_mask_iou": 0.7,
+    "max_count_change": 0.3,
+    "max_area_change": 0.2,
+    "min_c1_interior_support": 0.5,
+    "max_c1_wall_inclusion": 0.2,
+    "conditions": [
+      "1% impulses after 3x3 median",
+      "contrast x0.8",
+      "illumination ramp +/-15%",
+      "rotation 90",
+      "scale 0.8",
+      "threshold -10%",
+      "threshold +10%"
+    ],
+    "note": "Provisional engineering tolerances for candidate geometry, not biological acceptance. Empty sets are failures for a claimed closed-body detector. Network and open area are secondary endpoints. Resolve labels with equivalent diameter >= locked wall width as a reporting stratum only; retain all raw masks. C1 manual constraints are development checks only.",
+    "disk_GiB": 12
+  },
+  "selection": "Tune on _0 via max minimum resolved mask IoU at +/-10% threshold, then minimum worst relative count change; require C1 manual support. Stress-test frozen choices on _0 and _1. Do not select by _1. Ties prefer nominal setting."
+}

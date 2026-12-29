@@ -1,0 +1,48 @@
+﻿{
+  "purpose": "Bounded pilot only. Coordinates are native XY review locations, not labels.",
+  "centers": {
+    "C1_Bright": [
+      1232,
+      1028
+    ],
+    "C1_DsRed": [
+      1232,
+      1028
+    ],
+    "C2_AF555": [
+      871,
+      1499
+    ],
+    "C2bis_AF555": [
+      354,
+      1503
+    ],
+    "C3_AF555": [
+      971,
+      714
+    ]
+  },
+  "context": 1024,
+  "volume_width": 384,
+  "volume_planes": 13,
+  "noise_width": 256,
+  "noise_rates": [
+    0.01,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "seeds": [
+    42,
+    43
+  ],
+  "low_ratio": 0.4,
+  "lower_otsu": 0.45,
+  "gap_sigma": 1.5,
+  "min_radius_sigma": 2,
+  "prominence_sigma": 1,
+  "tolerance_um": 1,
+  "match_iou": 0.5
+}

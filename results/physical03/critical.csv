@@ -1,0 +1,131 @@
+key,method,branch,metric,state,first_bad_rate,last_good_input_db,first_bad_input_db,first_bad_processed_db,recoveries
+C1_Bright,Corrected,median3,count,bracket,50.0,10.275702376257872,8.064043219520492,15.157946136413853,0
+C1_Bright,Corrected,median3,density,bracket,50.0,10.275702376257872,8.064043219520492,15.157946136413853,0
+C1_Bright,Corrected,median3,occupancy,bracket,50.0,10.275702376257872,8.064043219520492,15.157946136413853,0
+C1_Bright,Corrected,median3,total_area,bracket,50.0,10.275702376257872,8.064043219520492,15.157946136413853,0
+C1_Bright,Corrected,median3,mean_a,no observed crossing,,,,,0
+C1_Bright,Corrected,median3,mean_b,no observed crossing,,,,,0
+C1_Bright,Corrected,median3,mean_area,no observed crossing,,,,,0
+C1_Bright,Corrected,median3,mean_ellipse,no observed crossing,,,,,0
+C1_Bright,Corrected,median3,mean_aspect,no observed crossing,,,,,0
+C1_Bright,Corrected,median3,mean_circularity,bracket,30.0,12.040054063575646,10.275702376257872,24.423642326001485,0
+C1_Bright,Corrected,median3,mean_perimeter,bracket,30.0,12.040054063575646,10.275702376257872,24.423642326001485,0
+C1_Bright,Corrected,median3,mean_eccentricity,no observed crossing,,,,,0
+C1_Bright,Corrected,median3,mean_radial_rms,bracket,50.0,10.275702376257872,8.064043219520492,15.157946136413853,0
+C1_Bright,Corrected,unfiltered,count,above at first rate,1.0,,25.048407044337434,25.048407044337434,0
+C1_Bright,Corrected,unfiltered,density,above at first rate,1.0,,25.048407044337434,25.048407044337434,0
+C1_Bright,Corrected,unfiltered,occupancy,bracket,30.0,12.040054063575646,10.275702376257872,10.275702376257872,0
+C1_Bright,Corrected,unfiltered,total_area,bracket,30.0,12.040054063575646,10.275702376257872,10.275702376257872,0
+C1_Bright,Corrected,unfiltered,mean_a,bracket,20.0,15.051939396304332,12.040054063575646,12.040054063575646,0
+C1_Bright,Corrected,unfiltered,mean_b,bracket,10.0,18.06386267795854,15.051939396304332,15.051939396304332,0
+C1_Bright,Corrected,unfiltered,mean_area,bracket,10.0,18.06386267795854,15.051939396304332,15.051939396304332,0
+C1_Bright,Corrected,unfiltered,mean_ellipse,bracket,10.0,18.06386267795854,15.051939396304332,15.051939396304332,0
+C1_Bright,Corrected,unfiltered,mean_aspect,bracket,50.0,10.275702376257872,8.064043219520492,8.064043219520492,0
+C1_Bright,Corrected,unfiltered,mean_circularity,above at first rate,1.0,,25.048407044337434,25.048407044337434,0
+C1_Bright,Corrected,unfiltered,mean_perimeter,bracket,5.0,25.048407044337434,18.06386267795854,18.06386267795854,0
+C1_Bright,Corrected,unfiltered,mean_eccentricity,no observed crossing,,,,,0
+C1_Bright,Corrected,unfiltered,mean_radial_rms,bracket,5.0,25.048407044337434,18.06386267795854,18.06386267795854,0
+C1_DsRed,Corrected,median3,count,bracket,30.0,12.88643282349989,11.120459652900255,25.22629187264439,0
+C1_DsRed,Corrected,median3,density,bracket,30.0,12.88643282349989,11.120459652900255,25.22629187264439,0
+C1_DsRed,Corrected,median3,occupancy,bracket,30.0,12.88643282349989,11.120459652900255,25.22629187264439,0
+C1_DsRed,Corrected,median3,total_area,bracket,30.0,12.88643282349989,11.120459652900255,25.22629187264439,0
+C1_DsRed,Corrected,median3,mean_a,no observed crossing,,,,,0
+C1_DsRed,Corrected,median3,mean_b,no observed crossing,,,,,0
+C1_DsRed,Corrected,median3,mean_area,no observed crossing,,,,,0
+C1_DsRed,Corrected,median3,mean_ellipse,no observed crossing,,,,,0
+C1_DsRed,Corrected,median3,mean_aspect,no observed crossing,,,,,0
+C1_DsRed,Corrected,median3,mean_circularity,bracket,30.0,12.88643282349989,11.120459652900255,25.22629187264439,0
+C1_DsRed,Corrected,median3,mean_perimeter,bracket,30.0,12.88643282349989,11.120459652900255,25.22629187264439,0
+C1_DsRed,Corrected,median3,mean_eccentricity,no observed crossing,,,,,0
+C1_DsRed,Corrected,median3,mean_radial_rms,bracket,50.0,11.120459652900255,8.904653106075987,15.974948167657066,0
+C1_DsRed,Corrected,unfiltered,count,bracket,5.0,25.891915563048173,18.908333479258953,18.908333479258953,0
+C1_DsRed,Corrected,unfiltered,density,bracket,5.0,25.891915563048173,18.908333479258953,18.908333479258953,0
+C1_DsRed,Corrected,unfiltered,occupancy,bracket,5.0,25.891915563048173,18.908333479258953,18.908333479258953,1
+C1_DsRed,Corrected,unfiltered,total_area,bracket,5.0,25.891915563048173,18.908333479258953,18.908333479258953,1
+C1_DsRed,Corrected,unfiltered,mean_a,no observed crossing,,,,,0
+C1_DsRed,Corrected,unfiltered,mean_b,bracket,50.0,11.120459652900255,8.904653106075987,8.904653106075987,0
+C1_DsRed,Corrected,unfiltered,mean_area,bracket,20.0,15.892316319914865,12.88643282349989,12.88643282349989,2
+C1_DsRed,Corrected,unfiltered,mean_ellipse,bracket,10.0,18.908333479258953,15.892316319914865,15.892316319914865,1
+C1_DsRed,Corrected,unfiltered,mean_aspect,no observed crossing,,,,,0
+C1_DsRed,Corrected,unfiltered,mean_circularity,above at first rate,1.0,,25.891915563048173,25.891915563048173,0
+C1_DsRed,Corrected,unfiltered,mean_perimeter,above at first rate,1.0,,25.891915563048173,25.891915563048173,0
+C1_DsRed,Corrected,unfiltered,mean_eccentricity,no observed crossing,,,,,0
+C1_DsRed,Corrected,unfiltered,mean_radial_rms,above at first rate,1.0,,25.891915563048173,25.891915563048173,0
+C2_AF555,Corrected,median3,count,above at first rate,1.0,,23.129701589394088,40.92123726394878,2
+C2_AF555,Corrected,median3,density,above at first rate,1.0,,23.129701589394088,40.92123726394878,2
+C2_AF555,Corrected,median3,occupancy,above at first rate,1.0,,23.129701589394088,40.92123726394878,3
+C2_AF555,Corrected,median3,total_area,above at first rate,1.0,,23.129701589394088,40.92123726394878,3
+C2_AF555,Corrected,median3,mean_a,incomplete,,,,,0
+C2_AF555,Corrected,median3,mean_b,incomplete,,,,,0
+C2_AF555,Corrected,median3,mean_area,incomplete,,,,,0
+C2_AF555,Corrected,median3,mean_ellipse,bracket,30.0,10.132566067166596,8.389697140971776,22.60725170615435,0
+C2_AF555,Corrected,median3,mean_aspect,incomplete,,,,,0
+C2_AF555,Corrected,median3,mean_circularity,above at first rate,1.0,,23.129701589394088,40.92123726394878,1
+C2_AF555,Corrected,median3,mean_perimeter,bracket,20.0,13.154113528228077,10.132566067166596,30.07541073521134,0
+C2_AF555,Corrected,median3,mean_eccentricity,incomplete,,,,,0
+C2_AF555,Corrected,median3,mean_radial_rms,above at first rate,1.0,,23.129701589394088,40.92123726394878,3
+C2_AF555,Corrected,unfiltered,count,above at first rate,1.0,,23.129701589394088,23.129701589394088,0
+C2_AF555,Corrected,unfiltered,density,above at first rate,1.0,,23.129701589394088,23.129701589394088,0
+C2_AF555,Corrected,unfiltered,occupancy,bracket,5.0,23.129701589394088,16.17429325129088,16.17429325129088,0
+C2_AF555,Corrected,unfiltered,total_area,bracket,5.0,23.129701589394088,16.17429325129088,16.17429325129088,0
+C2_AF555,Corrected,unfiltered,mean_a,incomplete,,,,,0
+C2_AF555,Corrected,unfiltered,mean_b,incomplete,,,,,0
+C2_AF555,Corrected,unfiltered,mean_area,above at first rate,1.0,,23.129701589394088,23.129701589394088,0
+C2_AF555,Corrected,unfiltered,mean_ellipse,above at first rate,1.0,,23.129701589394088,23.129701589394088,0
+C2_AF555,Corrected,unfiltered,mean_aspect,incomplete,,,,,0
+C2_AF555,Corrected,unfiltered,mean_circularity,above at first rate,1.0,,23.129701589394088,23.129701589394088,0
+C2_AF555,Corrected,unfiltered,mean_perimeter,above at first rate,1.0,,23.129701589394088,23.129701589394088,0
+C2_AF555,Corrected,unfiltered,mean_eccentricity,incomplete,,,,,0
+C2_AF555,Corrected,unfiltered,mean_radial_rms,above at first rate,1.0,,23.129701589394088,23.129701589394088,0
+C2bis_AF555,Corrected,median3,count,bracket,30.0,10.082357868967511,8.33898791407439,22.59693013263657,0
+C2bis_AF555,Corrected,median3,density,bracket,30.0,10.082357868967511,8.33898791407439,22.59693013263657,0
+C2bis_AF555,Corrected,median3,occupancy,bracket,30.0,10.082357868967511,8.33898791407439,22.59693013263657,0
+C2bis_AF555,Corrected,median3,total_area,bracket,30.0,10.082357868967511,8.33898791407439,22.59693013263657,0
+C2bis_AF555,Corrected,median3,mean_a,bracket,30.0,10.082357868967511,8.33898791407439,22.59693013263657,0
+C2bis_AF555,Corrected,median3,mean_b,bracket,30.0,10.082357868967511,8.33898791407439,22.59693013263657,0
+C2bis_AF555,Corrected,median3,mean_area,bracket,30.0,10.082357868967511,8.33898791407439,22.59693013263657,0
+C2bis_AF555,Corrected,median3,mean_ellipse,bracket,30.0,10.082357868967511,8.33898791407439,22.59693013263657,0
+C2bis_AF555,Corrected,median3,mean_aspect,incomplete,,,,,0
+C2bis_AF555,Corrected,median3,mean_circularity,bracket,20.0,13.103694659639672,10.082357868967511,30.23487183693625,0
+C2bis_AF555,Corrected,median3,mean_perimeter,bracket,20.0,13.103694659639672,10.082357868967511,30.23487183693625,0
+C2bis_AF555,Corrected,median3,mean_eccentricity,incomplete,,,,,0
+C2bis_AF555,Corrected,median3,mean_radial_rms,incomplete,,,,,0
+C2bis_AF555,Corrected,unfiltered,count,above at first rate,1.0,,23.083329685304758,23.083329685304758,0
+C2bis_AF555,Corrected,unfiltered,density,above at first rate,1.0,,23.083329685304758,23.083329685304758,0
+C2bis_AF555,Corrected,unfiltered,occupancy,above at first rate,1.0,,23.083329685304758,23.083329685304758,0
+C2bis_AF555,Corrected,unfiltered,total_area,above at first rate,1.0,,23.083329685304758,23.083329685304758,0
+C2bis_AF555,Corrected,unfiltered,mean_a,undefined,,,,,0
+C2bis_AF555,Corrected,unfiltered,mean_b,undefined,,,,,0
+C2bis_AF555,Corrected,unfiltered,mean_area,undefined,,,,,0
+C2bis_AF555,Corrected,unfiltered,mean_ellipse,undefined,,,,,0
+C2bis_AF555,Corrected,unfiltered,mean_aspect,undefined,,,,,0
+C2bis_AF555,Corrected,unfiltered,mean_circularity,undefined,,,,,0
+C2bis_AF555,Corrected,unfiltered,mean_perimeter,undefined,,,,,0
+C2bis_AF555,Corrected,unfiltered,mean_eccentricity,undefined,,,,,0
+C2bis_AF555,Corrected,unfiltered,mean_radial_rms,undefined,,,,,0
+C3_AF555,Corrected,median3,count,above at first rate,1.0,,23.05087551994125,45.3370371443292,1
+C3_AF555,Corrected,median3,density,above at first rate,1.0,,23.05087551994125,45.3370371443292,1
+C3_AF555,Corrected,median3,occupancy,above at first rate,1.0,,23.05087551994125,45.3370371443292,0
+C3_AF555,Corrected,median3,total_area,above at first rate,1.0,,23.05087551994125,45.3370371443292,0
+C3_AF555,Corrected,median3,mean_a,prior undefined,20.0,,10.052751169020762,30.310234776987706,0
+C3_AF555,Corrected,median3,mean_b,prior undefined,20.0,,10.052751169020762,30.310234776987706,0
+C3_AF555,Corrected,median3,mean_area,prior undefined,20.0,,10.052751169020762,30.310234776987706,0
+C3_AF555,Corrected,median3,mean_ellipse,prior undefined,20.0,,10.052751169020762,30.310234776987706,0
+C3_AF555,Corrected,median3,mean_aspect,prior undefined,20.0,,10.052751169020762,30.310234776987706,0
+C3_AF555,Corrected,median3,mean_circularity,prior undefined,20.0,,10.052751169020762,30.310234776987706,1
+C3_AF555,Corrected,median3,mean_perimeter,prior undefined,20.0,,10.052751169020762,30.310234776987706,0
+C3_AF555,Corrected,median3,mean_eccentricity,bracket,30.0,10.052751169020762,8.30935042551323,22.588089403856827,0
+C3_AF555,Corrected,median3,mean_radial_rms,prior undefined,20.0,,10.052751169020762,30.310234776987706,0
+C3_AF555,Corrected,unfiltered,count,bracket,5.0,23.05087551994125,16.09631055037734,16.09631055037734,0
+C3_AF555,Corrected,unfiltered,density,bracket,5.0,23.05087551994125,16.09631055037734,16.09631055037734,0
+C3_AF555,Corrected,unfiltered,occupancy,bracket,5.0,23.05087551994125,16.09631055037734,16.09631055037734,0
+C3_AF555,Corrected,unfiltered,total_area,bracket,5.0,23.05087551994125,16.09631055037734,16.09631055037734,0
+C3_AF555,Corrected,unfiltered,mean_a,incomplete,,,,,0
+C3_AF555,Corrected,unfiltered,mean_b,incomplete,,,,,0
+C3_AF555,Corrected,unfiltered,mean_area,incomplete,,,,,0
+C3_AF555,Corrected,unfiltered,mean_ellipse,incomplete,,,,,0
+C3_AF555,Corrected,unfiltered,mean_aspect,incomplete,,,,,0
+C3_AF555,Corrected,unfiltered,mean_circularity,above at first rate,1.0,,23.05087551994125,23.05087551994125,0
+C3_AF555,Corrected,unfiltered,mean_perimeter,above at first rate,1.0,,23.05087551994125,23.05087551994125,0
+C3_AF555,Corrected,unfiltered,mean_eccentricity,incomplete,,,,,0
+C3_AF555,Corrected,unfiltered,mean_radial_rms,incomplete,,,,,0
